@@ -1,426 +1,302 @@
 [
   {
-    "key": "ashby:ashby:5d4b0ed6-da8c-4377-a43a-c45bf90a0073",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "greenhouse:stripe:8422270",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "source_updated_at",
-      "title"
-    ]
-  },
-  {
-    "key": "greenhouse:stripe:8354752",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "greenhouse:datadog:8413903",
+    "key": "greenhouse:tines:6276371004",
     "kind": "NEW",
-    "at": "2026-12-01T20:37:31.554371+00:00"
+    "at": "2026-12-01T21:37:27.502770+00:00"
   },
   {
-    "key": "greenhouse:twilio:8419044",
-    "kind": "NEW",
-    "at": "2026-12-01T20:37:31.554371+00:00"
+    "key": "greenhouse:stripe:8393107",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-01T21:37:27.502770+00:00"
   },
   {
-    "key": "greenhouse:airbnb:8431393",
+    "key": "greenhouse:mongodb:8354988",
     "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
+    "at": "2026-12-01T21:37:27.502770+00:00",
     "fields": [
       "description",
       "source_updated_at"
     ]
   },
   {
-    "key": "greenhouse:airbnb:8306554",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "greenhouse:airbnb:8306555",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "greenhouse:airbnb:8259224",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "greenhouse:coinbase:8238716",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "description",
-      "source_updated_at",
-      "title"
-    ]
-  },
-  {
-    "key": "greenhouse:coinbase:8222264",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:coinbase:8162911",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "greenhouse:gitlab:8907694002",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:gitlab:8907680002",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "ashby:openai:2d54a2c3-3fc5-4492-bfe3-724357977379",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "description"
-    ]
-  },
-  {
-    "key": "ashby:snowflake:bd570db9-73d3-4aa9-a238-307407677cc5",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "source_posted_at"
-    ]
-  },
-  {
-    "key": "ashby:snowflake:e6e81afb-2b0f-48ad-8457-fb7ba213f289",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "ashby:workhuman:a6e880d9-ac67-4019-94f2-3eea7137bb14",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "description"
-    ]
-  },
-  {
-    "key": "ashby:workhuman:2b9ef701-e4a2-4cc6-a3ff-3a0c47dd13b2",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "description"
-    ]
-  },
-  {
-    "key": "ashby:workhuman:2b90aa41-1802-41d4-be9f-5fb786782c7e",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "description"
-    ]
-  },
-  {
-    "key": "ashby:workhuman:e148c349-37b7-4e1e-b596-589a11132237",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "description"
-    ]
-  },
-  {
-    "key": "ashby:workhuman:acc5ab66-b8f3-47df-88c2-f681fd0c93da",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "description"
-    ]
-  },
-  {
-    "key": "ashby:workhuman:e8f29faf-0df1-48df-b5ad-a0bdf67561e9",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "description"
-    ]
-  },
-  {
-    "key": "ashby:workhuman:d3af2d69-c291-42cc-90e5-9c98548097a7",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "description"
-    ]
-  },
-  {
-    "key": "ashby:workhuman:bdaa572f-613a-4792-9cc7-d4419e29c67a",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "description"
-    ]
-  },
-  {
-    "key": "ashby:workhuman:e1241db0-5635-4bdb-8fba-4639d7f81e77",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "description"
-    ]
-  },
-  {
-    "key": "ashby:workhuman:a2bbbf7c-2fc1-42eb-9e7c-606fe0afb5d1",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "description"
-    ]
-  },
-  {
-    "key": "ashby:workhuman:2cd40869-baf8-422e-9f44-3ea807c22ac3",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "description"
-    ]
-  },
-  {
-    "key": "ashby:workhuman:945bd428-cb82-445d-ade8-76d306ec7a8a",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "description"
-    ]
-  },
-  {
-    "key": "ashby:workhuman:2adacbb1-b310-4c79-8bc4-eff8be998d1a",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "description"
-    ]
-  },
-  {
-    "key": "greenhouse:anthropic:5497268008",
+    "key": "greenhouse:twilio:8405831",
     "kind": "NEW",
-    "at": "2026-12-01T20:37:31.554371+00:00"
+    "at": "2026-12-01T21:37:27.502770+00:00"
   },
   {
-    "key": "greenhouse:anthropic:5409055008",
+    "key": "greenhouse:twilio:8420905",
+    "kind": "NEW",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "greenhouse:twilio:8405803",
+    "kind": "NEW",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "greenhouse:airbnb:8336590",
     "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
+    "at": "2026-12-01T21:37:27.502770+00:00",
     "fields": [
+      "source_updated_at"
+    ]
+  },
+  {
+    "key": "greenhouse:coinbase:8434599",
+    "kind": "NEW",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "greenhouse:coinbase:8434551",
+    "kind": "NEW",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "greenhouse:coinbase:8434534",
+    "kind": "NEW",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "greenhouse:coinbase:8434913",
+    "kind": "NEW",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "greenhouse:coinbase:8265422",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "greenhouse:dropbox:8366660",
+    "kind": "CHANGED",
+    "at": "2026-12-01T21:37:27.502770+00:00",
+    "fields": [
+      "source_updated_at"
+    ]
+  },
+  {
+    "key": "ashby:openai:c1316397-25bb-4add-9e9d-0e3ea8ba929a",
+    "kind": "CHANGED",
+    "at": "2026-12-01T21:37:27.502770+00:00",
+    "fields": [
+      "context_candidate",
       "description",
-      "source_updated_at",
       "title"
     ]
   },
   {
-    "key": "greenhouse:anthropic:5369102008",
+    "key": "ashby:openai:9276dc8b-8c26-4d06-83ec-5804252d193c",
+    "kind": "NEW",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "ashby:openai:ee7d7fce-8367-4188-b674-e19fe5992f44",
+    "kind": "NEW",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "ashby:snowflake:152180f5-43c0-40f1-9343-a90395d91460",
+    "kind": "NEW",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "ashby:snowflake:0ddafec6-21fb-4b2a-b7ba-7d137695340c",
+    "kind": "NEW",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "greenhouse:databricks:8693555002",
     "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
+    "at": "2026-12-01T21:37:27.502770+00:00",
+    "fields": [
+      "source_updated_at"
+    ]
+  },
+  {
+    "key": "greenhouse:databricks:8929384002",
+    "kind": "CHANGED",
+    "at": "2026-12-01T21:37:27.502770+00:00",
     "fields": [
       "description",
       "location",
-      "source_updated_at"
+      "source_updated_at",
+      "title"
     ]
   },
   {
-    "key": "greenhouse:anthropic:5480893008",
+    "key": "greenhouse:databricks:8925470002",
     "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
+    "at": "2026-12-01T21:37:27.502770+00:00",
     "fields": [
-      "location",
+      "description",
       "source_updated_at"
     ]
   },
   {
-    "key": "greenhouse:databricks:8855539002",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:databricks:8632383002",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:databricks:8806934002",
+    "key": "greenhouse:databricks:8735545002",
     "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-01T20:37:31.554371+00:00"
+    "at": "2026-12-01T21:37:27.502770+00:00"
   },
   {
-    "key": "greenhouse:elastic:8405579",
+    "key": "greenhouse:deliveroo:8205846",
     "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "source_updated_at",
-      "title"
-    ]
-  },
-  {
-    "key": "greenhouse:elastic:8405578",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "source_updated_at",
-      "title"
-    ]
-  },
-  {
-    "key": "greenhouse:elastic:8372378",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "source_updated_at",
-      "title"
-    ]
-  },
-  {
-    "key": "greenhouse:reddit:8094985",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "greenhouse:toast:8250182",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
+    "at": "2026-12-01T21:37:27.502770+00:00",
     "fields": [
       "source_updated_at"
     ]
+  },
+  {
+    "key": "greenhouse:toast:8313894",
+    "kind": "CHANGED",
+    "at": "2026-12-01T21:37:27.502770+00:00",
+    "fields": [
+      "source_updated_at"
+    ]
+  },
+  {
+    "key": "greenhouse:toast:8259238",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-01T21:37:27.502770+00:00"
   },
   {
     "key": "greenhouse:toast:8396511",
-    "kind": "NEW",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "greenhouse:zoominfo:8963057002",
-    "kind": "NEW",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "greenhouse:zoominfo:8451789002",
     "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-01T20:37:31.554371+00:00"
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "greenhouse:zoominfo:8967615002",
+    "kind": "NEW",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "greenhouse:zoominfo:8967610002",
+    "kind": "NEW",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "lever:rws:22109a8a-69ae-4296-a053-2828464286aa",
+    "kind": "CHANGED",
+    "at": "2026-12-01T21:37:27.502770+00:00",
+    "fields": [
+      "description"
+    ]
+  },
+  {
+    "key": "lever:rws:08b56af2-ee39-4b90-ab7d-5f951c1f77af",
+    "kind": "CHANGED",
+    "at": "2026-12-01T21:37:27.502770+00:00",
+    "fields": [
+      "description"
+    ]
+  },
+  {
+    "key": "lever:rws:3c982d89-255e-4495-b0d3-bd8c2dddd47f",
+    "kind": "CHANGED",
+    "at": "2026-12-01T21:37:27.502770+00:00",
+    "fields": [
+      "description"
+    ]
+  },
+  {
+    "key": "lever:rws:e5cd1556-9e2d-44c6-b4ad-9256dbba3171",
+    "kind": "CHANGED",
+    "at": "2026-12-01T21:37:27.502770+00:00",
+    "fields": [
+      "description"
+    ]
+  },
+  {
+    "key": "ashby:lightspeedhq:cbf2f85d-75d6-48c0-8729-a2a71148a4b0",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "ashby:lightspeedhq:4aa73334-3397-42c0-a37f-a20444523d13",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "ashby:sitecore:48dd49c7-62d7-4cc4-8935-4c7bd54a00e7",
+    "kind": "NEW",
+    "at": "2026-12-01T21:37:27.502770+00:00"
   },
   {
     "key": "greenhouse:globalizationpartners:8220972003",
-    "kind": "NEW",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "greenhouse:globalizationpartners:8009464003",
     "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
+    "at": "2026-12-01T21:37:27.502770+00:00",
     "fields": [
+      "description",
       "source_updated_at"
     ]
   },
   {
-    "key": "greenhouse:globalizationpartners:8018764003",
+    "key": "greenhouse:spacexglobal:8962242002",
     "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
+    "at": "2026-12-01T21:37:27.502770+00:00",
     "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5843870004",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "greenhouse:sonymusicentertainment:8967547002",
-    "kind": "NEW",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "greenhouse:sonymusicentertainment:8966372002",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonymusicentertainment:8870701002",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "lever:veeva:707ce008-54be-4476-9816-34dee0f8f248",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "smartrecruiters:abbvie:3743990016901237",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "smartrecruiters:abbvie:3743990016901536",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "greenhouse:spacexglobal:8966434002",
-    "kind": "NEW",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "greenhouse:spacexglobal:8966439002",
-    "kind": "NEW",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "greenhouse:spacexglobal:8957118002",
-    "kind": "NEW",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "greenhouse:sumup:8963727002",
-    "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
-    "fields": [
+      "description",
       "source_updated_at",
       "title"
     ]
   },
   {
-    "key": "greenhouse:fivetran:7818224003",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-01T20:37:31.554371+00:00"
-  },
-  {
-    "key": "greenhouse:launchdarkly:7983993003",
+    "key": "greenhouse:spacexglobal:8962147002",
     "kind": "CHANGED",
-    "at": "2026-12-01T20:37:31.554371+00:00",
+    "at": "2026-12-01T21:37:27.502770+00:00",
     "fields": [
+      "description",
       "source_updated_at",
       "title"
     ]
+  },
+  {
+    "key": "greenhouse:spacexglobal:8962138002",
+    "kind": "CHANGED",
+    "at": "2026-12-01T21:37:27.502770+00:00",
+    "fields": [
+      "description",
+      "source_updated_at",
+      "title"
+    ]
+  },
+  {
+    "key": "greenhouse:spacexglobal:8962012002",
+    "kind": "CHANGED",
+    "at": "2026-12-01T21:37:27.502770+00:00",
+    "fields": [
+      "description",
+      "source_updated_at",
+      "title"
+    ]
+  },
+  {
+    "key": "greenhouse:spacexglobal:8967505002",
+    "kind": "NEW",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "greenhouse:spacexglobal:8946429002",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "workday:amgen:R-261437",
+    "kind": "NEW",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "greenhouse:zscaler:5009817007",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "greenhouse:launchdarkly:8221527003",
+    "kind": "NEW",
+    "at": "2026-12-01T21:37:27.502770+00:00"
+  },
+  {
+    "key": "greenhouse:rubrik:8403144",
+    "kind": "NEW",
+    "at": "2026-12-01T21:37:27.502770+00:00"
   }
 ]
