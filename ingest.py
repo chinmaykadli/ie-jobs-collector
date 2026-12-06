@@ -30,6 +30,18 @@ def retry_delay(error, default=3600):
             except (ValueError,TypeError): pass
     return default
 
+def failure_backoff(error, sid, streak):
+    # Sustained rate-limit guard for shared-egress boards (Workday cxs, Rippling):
+    # streak-scaled windows replace hourly re-hammering so a hot board cannot get
+    # the runner egress flagged for every other source. Healthy boards (streak<3)
+    # keep the base delay; other ATSs are untouched.
+    base = retry_delay(error)
+    if sid.split(':',1)[0] in ('workday','rippling'):
+        if streak >= 10: base = max(base, 24*3600)   # park a day after persistent failure
+        elif streak >= 6: base = max(base, 12*3600)
+        elif streak >= 3: base = max(base, 6*3600)
+    return base
+
 # Workday subset rotation: 29+ cxs boards share runner egress, so hourly sweeps
 # trip Workday rate limits (429 storms). Each Workday board fetches only in its
 # deterministic 3-hourly slot; rotated-away sources keep prior state and report
@@ -189,6 +201,7 @@ def ingest(sources, destination, fetcher=None):
         try:
             if fetcher: payload=fetcher(source)
             else:
+                if source.get('ats')=='workday': time.sleep(2)  # spread in-slot hits; burst trips shared-egress 429s
                 req=urllib.request.Request(source['url'],headers={'Accept':'application/json','User-Agent':'PersonalJobFeedResearch/0.1'})
                 with urllib.request.urlopen(req,timeout=20) as r:
                     receipt['http_status']=r.getcode();payload=json.load(r)
@@ -250,7 +263,7 @@ def ingest(sources, destination, fetcher=None):
                 if key.startswith(sid+':'): record.update(stale=True,source_status='ERROR',last_check_at=now)
             receipt.update(failure_reason=str(e),failure_streak=previous_source.get('failure_streak',0)+1)
             if isinstance(e,urllib.error.HTTPError): receipt['http_status']=e.code
-            state['sources'][sid]=previous_source|{'failure_streak':receipt['failure_streak'],'status':'ERROR','last_attempt_at':now,'error':str(e),'next_attempt_at':datetime.fromtimestamp(datetime.now(timezone.utc).timestamp()+retry_delay(e),timezone.utc).isoformat()}
+            state['sources'][sid]=previous_source|{'failure_streak':receipt['failure_streak'],'status':'ERROR','last_attempt_at':now,'error':str(e),'next_attempt_at':datetime.fromtimestamp(datetime.now(timezone.utc).timestamp()+failure_backoff(e,sid,receipt['failure_streak']),timezone.utc).isoformat()}
             health.append(receipt|{'source':sid,'status':'ERROR','error':str(e),'last_success_at':previous_source.get('last_success_at'),'seconds':round(time.monotonic()-start,3)})
     state['checked_at']=now
     active=[j for j in state['jobs'].values() if j['active'] and j['irish_location_match']]
