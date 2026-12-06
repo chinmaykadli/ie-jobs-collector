@@ -103,6 +103,37 @@ FULL_LIST_CONTRACTS = {
 }
 
 
+
+def _rippling_multilocation_ok(rows, ids):
+    """Rippling lists one row per (job, location) under the same uuid.
+    Accept repeated uuids only when every repeat group has an identical
+    entire non-location payload and distinct, nonempty workLocation
+    labels. Conflicts, missing ids, empty labels and exact repeated rows
+    stay fail-closed."""
+    groups = {}
+    for row, jid in zip(rows, ids):
+        groups.setdefault(str(jid), []).append(row)
+    for jid, group in groups.items():
+        if len(group) == 1:
+            continue
+        labels = []
+        stripped = []
+        for row in group:
+            if not isinstance(row, dict):
+                return False
+            loc = row.get('workLocation')
+            label = loc.get('label') if isinstance(loc, dict) else None
+            if not isinstance(label, str) or not label.strip():
+                return False
+            labels.append(label.strip())
+            stripped.append({k: v for k, v in row.items() if k != 'workLocation'})
+        if len(set(labels)) != len(labels):
+            return False
+        if any(s != stripped[0] for s in stripped[1:]):
+            return False
+    return True
+
+
 def full_list_pagination(payload, source):
     """Returns (state, proof|None) for single-response full-list providers."""
     if not source:
@@ -129,14 +160,21 @@ def full_list_pagination(payload, source):
     ids = [contract['ids'](j) if isinstance(j, dict) else None for j in rows]
     valid = all(type(jid) in (int, str) and str(jid).strip() for jid in ids)
     distinct = len({str(jid) for jid in ids})
-    if not valid or distinct != len(rows):
+    multilocation_merge = False
+    if not valid:
         return 'INCOMPLETE', None
+    if distinct != len(rows):
+        if not (source.get('ats') == 'rippling' and _rippling_multilocation_ok(rows, ids)):
+            return 'INCOMPLETE', None
+        multilocation_merge = True
     proof = {'method': 'PROVIDER_FULL_LIST_CONTRACT',
              'envelope': contract['envelope'],
              'rows': len(rows),
              'distinct_stable_ids': distinct,
              'continuation_fields_present': False,
              'api_reference': contract['docs']}
+    if multilocation_merge:
+        proof['multilocation_merge'] = True
     return 'COMPLETE_EXPLICIT', proof
 
 
