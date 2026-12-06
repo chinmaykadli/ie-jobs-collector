@@ -30,6 +30,14 @@ def retry_delay(error, default=3600):
             except (ValueError,TypeError): pass
     return default
 
+# Workday subset rotation: 29+ cxs boards share runner egress, so hourly sweeps
+# trip Workday rate limits (429 storms). Each Workday board fetches only in its
+# deterministic 3-hourly slot; rotated-away sources keep prior state and report
+# as ROTATED (not degraded, no stale/ERROR marking).
+ROTATION_N=3
+def _rotation_slot(sid,n=ROTATION_N):
+    return int(hashlib.sha1(sid.encode()).hexdigest(),16)%n
+
 LANES = re.compile(r'\b(operations?|operational|project|program(me)?|pmo|business|strategy|strategic|analyst|coordinat\w*|implementation|onboarding|customer|client|enablement|supply|procurement|planning|quality|process|partnership|commercial|founder|chief of staff|account|revenue|sales|technical support|graduate)\b', re.I)
 
 def remote_ireland_pending(loc, ireland=False):
@@ -172,6 +180,12 @@ def ingest(sources, destination, fetcher=None):
         retry_at=previous_source.get('next_attempt_at')
         if not fetcher and retry_at and now<retry_at:
             health.append(receipt|{'source':sid,'status':'BACKOFF','next_attempt_at':retry_at,'last_success_at':previous_source.get('last_success_at'),'failure_reason':previous_source.get('error','Backoff active')});continue
+        if not fetcher and source.get('ats')=='workday' and ROTATION_N>1:
+            slot=_rotation_slot(sid);hour_slot=datetime.now(timezone.utc).hour%ROTATION_N
+            if slot!=hour_slot:
+                health.append(receipt|{'source':sid,'status':'ROTATED','last_success_at':previous_source.get('last_success_at'),'rotation_slot':slot})
+                state['sources'][sid]=previous_source|{'status':'ROTATED','last_attempt_at':now}
+                continue
         try:
             if fetcher: payload=fetcher(source)
             else:
