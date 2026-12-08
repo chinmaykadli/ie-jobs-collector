@@ -3,8 +3,9 @@ Does not replace ingest.py. `import ats_extra` patches ingest.normalize and inge
 greenhouse/ashby/lever behaviour is untouched (original functions are called for them)."""
 import json, urllib.request, urllib.error, re, time
 import ingest as I
+import hirehive
 _orig_norm, _orig_page = I.normalize, I.pagination_evidence
-EXTRA = {'smartrecruiters', 'workable', 'recruitee', 'workday', 'gem', 'rippling'}
+EXTRA = {'smartrecruiters', 'workable', 'recruitee', 'workday', 'gem', 'rippling', 'hirehive'}
 TAG = re.compile(r'<[^>]+>')
 
 import io, types
@@ -48,6 +49,8 @@ def _urlopen(req, timeout=None):
         res = workday_pull(base, search)
         # aggregate status = observed status of the last real page; every page was checked 2xx and is listed in page_statuses
         return _Resp(json.dumps(res).encode(), res['page_statuses'][-1])
+    if '.hirehive.com/api/v2/jobs' in url:
+        return _Resp(json.dumps(hirehive.pull(url)).encode(), 200)
     return urllib.request.urlopen(req, timeout=timeout)
 import urllib.parse
 I.urllib = types.SimpleNamespace(request=types.SimpleNamespace(Request=urllib.request.Request, urlopen=_urlopen), error=urllib.error)
@@ -187,6 +190,8 @@ def pagination_proof(payload, source, state):
 
 
 def pagination_evidence(payload, source=None):
+    if source and source.get('ats') == 'hirehive':
+        return hirehive.pagination_state(payload)
     if source and source.get('ats') in FULL_LIST_CONTRACTS:
         state, _proof = full_list_pagination(payload, source)
         if state is not None:
@@ -208,7 +213,7 @@ class NormalizedJobs(list):
 def normalize(source, payload):
     ats = source['ats']
     if ats not in EXTRA: return _orig_norm(source, payload)
-    key = {'smartrecruiters': 'content', 'workable': 'jobs', 'recruitee': 'offers', 'workday': 'jobs', 'gem': None, 'rippling': None}[ats]
+    key = {'smartrecruiters': 'content', 'workable': 'jobs', 'recruitee': 'offers', 'workday': 'jobs', 'gem': None, 'rippling': None, 'hirehive': 'items'}[ats]
     if key is None:  # gem/rippling return a top-level JSON array
         if not isinstance(payload, list): raise ValueError('Expected %s top-level array, schema drift not zero' % ats)
         items = payload
@@ -242,6 +247,13 @@ def normalize(source, payload):
             jid, title, url = j.get('uuid'), (j.get('name') or '').strip(), j.get('url')
             loc = (j.get('workLocation') or {}).get('label', '')
             posted, dtype, desc, upd = None, 'not_provided', '', None
+        elif ats == 'hirehive':
+            jid, title, url = j.get('id'), j.get('title'), j.get('hosted_url')
+            c = j.get('country') if isinstance(j.get('country'), dict) else {}
+            loc = ', '.join(x for x in [j.get('location'), c.get('name') if c.get('name') and c.get('name') not in (j.get('location') or '') else None] if x)
+            if (c.get('code') or '').upper() == 'IE' and not re.search(r'ireland', loc, re.I): loc += ', Ireland'
+            d = j.get('description'); d = d.get('html') if isinstance(d, dict) else d
+            posted, dtype, desc, upd = j.get('published_date'), 'published_date', TAG.sub(' ', d or ''), None
         else:
             bf = j.get('bulletFields') or []
             jid = (bf + [None])[0] or j.get('externalPath'); title = j.get('title')
@@ -269,7 +281,7 @@ def normalize(source, payload):
         res.append({'key': '%s:%s:%s' % (ats, source['token'], jid), 'company': source['company'], 'ats': ats, 'id': str(jid), 'title': title, 'location': loc,
                     'irish_location_match': ireland, 'remote_ireland_eligibility_unverified': bool(I.remote_ireland_pending(loc, ireland)),
                     'context_candidate': bool(I.LANES.search(title + ' ' + desc)) and not nodesc, 'description_state': 'MISSING' if nodesc else 'PRESENT', 'coverage_scope': ('BOUNDED_SEARCH_IRELAND_NOT_GLOBAL' if ats == 'workday' else 'FULL_FEED_PAGINATION_PER_RECEIPT'), 'job_url': url, 'apply_url': None,
-                    'source_posted_at': posted, 'source_posted_at_utc': I.posted_utc(posted, dtype) if dtype in ('releasedDate', 'published_at', 'first_published_at') else None,
+                    'source_posted_at': posted, 'source_posted_at_utc': I.posted_utc(posted, dtype) if dtype in ('releasedDate', 'published_at', 'first_published_at', 'published_date') else None,
                     'source_posted_at_original': posted, 'source_updated_at': upd, 'timestamp_semantics': dtype, 'employment_type': None,
                     'description': desc, 'review_state': 'NOT_REVIEWED', 'source_url': source['url']})
     result = NormalizedJobs(_merge_dupes(res))
