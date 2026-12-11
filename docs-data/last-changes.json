@@ -1,121 +1,52 @@
 [
   {
-    "key": "greenhouse:gitlab:8974592002",
-    "kind": "NEW",
-    "at": "2026-12-11T02:37:44.411949+00:00"
-  },
-  {
-    "key": "greenhouse:gitlab:8980159002",
-    "kind": "NEW",
-    "at": "2026-12-11T02:37:44.411949+00:00"
-  },
-  {
-    "key": "ashby:openai:28b365a3-e350-4d19-a273-3a692ea01f2f",
-    "kind": "NEW",
-    "at": "2026-12-11T02:37:44.411949+00:00"
-  },
-  {
-    "key": "ashby:openai:651b99ff-75d5-4a4b-b58a-335dca20f5e0",
-    "kind": "NEW",
-    "at": "2026-12-11T02:37:44.411949+00:00"
-  },
-  {
-    "key": "ashby:openai:db1aa8c9-0d5a-4584-9b14-29532c5d39d1",
-    "kind": "NEW",
-    "at": "2026-12-11T02:37:44.411949+00:00"
-  },
-  {
-    "key": "ashby:snowflake:5e3f75ea-03e8-49ed-b14d-b157972194da",
-    "kind": "NEW",
-    "at": "2026-12-11T02:37:44.411949+00:00"
-  },
-  {
-    "key": "greenhouse:anthropic:5507497008",
-    "kind": "NEW",
-    "at": "2026-12-11T02:37:44.411949+00:00"
-  },
-  {
-    "key": "greenhouse:anthropic:5508116008",
-    "kind": "NEW",
-    "at": "2026-12-11T02:37:44.411949+00:00"
-  },
-  {
-    "key": "greenhouse:databricks:8495067002",
+    "key": "greenhouse:stripe:8416478",
     "kind": "CHANGED",
-    "at": "2026-12-11T02:37:44.411949+00:00",
+    "at": "2026-12-11T03:37:41.031197+00:00",
+    "fields": [
+      "description",
+      "source_updated_at"
+    ]
+  },
+  {
+    "key": "greenhouse:datadog:8042600",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-11T03:37:41.031197+00:00"
+  },
+  {
+    "key": "greenhouse:datadog:8330344",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-11T03:37:41.031197+00:00"
+  },
+  {
+    "key": "greenhouse:airbnb:8465841",
+    "kind": "CHANGED",
+    "at": "2026-12-11T03:37:41.031197+00:00",
     "fields": [
       "source_updated_at"
     ]
   },
   {
-    "key": "ashby:bjakcareer:3560825f-2ab7-42e2-953b-84d6122e30db",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-11T02:37:44.411949+00:00"
-  },
-  {
-    "key": "ashby:bjakcareer:f1e3300a-0758-4dec-8000-fc606d1b2d4f",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-11T02:37:44.411949+00:00"
-  },
-  {
-    "key": "ashby:bjakcareer:77232a6f-cccf-41c3-bbb3-ebe994dd1017",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-11T02:37:44.411949+00:00"
-  },
-  {
-    "key": "ashby:bjakcareer:796304f5-d6f0-4d06-9a08-8386f98ff799",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-11T02:37:44.411949+00:00"
-  },
-  {
-    "key": "ashby:bjakcareer:6ac2dbd0-b433-4994-b37d-0143dad21728",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-11T02:37:44.411949+00:00"
-  },
-  {
-    "key": "ashby:bjakcareer:f94c4491-3074-41ed-82df-80caf6d45eb6",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-11T02:37:44.411949+00:00"
-  },
-  {
-    "key": "ashby:bjakcareer:67ebd2d3-b8e6-4b47-a4b6-dfb57cf304f1",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-11T02:37:44.411949+00:00"
-  },
-  {
-    "key": "ashby:sitecore:b40822f5-ccde-4581-96aa-f1a0ac29650a",
+    "key": "ashby:snowflake:f83f1a99-43a8-4be6-9a27-4b936ed37cc0",
     "kind": "CHANGED",
-    "at": "2026-12-11T02:37:44.411949+00:00",
+    "at": "2026-12-11T03:37:41.031197+00:00",
     "fields": [
-      "employment_type"
+      "title"
     ]
   },
   {
-    "key": "ashby:sitecore:729fea8f-8a8e-405d-95f7-2f30abff3f18",
-    "kind": "CHANGED",
-    "at": "2026-12-11T02:37:44.411949+00:00",
-    "fields": [
-      "employment_type"
-    ]
-  },
-  {
-    "key": "greenhouse:spacex:8977295002",
-    "kind": "NEW",
-    "at": "2026-12-11T02:37:44.411949+00:00"
-  },
-  {
-    "key": "greenhouse:spacex:8827682002",
+    "key": "greenhouse:anthropic:5391199008",
     "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-11T02:37:44.411949+00:00"
+    "at": "2026-12-11T03:37:41.031197+00:00"
   },
   {
-    "key": "lever:weloglobal:e269f25f-ff80-4e26-98c8-29cfb207fcc2",
-    "kind": "NEW",
-    "at": "2026-12-11T02:37:44.411949+00:00"
+    "key": "greenhouse:elastic:8034945",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-11T03:37:41.031197+00:00"
   },
   {
-    "key": "greenhouse:zscaler:5284062007",
-    "kind": "NEW",
-    "at": "2026-12-11T02:37:44.411949+00:00"
+    "key": "lever:weloglobal:98829b85-b649-418f-b634-6ed77e1b090b",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-11T03:37:41.031197+00:00"
   }
 ]
