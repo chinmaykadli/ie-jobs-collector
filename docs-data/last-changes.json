@@ -1,244 +1,86 @@
 [
   {
-    "key": "ashby:ashby:0a7a0535-6c37-4905-bc23-d523dceb8797",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "ashby:ashby:aeab359a-8cb5-4bcc-8cc0-1b521f99ea12",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:stripe:8398395",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:stripe:7277110",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:datadog:7172466",
+    "key": "ashby:ashby:7a3ff629-6c67-4aa5-bea4-f1d88b3b4777",
     "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:datadog:7759965",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "description",
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:datadog:8083563",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:mongodb:8153218",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "description",
-      "source_updated_at",
-      "title"
-    ]
-  },
-  {
-    "key": "greenhouse:okta:8488025",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:okta:8488167",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:okta:8486261",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:okta:8232605",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:okta:8289582",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "description",
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:okta:8288308",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:twilio:8486557",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:airbnb:8065789",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:airbnb:8469738",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:airbnb:8197715",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:pinterest:8454917",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:pinterest:8434999",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "description",
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:pinterest:8427652",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "description",
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:coinbase:8470800",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:dropbox:8433775",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:dropbox:8411560",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at",
-      "title"
-    ]
-  },
-  {
-    "key": "greenhouse:gitlab:8912969002",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at",
-      "title"
-    ]
-  },
-  {
-    "key": "greenhouse:gitlab:8976511002",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "ashby:openai:681d205f-5b03-4d4d-a024-5ae7815bfde5",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
+    "at": "2026-12-15T19:37:40.524770+00:00",
     "fields": [
       "description"
     ]
   },
   {
-    "key": "ashby:openai:a4453a40-6853-4361-a7c0-99accafae797",
+    "key": "greenhouse:stripe:8485422",
     "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
+    "at": "2026-12-15T19:37:40.524770+00:00"
   },
   {
-    "key": "ashby:clickup:65ad1097-40f8-466d-aaaf-cc40b9521c74",
+    "key": "greenhouse:stripe:8477562",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:stripe:8354566",
     "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
+    "at": "2026-12-15T19:37:40.524770+00:00"
   },
   {
-    "key": "ashby:snowflake:7576ec7f-01c9-41b9-b451-8cd43e62bf3b",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "title"
-    ]
-  },
-  {
-    "key": "ashby:snowflake:9b20c768-ca5a-48b0-886a-1dbd8a283c68",
+    "key": "greenhouse:stripe:8399738",
     "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
+    "at": "2026-12-15T19:37:40.524770+00:00"
   },
   {
-    "key": "greenhouse:databricks:8919008002",
+    "key": "greenhouse:datadog:8238132",
     "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:databricks:8407875002",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
+    "at": "2026-12-15T19:37:40.524770+00:00",
     "fields": [
       "description",
       "source_updated_at"
     ]
   },
   {
-    "key": "greenhouse:databricks:8569562002",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
+    "key": "greenhouse:mongodb:8473744",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
   },
   {
-    "key": "greenhouse:deliveroo:8206037",
+    "key": "greenhouse:mongodb:8462970",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:okta:7013739",
     "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "source_updated_at"
+    ]
+  },
+  {
+    "key": "greenhouse:okta:8464067",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:twilio:8405807",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:twilio:8405799",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:airbnb:7975743",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "source_updated_at"
+    ]
+  },
+  {
+    "key": "greenhouse:pinterest:8470797",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
     "fields": [
       "description",
       "source_updated_at",
@@ -246,1697 +88,165 @@
     ]
   },
   {
-    "key": "greenhouse:elastic:8337827",
+    "key": "greenhouse:pinterest:8130619",
     "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:monzo:8488070",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:reddit:8486463",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:reddit:7961154",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:toast:8488222",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:toast:8488174",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:toast:8488172",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:toast:8488148",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:toast:8488233",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:toast:8488232",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:toast:8486754",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
+    "at": "2026-12-15T19:37:40.524770+00:00",
     "fields": [
       "description",
       "source_updated_at"
     ]
   },
   {
-    "key": "greenhouse:coursera:6266909004",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
+    "key": "greenhouse:pinterest:8268923",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
   },
   {
-    "key": "ashby:crusoe:59824ec7-64a5-433f-894f-e488613b5fca",
+    "key": "greenhouse:coinbase:8325213",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:dropbox:8457829",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:dropbox:8457830",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:gitlab:8983737002",
     "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "description",
+      "source_updated_at",
+      "title"
+    ]
+  },
+  {
+    "key": "greenhouse:gitlab:8971680002",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:gitlab:8982284002",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "ashby:openai:f4e8a433-ae96-44ac-a7f9-97070335395f",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "context_candidate",
+      "description",
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:openai:8ac9a248-4069-45cc-a00e-82f22f1e7ed2",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
     "fields": [
       "location"
     ]
   },
   {
-    "key": "ashby:crusoe:5397415c-99c9-4f74-ba25-db1f89cde101",
+    "key": "ashby:openai:681d205f-5b03-4d4d-a024-5ae7815bfde5",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "description"
+    ]
+  },
+  {
+    "key": "ashby:openai:f0529a1d-fb6a-4229-a590-8caff1785bb3",
     "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
+    "at": "2026-12-15T19:37:40.524770+00:00"
   },
   {
-    "key": "ashby:lightspeedhq:c3715910-88c1-447d-a6f1-7927c18f1286",
+    "key": "ashby:openai:2f98ffeb-de34-48c5-845b-dacd69827da6",
     "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
+    "at": "2026-12-15T19:37:40.524770+00:00"
   },
   {
-    "key": "ashby:lightspeedhq:e679787f-6e87-4c9b-a1d4-d85f4b5d3659",
+    "key": "ashby:vanta:7816b5fe-e916-43b8-9200-d0d45298ba9f",
     "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
+    "at": "2026-12-15T19:37:40.524770+00:00"
   },
   {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6222299004",
+    "key": "ashby:snowflake:b99ba76c-0938-4a41-931b-d1fb2543126c",
     "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
+    "at": "2026-12-15T19:37:40.524770+00:00",
     "fields": [
-      "source_updated_at"
+      "title"
     ]
   },
   {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6226457004",
+    "key": "ashby:snowflake:a7e02b19-d103-4ebe-9346-4f7be0b89949",
     "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
+    "at": "2026-12-15T19:37:40.524770+00:00",
     "fields": [
-      "source_updated_at"
+      "context_candidate",
+      "description",
+      "location",
+      "source_posted_at",
+      "title"
     ]
   },
   {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6017275004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6234944004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6231005004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6015683004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6235946004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6122462004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6270453004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6268198004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6237074004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6232183004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6275227004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6097849004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6251308004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6237981004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6147057004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6252099004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6250762004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6250753004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6147069004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5556304004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6116526004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6098184004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6270269004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6251304004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6191589004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6136852004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5985221004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6236996004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6146065004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6281691004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6270334004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6256284004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6272456004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6117397004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6277269004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6191600004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6140335004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6206647004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6223199004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5528946004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6264103004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6215610004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6223716004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6240814004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6235942004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6223195004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6226719004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6281695004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6240810004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6206009004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6250620004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6181183004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6262298004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6224549004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6226482004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6284008004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6238145004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6281685004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6193119004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6264128004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6266935004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6237080004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6199051004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6191923004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5985600004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6216933004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6267284004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6214091004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6206007004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6203133004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6270451004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6251202004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6223950004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6203038004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6128030004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6223952004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5743956004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5755168004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6225249004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6240818004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6176305004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6207208004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6223145004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6186162004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6203030004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6266578004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6167071004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6279420004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6288445004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6282401004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6173877004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5849862004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6199061004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6260709004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6191608004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5983598004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6177582004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6145085004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6240473004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6193115004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6193117004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5832064004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6229772004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6142826004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6207726004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6254196004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6185512004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6241658004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5988338004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5976661004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6241733004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6241732004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6104596004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6208604004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6232155004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6128869004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6254198004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6221199004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6232177004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6192774004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5837061004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6277058004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6218031004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5976696004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6281693004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6232157004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6015203004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6269318004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6269317004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6206005004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6235923004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6145091004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6121689004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6017268004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6279002004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6267314004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6176297004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6211665004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6151876004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6232171004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6232163004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6276085004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6104878004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5988572004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6260722004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6216927004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6191587004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6240816004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6173454004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6260715004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6232173004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6277272004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5996147004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6237579004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6232175004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6113799004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6232151004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5778928004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5743955004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6275231004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6124257004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:5678002004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6208569004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6225218004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6218037004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6210439004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6225845004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6147288004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6141163004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6233298004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6239791004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6219259004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6212849004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6226453004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6237577004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6233282004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6260705004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6282010004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6261577004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6210459004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6261573004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sonyinteractiveentertainmentglobal:6241763004",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
+    "key": "ashby:snowflake:b829a2ed-e034-4b0a-a9c2-138b1e577f5b",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
   },
   {
-    "key": "greenhouse:spacex:8934257002",
+    "key": "ashby:snowflake:f596649b-757c-446c-8f2b-1ee3b5c0cd13",
     "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
+    "at": "2026-12-15T19:37:40.524770+00:00",
     "fields": [
       "description",
-      "source_updated_at"
+      "location",
+      "title"
     ]
   },
   {
-    "key": "greenhouse:spacex:8931482002",
+    "key": "greenhouse:anthropic:5511626008",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:anthropic:5504358008",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:anthropic:5310731008",
     "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
+    "at": "2026-12-15T19:37:40.524770+00:00",
     "fields": [
-      "description",
       "source_updated_at"
     ]
   },
   {
-    "key": "greenhouse:spacex:8986038002",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:spacex:8987171002",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:spacex:8987177002",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:spacex:8987149002",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:spacex:8805433002",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:spacex:8871597002",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:spacex:8987175002",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:spacex:8569969002",
+    "key": "greenhouse:anthropic:5498173008",
     "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
+    "at": "2026-12-15T19:37:40.524770+00:00"
   },
   {
-    "key": "lever:extremenetworks:3aeb5ab3-5407-464a-be6a-7419e80849fd",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "smartrecruiters:turnertownsend:744000155518385",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "smartrecruiters:turnertownsend:744000155506719",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:sumup:8986526002",
+    "key": "greenhouse:databricks:8937118002",
     "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "description",
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:sumup:8972153002",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "description",
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:zscaler:5287744007",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
+    "at": "2026-12-15T19:37:40.524770+00:00",
     "fields": [
       "source_updated_at"
     ]
   },
   {
-    "key": "greenhouse:zscaler:5316748007",
+    "key": "greenhouse:databricks:8199399002",
     "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "description",
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:zscaler:5316746007",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "description",
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:zscaler:5312770007",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "description",
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:zscaler:5281290007",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
+    "at": "2026-12-15T19:37:40.524770+00:00",
     "fields": [
       "description",
       "source_updated_at",
@@ -1944,47 +254,300 @@
     ]
   },
   {
-    "key": "greenhouse:zscaler:5327644007",
-    "kind": "NEW",
-    "at": "2026-12-15T18:37:38.809957+00:00"
+    "key": "greenhouse:databricks:8371312002",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
   },
   {
-    "key": "greenhouse:zscaler:5208398007",
+    "key": "greenhouse:databricks:8494156002",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:databricks:8494154002",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:databricks:8341313002",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:databricks:8494155002",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:elastic:8260393",
     "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
+    "at": "2026-12-15T19:37:40.524770+00:00",
     "fields": [
-      "description",
+      "location",
       "source_updated_at"
     ]
   },
   {
-    "key": "greenhouse:zscaler:5292849007",
+    "key": "greenhouse:elastic:8249839",
     "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
-    "fields": [
-      "description",
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:zscaler:5199283007",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:zscaler:5304531007",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-15T18:37:38.809957+00:00"
-  },
-  {
-    "key": "greenhouse:rubrik:8433827",
-    "kind": "CHANGED",
-    "at": "2026-12-15T18:37:38.809957+00:00",
+    "at": "2026-12-15T19:37:40.524770+00:00",
     "fields": [
       "description",
       "location",
       "source_updated_at",
       "title"
+    ]
+  },
+  {
+    "key": "greenhouse:monzo:8488070",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "source_updated_at",
+      "title"
+    ]
+  },
+  {
+    "key": "greenhouse:toast:8477194",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "description",
+      "source_updated_at"
+    ]
+  },
+  {
+    "key": "greenhouse:toast:8477183",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "description",
+      "source_updated_at"
+    ]
+  },
+  {
+    "key": "greenhouse:toast:8405968",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "source_updated_at"
+    ]
+  },
+  {
+    "key": "greenhouse:toast:8485113",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "workday:salesforce:JR363564",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "workday:salesforce:JR368957",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "ashby:crusoe:234c4f43-1072-48d0-8e3e-abea34f4770f",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "description"
+    ]
+  },
+  {
+    "key": "ashby:crusoe:ffd76963-0fc3-4840-b915-2c69b55d4700",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "description",
+      "title"
+    ]
+  },
+  {
+    "key": "ashby:crusoe:3d396983-9895-4984-b4fb-2564b46d553e",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "description"
+    ]
+  },
+  {
+    "key": "ashby:lightspeedhq:10aa6de4-5439-44b8-8f21-ff90bdaacef3",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "ashby:lightspeedhq:db4188ae-94d8-46b5-ab40-5d75dd44e190",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:gongio:4734736006",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "source_updated_at"
+    ]
+  },
+  {
+    "key": "greenhouse:gongio:4711619006",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "description",
+      "source_updated_at"
+    ]
+  },
+  {
+    "key": "greenhouse:spacex:8987259002",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:spacex:8986122002",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:spacex:8986103002",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:spacex:8987236002",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:spacex:8987260002",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:spacex:8987253002",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:spacex:8987265002",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:spacex:8987266002",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:spacex:8984316002",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:spacex:8987267002",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:spacex:8987235002",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:spacex:8987242002",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:spacex:8987251002",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:spacex:8987247002",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:spacex:8646129002",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:spacex:8642250002",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:spacex:8783945002",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "lever:cagents:3dd1e959-697f-4431-8863-715d39c0846b",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "lever:dnb:a2f9018d-3204-4d9f-b73b-570bb4f340ae",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "title"
+    ]
+  },
+  {
+    "key": "greenhouse:spacexglobal:8931351002",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "source_updated_at"
+    ]
+  },
+  {
+    "key": "greenhouse:fivetran:7894337003",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:fivetran:7894333003",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:fivetran:7894342003",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:fivetran:7790909003",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:newrelic:5497796008",
+    "kind": "NEW",
+    "at": "2026-12-15T19:37:40.524770+00:00"
+  },
+  {
+    "key": "greenhouse:zscaler:5239536007",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "description",
+      "source_updated_at",
+      "title"
+    ]
+  },
+  {
+    "key": "greenhouse:zscaler:5315118007",
+    "kind": "CHANGED",
+    "at": "2026-12-15T19:37:40.524770+00:00",
+    "fields": [
+      "description",
+      "source_updated_at"
     ]
   }
 ]
