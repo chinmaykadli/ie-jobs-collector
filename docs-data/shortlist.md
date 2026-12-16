@@ -2,31 +2,31 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2630 | passed 385 | remote review 569 | excluded 1676
+Queue 2626 | passed 384 | remote review 568 | excluded 1674
 
-Tier 1 191 | Tier 2 194
+Tier 1 190 | Tier 2 194
 
-Exclusions: ALREADY_APPLIED 2, SALARY_BELOW_FLOOR 1, TITLE_NOT_LANE 1272, TITLE_OUT_OF_LEVEL 247, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
+Exclusions: ALREADY_APPLIED 2, SALARY_BELOW_FLOOR 1, TITLE_NOT_LANE 1272, TITLE_OUT_OF_LEVEL 245, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
-| 1 | EgisGroup | Maintenance Administration  | Meath, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 2 | Wayflyer | Strategic Account Manager | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 3 | openai | Regional Sales Manager, Scaled Ads Solutions | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 4 | datadog | Enterprise Customer Success Manager - Dublin | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 5 | datadog | Manager, Mid-Market Sales (South EMEA) | Amsterdam, The Netherlands; Dublin, Irel | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 6 | datadog | Technical Account Manager 2 - Dublin/London | Dublin, Ireland; London, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 7 | datadog | Technical Account Manager 3 - Dublin/London | Dublin, Ireland; London, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 8 | abbvie | API Operations Specialist (Part Time)  | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 9 | toast | Customer Care Expert - Enterprise | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 10 | volkswagengroupireland | Junior Sales Executive - George Corbett Motors | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 11 | bjakcareer | Product Manager - AI Finance | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 12 | bjakcareer | Product Manager - AI Investing | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 13 | bjakcareer | Product Manager - AI Neobank App | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 14 | bjakcareer | Product Manager - AI Stockbroking | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 15 | bjakcareer | Technical Product Manager | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 16 | mongodb | Commercial Account Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 17 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 1 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 2 | EgisGroup | Maintenance Administration  | Meath, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 3 | Wayflyer | Strategic Account Manager | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 4 | openai | Regional Sales Manager, Scaled Ads Solutions | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 5 | datadog | Enterprise Customer Success Manager - Dublin | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 6 | datadog | Manager, Mid-Market Sales (South EMEA) | Amsterdam, The Netherlands; Dublin, Irel | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 7 | datadog | Technical Account Manager 2 - Dublin/London | Dublin, Ireland; London, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 8 | datadog | Technical Account Manager 3 - Dublin/London | Dublin, Ireland; London, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 9 | abbvie | API Operations Specialist (Part Time)  | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 10 | toast | Customer Care Expert - Enterprise | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 11 | volkswagengroupireland | Junior Sales Executive - George Corbett Motors | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 12 | bjakcareer | Product Manager - AI Finance | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 13 | bjakcareer | Product Manager - AI Investing | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 14 | bjakcareer | Product Manager - AI Neobank App | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 15 | bjakcareer | Product Manager - AI Stockbroking | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 16 | bjakcareer | Technical Product Manager | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 17 | mongodb | Commercial Account Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 18 | stripe | Administrative Coordinator | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 19 | stripe | Sales Strategy & Operations, Sales Strategy & Operations Analyst | Dublin  | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 20 | stripe | Strategy and Analytics Business Partner | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
@@ -51,4 +51,4 @@ Exclusions: ALREADY_APPLIED 2, SALARY_BELOW_FLOOR 1, TITLE_NOT_LANE 1272, TITLE_
 | 39 | spacexglobal | Manager, Starlink Customer Success (Europe, Middle East & Africa) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 40 | spacexglobal | Starlink Business Operations Manager (Europe Growth) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 
-Plus 345 more in the JSON.
+Plus 344 more in the JSON.
