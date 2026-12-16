@@ -11,12 +11,22 @@ import pathlib
 import re
 import time
 import unittest
+import urllib.error
 import urllib.parse as U
 import urllib.request as R
 import urllib.robotparser
 import xml.etree.ElementTree as ET
 
 UA = 'PersonalJobFeedResearch/0.1'
+# Identifies the bot while staying in the documented non-browser form, so a
+# WAF is less likely to answer a public sitemap with an HTML challenge page.
+HEADERS = {
+    'User-Agent': 'Mozilla/5.0 (compatible; ' + UA + '; '
+                  '+https://github.com/chinmaykadli/ie-jobs-collector)',
+    'Accept': 'application/xml,text/xml,text/html;q=0.9,*/*;q=0.8',
+    'Accept-Language': 'en-IE,en;q=0.9',
+}
+HTML_BODY = re.compile(rb'^\s*(?:<!doctype\s+html|<html)', re.I)
 ATLAS = 'https://www.jobs.atlascopcogroup.com'
 WF = 'https://workfinder.ie'
 SOURCES = [
@@ -81,20 +91,35 @@ def parse_job(raw, url, provider):
     return dict(title=title,description=text,location='Ireland publisher listing, employer location needs review',company='UNRESOLVED_FROM_PUBLISHER',publisher_posted_at=m.group(1),timestamp_semantics='AGGREGATOR_PUBLISHED_DATE_NOT_ORIGINAL',canonical_status='AGGREGATOR_ONLY_EMPLOYER_VERIFICATION_REQUIRED')
 
 class Client:
+    """Shared bounded HTTP client for the agency and supplemental lanes.
+
+    Robots is fetched once per host. A robots file that is definitively absent
+    (404/410) allows crawling: a missing file is permission, not a block. A
+    transport failure still defers the source, because absence cannot be
+    proven from a timeout. An HTML body where a sitemap was expected is
+    reported as blocked instead of surfacing as an XML schema error."""
     def __init__(self): self.robots={}
-    def get(self,url):
+    def _robots(self,base):
+        rp=urllib.robotparser.RobotFileParser(base+'/robots.txt')
+        try:
+            with R.urlopen(R.Request(base+'/robots.txt',headers=HEADERS),timeout=20) as r:
+                rp.parse(r.read(100000).decode('utf-8','replace').splitlines())
+        except urllib.error.HTTPError as e:
+            if e.code in (404,410): rp.parse([])
+            else: raise ValueError('Robots unavailable, deferred: '+str(e))
+        except Exception as e:
+            raise ValueError('Robots unavailable, deferred: '+str(e))
+        return rp
+    def get(self,url,xml=False):
         origin=U.urlsplit(url); base=origin.scheme+'://'+origin.netloc
-        if base not in self.robots:
-            rp=urllib.robotparser.RobotFileParser(base+'/robots.txt')
-            try:
-                with R.urlopen(R.Request(base+'/robots.txt',headers={'User-Agent':UA}),timeout=20) as r: rp.parse(r.read(100000).decode().splitlines())
-            except Exception as e: raise ValueError('Robots unavailable, deferred: '+str(e))
-            self.robots[base]=rp
-        if not self.robots[base].can_fetch(UA,url): raise ValueError('Robots disallows this path')
+        if base not in self.robots: self.robots[base]=self._robots(base)
+        if not self.robots[base].can_fetch(HEADERS['User-Agent'],url): raise ValueError('Robots disallows this path')
         time.sleep(1)
-        with R.urlopen(R.Request(url,headers={'User-Agent':UA}),timeout=20) as r:
+        with R.urlopen(R.Request(url,headers=HEADERS),timeout=20) as r:
             raw=r.read(4000000)
             if len(raw)==4000000: raise ValueError('Response exceeds safe bound')
+            if xml and HTML_BODY.match(raw):
+                raise ValueError('BLOCKED_HTML_NOT_SITEMAP: HTML challenge page returned for a sitemap URL')
             return raw.decode('utf-8','replace'),r.status
 
 def run(destination):
@@ -105,7 +130,7 @@ def run(destination):
     for sid,url,provider in SOURCES:
         receipt=dict(source=sid,source_url=url,checked_at=now,qualification_state='NOT_ASSESSED')
         try:
-            raw,status=client.get(url); links,proof=discover(raw,url,provider); receipt.update(proof,http_status=status,discovered=len(links),status='OK_BOUNDED',details_fetched=0,detail_failures=[])
+            raw,status=client.get(url,xml=provider=='successfactors'); links,proof=discover(raw,url,provider); receipt.update(proof,http_status=status,discovered=len(links),status='OK_BOUNDED',details_fetched=0,detail_failures=[])
             # No title prefilter: all discovered rows remain pending, including old rows.
             for link in links:
                 previous=jobs.get(link,{})

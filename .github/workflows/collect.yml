@@ -40,6 +40,10 @@ jobs:
       - name: run collector
         if: steps.hour_guard.outputs.skip != 'true'
         run: python3 run_collector.py --sources sources.json --output out
+      - name: prescreen queue into a ranked daily shortlist
+        if: steps.hour_guard.outputs.skip != 'true'
+        continue-on-error: true
+        run: python3 prescreen.py --queue out/raw-irish-queue.json --applied applied.json --out out/shortlist.json --md out/shortlist.md
       - name: commit public job data and state
         if: steps.hour_guard.outputs.skip != 'true'
         run: |
@@ -52,6 +56,8 @@ jobs:
             git reset --hard origin/${{ github.ref_name }}
             mkdir -p docs-data state
             cp out/raw-irish-queue.json out/last-changes.json out/health.json docs-data/
+            # The shortlist is optional: a prescreen failure must not block the data commit.
+            if [ -f out/shortlist.json ]; then cp out/shortlist.json out/shortlist.md docs-data/; fi
             gzip -9 -c out/state.json > state/state.json.gz
             git add docs-data/ state/
             if git diff --cached --quiet; then

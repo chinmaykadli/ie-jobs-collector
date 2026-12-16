@@ -35,20 +35,29 @@ def failure_backoff(error, sid, streak):
     # streak-scaled windows replace hourly re-hammering so a hot board cannot get
     # the runner egress flagged for every other source. Healthy boards (streak<3)
     # keep the base delay; other ATSs are untouched.
-    base = retry_delay(error)
+    raw = retry_delay(error)
     if sid.split(':',1)[0] in ('workday','rippling'):
-        if streak >= 10: base = max(base, 24*3600)   # park a day after persistent failure
-        elif streak >= 6: base = max(base, 12*3600)
-        elif streak >= 3: base = max(base, 6*3600)
-    return base
+        scaled = 3600
+        if streak >= 10: scaled = 6*3600
+        elif streak >= 6: scaled = 3*3600
+        # Park at most six hours on our own account: a 24h park turned a
+        # transient 429 into a board that never came back (streaks of 68).
+        # A server Retry-After is still honoured in full.
+        return min(max(raw, scaled), max(6*3600, raw))
+    return raw
 
 # Workday subset rotation: 29+ cxs boards share runner egress, so hourly sweeps
 # trip Workday rate limits (429 storms). Each Workday board fetches only in its
 # deterministic 3-hourly slot; rotated-away sources keep prior state and report
 # as ROTATED (not degraded, no stale/ERROR marking).
-ROTATION_N=3
+ROTATION_N=8
 def _rotation_slot(sid,n=ROTATION_N):
     return int(hashlib.sha1(sid.encode()).hexdigest(),16)%n
+
+def _jitter(sid, span):
+    """Deterministic per-source jitter in seconds, so retries do not all land
+    on the same minute of the hour."""
+    return int(hashlib.sha1(('jitter:'+sid).encode()).hexdigest(),16)%span
 
 LANES = re.compile(r'\b(operations?|operational|project|program(me)?|pmo|business|strategy|strategic|analyst|coordinat\w*|implementation|onboarding|customer|client|enablement|supply|procurement|planning|quality|process|partnership|commercial|founder|chief of staff|account|revenue|sales|technical support|graduate)\b', re.I)
 
@@ -185,6 +194,10 @@ def ingest(sources, destination, fetcher=None):
     dest=pathlib.Path(destination);dest.mkdir(parents=True,exist_ok=True)
     p=dest/'state.json';old=json.loads(p.read_text()) if p.exists() else {'jobs':{},'sources':{}}
     state=json.loads(json.dumps(old));health=[];changes=[];fresh_sources=set();now=datetime.now(timezone.utc).isoformat()
+    # Circuit breaker: one Workday 429 in a run means the runner egress is
+    # already hot, so the remaining Workday boards are skipped for this run
+    # instead of hammering the same limit and deepening every streak.
+    workday_tripped=False
     for source in sources:
         sid=source['ats']+':'+source['token'];start=time.monotonic()
         previous_source=old['sources'].get(sid,{})
@@ -192,6 +205,9 @@ def ingest(sources, destination, fetcher=None):
         retry_at=previous_source.get('next_attempt_at')
         if not fetcher and retry_at and now<retry_at:
             health.append(receipt|{'source':sid,'status':'BACKOFF','next_attempt_at':retry_at,'last_success_at':previous_source.get('last_success_at'),'failure_reason':previous_source.get('error','Backoff active')});continue
+        if not fetcher and source.get('ats')=='workday' and workday_tripped:
+            health.append(receipt|{'source':sid,'status':'RATE_LIMITED_SKIPPED','last_success_at':previous_source.get('last_success_at'),'failure_reason':'Workday rate limit hit earlier in this run; board skipped, streak unchanged'})
+            continue
         if not fetcher and source.get('ats')=='workday' and ROTATION_N>1:
             slot=_rotation_slot(sid);hour_slot=datetime.now(timezone.utc).hour%ROTATION_N
             if slot!=hour_slot:
@@ -263,7 +279,8 @@ def ingest(sources, destination, fetcher=None):
                 if key.startswith(sid+':'): record.update(stale=True,source_status='ERROR',last_check_at=now)
             receipt.update(failure_reason=str(e),failure_streak=previous_source.get('failure_streak',0)+1)
             if isinstance(e,urllib.error.HTTPError): receipt['http_status']=e.code
-            state['sources'][sid]=previous_source|{'failure_streak':receipt['failure_streak'],'status':'ERROR','last_attempt_at':now,'error':str(e),'next_attempt_at':datetime.fromtimestamp(datetime.now(timezone.utc).timestamp()+failure_backoff(e,sid,receipt['failure_streak']),timezone.utc).isoformat()}
+            if isinstance(e,urllib.error.HTTPError) and e.code==429 and source.get('ats')=='workday': workday_tripped=True
+            state['sources'][sid]=previous_source|{'failure_streak':receipt['failure_streak'],'status':'ERROR','last_attempt_at':now,'error':str(e),'next_attempt_at':datetime.fromtimestamp(datetime.now(timezone.utc).timestamp()+failure_backoff(e,sid,receipt['failure_streak'])+_jitter(sid,900),timezone.utc).isoformat()}
             health.append(receipt|{'source':sid,'status':'ERROR','error':str(e),'last_success_at':previous_source.get('last_success_at'),'seconds':round(time.monotonic()-start,3)})
     state['checked_at']=now
     active=[j for j in state['jobs'].values() if j['active'] and j['irish_location_match']]
@@ -280,6 +297,7 @@ def ingest(sources, destination, fetcher=None):
                    review_backlog={'unreviewed_count':len(unreviewed),'oldest_unreviewed_first_seen_at':oldest,'oldest_unreviewed_age_days':round((datetime.fromisoformat(now)-datetime.fromisoformat(oldest)).total_seconds()/86400,1) if oldest else 0})
     summary.update(source_receipt_schema_version=3,
                    degraded_sources=[h['source'] for h in health if h['status'] in ['ERROR','BACKOFF','DEGRADED_PARTIAL']],
+                   not_polled_this_run=[h['source'] for h in health if h['status'] in ['ROTATED','RATE_LIMITED_SKIPPED']],
                    pagination_unverified_sources=[h['source'] for h in health if h['pagination_state']=='NOT_VERIFIED'],
                    qualification_state='NOT_ASSESSED',qualified_count=None)
     # The atomic state file is the recovery authority, including bounded journal and health.

@@ -110,9 +110,9 @@ FULL_LIST_CONTRACTS = {
 def _rippling_multilocation_ok(rows, ids):
     """Rippling lists one row per (job, location) under the same uuid.
     Accept repeated uuids only when every repeat group has an identical
-    entire non-location payload and distinct, nonempty workLocation
-    labels. Conflicts, missing ids, empty labels and exact repeated rows
-    stay fail-closed."""
+    entire non-location payload and nonempty workLocation labels. Repeated
+    labels are accepted (the provider repeats rows); conflicting payloads,
+    missing ids and empty labels stay fail-closed."""
     groups = {}
     for row, jid in zip(rows, ids):
         groups.setdefault(str(jid), []).append(row)
@@ -130,8 +130,10 @@ def _rippling_multilocation_ok(rows, ids):
                 return False
             labels.append(label.strip())
             stripped.append({k: v for k, v in row.items() if k != 'workLocation'})
-        if len(set(labels)) != len(labels):
-            return False
+        # A provider may repeat a location row (live Rippling board on
+        # 16 Dec 2026 listed 'New York, NY' twice under one uuid). Repeats are
+        # redundant, not contradictory, so they are accepted; conflicting
+        # non-location fields still fail closed below.
         if any(s != stripped[0] for s in stripped[1:]):
             return False
     return True

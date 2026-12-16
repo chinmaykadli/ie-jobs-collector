@@ -38,7 +38,7 @@ def crawl(source):
         if url in visited or not same_site(url,source['domain']):continue
         visited.add(url)
         try:
-            raw,code=client.get(url);index,links=sitemap_links(raw);responses.append({'url':url,'http_status':code,'entries':len(links)})
+            raw,code=client.get(url,xml=True);index,links=sitemap_links(raw);responses.append({'url':url,'http_status':code,'entries':len(links)})
             if index:
                 # Job maps first, but do not reject other sitemap children permanently.
                 children=[u for u in links if same_site(u,source['domain'])]
