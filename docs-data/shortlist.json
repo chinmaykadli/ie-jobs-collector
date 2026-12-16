@@ -1,20 +1,38 @@
 {
- "generated_at": "2026-12-16T22:42:55.331194+00:00",
+ "generated_at": "2026-12-16T23:42:32.852005+00:00",
  "today": "2026-12-16",
  "counts": {
-  "TITLE_NOT_LANE": 1272,
-  "YEARS_ABOVE_MAX": 130,
+  "TITLE_NOT_LANE": 1275,
   "TITLE_OUT_OF_LEVEL": 245,
+  "YEARS_ABOVE_MAX": 130,
   "ALREADY_APPLIED": 2,
   "WORK_RIGHTS_RESTRICTED": 24,
   "SALARY_BELOW_FLOOR": 1,
-  "PASSED": 384,
+  "PASSED": 385,
   "PASSED_TIER1": 190,
-  "PASSED_TIER2": 194,
-  "REMOTE_REVIEW": 568,
-  "QUEUE": 2626
+  "PASSED_TIER2": 195,
+  "REMOTE_REVIEW": 569,
+  "QUEUE": 2631
  },
  "shortlist": [
+  {
+   "company": "Salesforce",
+   "title": "Business Development Rep",
+   "location": "Ireland - Dublin",
+   "job_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Business-Development-Rep_JR372414",
+   "apply_url": null,
+   "lane": "TIER2",
+   "ats": "workday",
+   "first_seen_at": "2026-12-16T23:37:41.104642+00:00",
+   "last_changed_at": "2026-12-16T23:37:41.104642+00:00",
+   "application_deadline": null,
+   "application_deadline_snippet": null,
+   "flags": [
+    "SALARY_NOT_STATED",
+    "DEADLINE_NOT_STATED"
+   ],
+   "dedupe_state": "VERIFIED"
+  },
   {
    "company": "solarwinds",
    "title": "Manager, Customer Success ",
@@ -7069,6 +7087,13 @@
  ],
  "remote_review": [
   {
+   "company": "snowflake",
+   "title": "AI/ML Consulting Manager",
+   "location": "AU-Sydney; CA-Alberta-Remote",
+   "job_url": "https://jobs.ashbyhq.com/snowflake/be98e986-1fef-4ea9-8921-442137354ed8",
+   "lane": "TIER2"
+  },
+  {
    "company": "gitlab",
    "title": "Business Development Representative, Japan",
    "location": "Remote, Japan",
@@ -11061,6 +11086,38 @@
    "job_url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Ireland---Dublin---Grange-Castle/Process-Technician--11-Month-Contract-_4969373-1",
    "reason": "TITLE_NOT_LANE",
    "evidence": "Process Technician (11-Month Contract)"
+  },
+  {
+   "company": "Salesforce",
+   "title": "Cloud Account Executive 6",
+   "location": "Ireland - Dublin",
+   "job_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Cloud-Account-Executive-6_JR372416",
+   "reason": "TITLE_NOT_LANE",
+   "evidence": "Cloud Account Executive 6"
+  },
+  {
+   "company": "Salesforce",
+   "title": "Cloud Account Executive 8",
+   "location": "Ireland - Dublin",
+   "job_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Cloud-Account-Executive-8_JR372419",
+   "reason": "TITLE_NOT_LANE",
+   "evidence": "Cloud Account Executive 8"
+  },
+  {
+   "company": "Salesforce",
+   "title": "Director, Solution Engineering",
+   "location": "Ireland - Dublin",
+   "job_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Director--Solution-Engineering_JR363771",
+   "reason": "TITLE_NOT_LANE",
+   "evidence": "Director, Solution Engineering"
+  },
+  {
+   "company": "veeva",
+   "title": "Senior Implementation Consultant – Pharmacovigilance / Safety Systems (Remote)",
+   "location": "Ireland - Dublin",
+   "job_url": "https://jobs.lever.co/veeva/bbf6a33c-f015-4fcd-a75f-81e46a807db6",
+   "reason": "TITLE_OUT_OF_LEVEL",
+   "evidence": "Senior Implementation Consultant – Pharmacovigilance / Safety Systems (Remote)"
   },
   {
    "company": "asana",
@@ -24085,14 +24142,6 @@
    "job_url": "https://jobs.lever.co/veeva/a0eda44d-a71c-4fc5-b13a-89a8c7d07225",
    "reason": "TITLE_NOT_LANE",
    "evidence": "Senior Consultant - Migration Architect"
-  },
-  {
-   "company": "veeva",
-   "title": "Senior Implementation Consultant – Pharmacovigilance / Safety Systems (Remote)",
-   "location": "Ireland - Dublin",
-   "job_url": "https://jobs.lever.co/veeva/bbf6a33c-f015-4fcd-a75f-81e46a807db6",
-   "reason": "TITLE_OUT_OF_LEVEL",
-   "evidence": "Senior Implementation Consultant – Pharmacovigilance / Safety Systems (Remote)"
   },
   {
    "company": "version1",
