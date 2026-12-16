@@ -33,6 +33,11 @@ class LaneTest(unittest.TestCase):
         self.assertIsNone(prescreen.lane('Account Executive, SMB (DACH)'))
         self.assertIsNone(prescreen.lane('Sr. Legal Counsel, International Public Sector'))
         self.assertIsNone(prescreen.lane('Technical Recruiter'))
+        self.assertIsNone(prescreen.lane('Recruiting Coordinator (12-Month Fixed Term Contract)'))
+        self.assertIsNone(prescreen.lane('Talent Engagement Marketing Manager'))
+        # Procurement sourcing is his lane and must survive the recruiting veto.
+        self.assertEqual(prescreen.lane('Strategic Sourcer'), 'TIER1')
+        self.assertEqual(prescreen.lane('Associate Sourcing Manager'), 'TIER1')
         self.assertEqual(prescreen.lane('Sales Strategy & Operations'), 'TIER1')
 
     def test_lab_and_manual_trades_are_vetoed(self):

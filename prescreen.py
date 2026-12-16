@@ -63,7 +63,7 @@ VETO = re.compile(
     r'sre|technician|mechanic|electrician|nurse|driver|chef|lab|principal|'
     r'staff|qc|microbiology|micro|chemistry|chemical|clinical|phlebotom\w*|'
     r'general operative|operative|warehouse operative|cleaner|security officer|'
-    r'recruiter|recruitment|talent acquisition|talent partner|counsel|lawyer|'
+    r'recruit\w*|talent|counsel|lawyer|'
     r'solicitor|legal|paralegal|account executive|sales development|'
     r'business development representative|barista)\b', re.I)
 OUT_OF_LEVEL = re.compile(
