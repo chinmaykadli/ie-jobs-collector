@@ -18,6 +18,7 @@ MONTHS = {m: i for i, m in enumerate(
     ('january february march april may june july august september october '
      'november december').split(), 1)}
 MONTH_RE = '|'.join(list(MONTHS) + [m[:3] for m in MONTHS])
+ABBREV = {full[:3]: num for full, num in MONTHS.items()}
 
 PATTERNS = (
     # 15 December 2026 / 15th Dec 2026 / 15 Dec 26
@@ -34,7 +35,10 @@ WINDOW = 150  # days ahead a stated deadline is still plausible
 
 
 def _month_num(name):
-    return MONTHS.get(name.lower()) or MONTHS.get(name.lower()[:3])
+    # '16 Dec 2026' is the common Irish form; before this only full month
+    # names resolved, so every abbreviated deadline parsed to None.
+    name = name.lower().rstrip('.')
+    return MONTHS.get(name) or ABBREV.get(name[:3])
 
 
 def _valid(day, month, year, today):

@@ -23,10 +23,14 @@ class RipplingLocationProof(unittest.TestCase):
         state, _ = full_list_pagination(rows, SRC)
         self.assertEqual(state, 'INCOMPLETE')
 
-    def test_exact_repeated_row_fails_closed(self):
-        rows = [row('a', 'Dublin, Ireland'), row('a', 'Dublin, Ireland')]
-        state, _ = full_list_pagination(rows, SRC)
-        self.assertEqual(state, 'INCOMPLETE')
+    def test_repeated_location_label_is_accepted(self):
+        # Live Rippling board, 16 Dec 2026: one uuid listed 'New York, NY'
+        # twice in a 20-row group. A repeated label is redundant, not
+        # contradictory, and it was parking the whole source as INCOMPLETE.
+        rows = [row('a', 'Dublin, Ireland'), row('a', 'Dublin, Ireland'), row('b', 'Cork')]
+        state, proof = full_list_pagination(rows, SRC)
+        self.assertEqual(state, 'COMPLETE_EXPLICIT')
+        self.assertTrue(proof['multilocation_merge'])
 
     def test_missing_id_fails_closed(self):
         rows = [row('a', 'Dublin, Ireland'), {'name': 'Analyst',

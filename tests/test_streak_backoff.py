@@ -10,12 +10,15 @@ class TestStreakBackoff(unittest.TestCase):
         self.assertEqual(failure_backoff(Exception('x'), 'workday:pwc', 1), 3600)
         self.assertEqual(failure_backoff(Exception('x'), 'workday:pwc', 2), 3600)
 
-    def test_streak_tiers_for_workday_and_rippling(self):
+    def test_streak_tiers_are_capped_at_six_hours(self):
+        # A 24h self-imposed park turned a transient 429 into a board that
+        # never came back: workday:pwc reached a failure streak of 68 and last
+        # succeeded on 1 Dec 2026. Our own parking now caps at six hours.
         e = Exception('x')
-        self.assertEqual(failure_backoff(e, 'workday:pwc', 3), 6*3600)
-        self.assertEqual(failure_backoff(e, 'rippling:rippling', 6), 12*3600)
-        self.assertEqual(failure_backoff(e, 'workday:accenture', 10), 24*3600)
-        self.assertEqual(failure_backoff(e, 'workday:pwc', 59), 24*3600)
+        self.assertEqual(failure_backoff(e, 'workday:pwc', 3), 3600)
+        self.assertEqual(failure_backoff(e, 'rippling:rippling', 6), 3*3600)
+        self.assertEqual(failure_backoff(e, 'workday:accenture', 10), 6*3600)
+        self.assertEqual(failure_backoff(e, 'workday:pwc', 59), 6*3600)
 
     def test_retry_after_floor_preserved(self):
         self.assertEqual(failure_backoff(self._err('90000'), 'workday:pwc', 20), 90000)
