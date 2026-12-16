@@ -43,7 +43,7 @@ jobs:
       - name: prescreen queue into a ranked daily shortlist
         if: steps.hour_guard.outputs.skip != 'true'
         continue-on-error: true
-        run: python3 prescreen.py --queue out/raw-irish-queue.json --applied applied.json --out out/shortlist.json --md out/shortlist.md
+        run: python3 prescreen.py --queue out/raw-irish-queue.json --applied applied-hashes.json --out out/shortlist.json --md out/shortlist.md
       - name: commit public job data and state
         if: steps.hour_guard.outputs.skip != 'true'
         run: |

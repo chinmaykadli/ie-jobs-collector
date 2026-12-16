@@ -126,6 +126,19 @@ class GateTest(unittest.TestCase):
         result = self.screen([job()], applied=applied)
         self.assertEqual(result['counts']['ALREADY_APPLIED'], 1)
 
+    def test_agency_parenthetical_is_stripped(self):
+        applied = [{'company': 'Abrivia (agency; client unnamed, well-known fleet management company)',
+                    'title': 'Operations Analyst'}]
+        result = self.screen([job(company='Abrivia')], applied=applied)
+        self.assertEqual(result['counts']['ALREADY_APPLIED'], 1)
+
+    def test_brand_parenthetical_is_stripped(self):
+        applied = [{'company': 'Analog Devices (ADI)', 'title': 'Process and Operations'}]
+        result = self.screen([job(company='Analog Devices', title='Process & Operations')],
+                             applied=applied)
+        # '&' against 'and' in the title still matches
+        self.assertEqual(result['counts']['ALREADY_APPLIED'], 1)
+
     def test_same_company_different_role_is_allowed(self):
         applied = [{'company': 'Acme', 'title': 'Supply Chain Planner'}]
         result = self.screen([job()], applied=applied)
@@ -168,6 +181,32 @@ class GateTest(unittest.TestCase):
         result = self.screen(rows)
         self.assertEqual([r['job_url'] for r in result['shortlist']],
                          ['https://x/jobs/3', 'https://x/jobs/2', 'https://x/jobs/1'])
+
+
+class HashedAppliedTest(unittest.TestCase):
+    ROWS = [{'company': 'Analog Devices (ADI)', 'title': 'Process and Operations'},
+            {'company': 'Abrivia (agency)', 'title': 'Operations Analyst'}]
+
+    def test_hash_file_matches_like_raw_rows(self):
+        import json as _json, tempfile, pathlib as _p
+        with tempfile.TemporaryDirectory() as d:
+            raw, hashed = _p.Path(d) / 'raw.json', _p.Path(d) / 'hashed.json'
+            raw.write_text(_json.dumps(self.ROWS))
+            prescreen.write_hashes(str(raw), str(hashed))
+            result = prescreen.prescreen([job(company='Analog Devices',
+                                              title='Process & Operations')],
+                                         _json.loads(hashed.read_text()),
+                                         dedupe_verified=True)
+            self.assertEqual(result['counts']['ALREADY_APPLIED'], 1)
+            text = hashed.read_text()
+            self.assertNotIn('Analog', text)
+            self.assertNotIn('Abrivia', text)
+            self.assertNotIn('Operations', text)
+
+    def test_hash_file_carries_no_personal_fields(self):
+        hashes = prescreen.applied_hashes(self.ROWS)
+        self.assertEqual(len(hashes), 2)
+        self.assertTrue(all(len(h) == 64 for h in hashes))
 
 
 class RunTest(unittest.TestCase):

@@ -31,6 +31,7 @@ Usage:
       --applied applied.json --out out/shortlist.json --md out/shortlist.md
 """
 import argparse
+import hashlib
 import json
 import pathlib
 import re
@@ -87,19 +88,31 @@ WORK_RIGHTS = re.compile(
 FIGURE = r'(\d{1,3}(?:[,\s]\d{3})+|\d{2,3}(?:\.\d+)?k?)'
 SALARY = re.compile(
     r'(?:€|EUR\s?)\s?' + FIGURE + r'(?:\s*(?:-|–|to)\s*(?:€|EUR\s?)?\s?' + FIGURE + r')?', re.I)
+PARENTHETICAL = re.compile(r'\([^)]*\)|\[[^\]]*\]')
 COMPANY_SUFFIX = re.compile(
     r'\b(ltd|limited|teoranta|plc|inc|llc|gmbh|group|holdings|ireland|'
     r'international)\b', re.I)
 
 
 def company_key(name):
-    """Company name with legal suffixes removed, so 'ACME Ltd' and 'Acme' match."""
-    return COMPANY_SUFFIX.sub(' ', _norm(name)).strip()
+    """Company name reduced to the parent name for matching.
+
+    The applications log carries agency notes in parentheses, for example
+    "Abrivia (agency; client unnamed)" or "Analog Devices (ADI)", and the
+    queue carries the plain employer name, so a parenthetical is dropped
+    before legal suffixes ('Ltd', 'Limited', 'Teoranta', 'Group', ...)."""
+    # Parentheticals are stripped from the raw name: _norm turns punctuation
+    # into spaces, so the brackets would be gone before the match.
+    raw = PARENTHETICAL.sub(' ', str(name or ''))
+    return COMPANY_SUFFIX.sub(' ', _norm(raw)).strip()
 
 
 def _norm(value):
+    """Lowercase words, punctuation dropped, and the joining words removed so
+    'Process & Operations' matches 'Process and Operations'."""
     text = unicodedata.normalize('NFKD', str(value or ''))
-    return re.sub(r'[^a-z0-9]+', ' ', text.lower()).strip()
+    text = re.sub(r'[^a-z0-9]+', ' ', text.lower())
+    return re.sub(r'\s+', ' ', re.sub(r'\b(?:and|the)\b', ' ', text)).strip()
 
 
 def lane(title):
@@ -157,23 +170,37 @@ def salary_top(text):
     return max(values) if values else None
 
 
-def applied_keys(applied_rows):
-    """Lookup keys for roles already applied to: URL, and normalised
-    company+title. Company alone is deliberately not a key."""
-    urls, pairs = set(), set()
-    for row in applied_rows or []:
-        if not isinstance(row, dict):
-            continue
-        url = str(row.get('url') or '').strip()
-        if url:
-            urls.add(url.rstrip('/').lower())
-        company, title = company_key(row.get('company')), _norm(row.get('title'))
-        if company and title:
-            pairs.add(company + '|' + title)
-    return urls, pairs
+def _row_keys(row):
+    """Matching keys for one applied row: a URL key and a company+title key."""
+    keys = []
+    url = str(row.get('url') or '').strip().rstrip('/').lower()
+    if url:
+        keys.append('u:' + url)
+    company, title = company_key(row.get('company')), _norm(row.get('title'))
+    if company and title:
+        keys.append('p:' + company + '|' + title)
+    return keys
 
 
-def _gate(job, urls, pairs, max_years, floor):
+def applied_hashes(applied):
+    """SHA-256 of every matching key, from raw rows or an already-hashed file.
+
+    The published copy holds hashes only: the applications log is personal
+    history and this repo is public, so employer names and role titles never
+    leave the vault. A hash matches only the same normalised key, so the gate
+    behaves exactly as it does against the raw log."""
+    if isinstance(applied, dict):
+        raw = applied.get('sha256') or applied.get('hashes') or []
+        return {str(h).strip().lower() for h in raw if str(h).strip()}
+    hashes = set()
+    for row in applied or []:
+        if isinstance(row, dict):
+            for key in _row_keys(row):
+                hashes.add(hashlib.sha256(key.encode()).hexdigest())
+    return hashes
+
+
+def _gate(job, applied, max_years, floor):
     """Return (reason, evidence) for the first failed gate, else (None, None)."""
     if job.get('eligibility_review_state') != 'IRELAND_LOCATION_MATCHED' \
             and not job.get('irish_location_match'):
@@ -192,11 +219,10 @@ def _gate(job, urls, pairs, max_years, floor):
     rights = WORK_RIGHTS.search(job.get('description') or '')
     if rights:
         return 'WORK_RIGHTS_RESTRICTED', rights.group(0)[:120]
-    url = str(job.get('job_url') or job.get('url') or '').rstrip('/').lower()
-    if url and url in urls:
-        return 'ALREADY_APPLIED', url
-    if (company_key(job.get('company')) + '|' + _norm(title)) in pairs:
-        return 'ALREADY_APPLIED', 'same company and title'
+    for key in _row_keys({'url': job.get('job_url') or job.get('url'),
+                          'company': job.get('company'), 'title': title}):
+        if hashlib.sha256(key.encode()).hexdigest() in applied:
+            return 'ALREADY_APPLIED', 'matches an application already logged'
     return None, None
 
 
@@ -204,7 +230,7 @@ def prescreen(queue, applied=None, today=None, max_years=MAX_YEARS,
               floor=SALARY_FLOOR, dedupe_verified=True):
     """Split the queue into a ranked shortlist and excluded rows with reasons."""
     today = today or datetime.now(timezone.utc).date().isoformat()
-    urls, pairs = applied_keys(applied)
+    applied = applied_hashes(applied)
     shortlist, excluded, remote = [], [], []
     counts = {}
     for job in queue:
@@ -216,7 +242,7 @@ def prescreen(queue, applied=None, today=None, max_years=MAX_YEARS,
                            'location': job.get('location'), 'job_url': job.get('job_url'),
                            'lane': lane(job.get('title'))})
             continue
-        reason, evidence = _gate(job, urls, pairs, max_years, floor)
+        reason, evidence = _gate(job, applied, max_years, floor)
         if reason:
             counts[reason] = counts.get(reason, 0) + 1
             excluded.append({'company': job.get('company'), 'title': job.get('title'),
@@ -301,6 +327,17 @@ def to_markdown(result, limit=40):
     return '\n'.join(lines) + '\n'
 
 
+def write_hashes(applied_path, out_path):
+    """Convert a raw applied log into the hash-only file the repo publishes."""
+    rows = json.loads(pathlib.Path(applied_path).read_text())
+    hashes = sorted(applied_hashes(rows))
+    pathlib.Path(out_path).write_text(json.dumps(
+        {'note': 'SHA-256 of normalised applied-role keys; no employer names or titles',
+         'count': len(hashes), 'sha256': hashes}, indent=1) + '\n')
+    print(json.dumps({'hashes': len(hashes), 'out': str(out_path)}))
+    return hashes
+
+
 def run(queue_path, applied_path=None, out_json=None, out_md=None, **kwargs):
     queue = json.loads(pathlib.Path(queue_path).read_text())
     applied, verified = [], False
@@ -324,6 +361,11 @@ if __name__ == '__main__':
     parser.add_argument('--md', default='out/shortlist.md')
     parser.add_argument('--max-years', type=int, default=MAX_YEARS)
     parser.add_argument('--floor', type=int, default=SALARY_FLOOR)
+    parser.add_argument('--write-hashes', default=None,
+                        help='convert --applied into a hash-only file and exit')
     args = parser.parse_args()
+    if args.write_hashes:
+        write_hashes(args.applied, args.write_hashes)
+        raise SystemExit(0)
     run(args.queue, args.applied, args.out, args.md,
         max_years=args.max_years, floor=args.floor)

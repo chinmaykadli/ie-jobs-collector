@@ -84,3 +84,30 @@ robots.txt fetch.
 had an empty `application_deadline`. Abbreviations now resolve. The gain is
 small and honest: only 18 of 2,649 employer descriptions carry a deadline cue at
 all, and 2 resolve to a date after the fix.
+
+## 6. Recruiting and talent titles vetoed
+
+Two Recruiting Coordinator roles and a Talent Engagement Marketing Manager were
+passing the lane gate on the word in their title. The veto now covers
+`recruit\w*` and `talent`, so recruiter, recruitment, recruiting, talent
+acquisition, talent partner and talent engagement are all caught by one rule.
+Procurement sourcing is untouched: Strategic Sourcer and Associate Sourcing
+Manager still pass, because supply chain sourcing is his lane.
+
+## 7. Already-applied gate, published as hashes
+
+The applications log arrived on 16 Dec (636 rows, 140 with a URL, 496 with
+company plus title). The gate matches a URL, or a normalised company plus
+title: legal suffixes and agency parentheticals are stripped ("Abrivia
+(agency; client unnamed)" and "Analog Devices (ADI)" both reduce to the parent
+name) and joining words are dropped, so "Process & Operations" matches
+"Process and Operations". Company alone is never a match, because repeat
+companies were re-allowed on 4 Dec.
+
+This repository is public, and the applications log is personal history, so the
+committed file holds SHA-256 hashes of those normalised keys only
+(`applied-hashes.json`, 774 keys) and no employer names, titles or dates. The
+gate behaves identically: the same run gives the same 385 passing roles and the
+same 2 already-applied exclusions with the hash file as with the raw log.
+`python3 prescreen.py --applied <raw log> --write-hashes applied-hashes.json`
+regenerates it.
