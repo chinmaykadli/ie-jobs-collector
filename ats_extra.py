@@ -107,6 +107,11 @@ FULL_LIST_CONTRACTS = {
 
 
 
+# Fields that legitimately differ between rows of the same Workable job: the
+# provider lists one row per (job, country).
+WORKABLE_LOCATION_FIELDS = ('country', 'city', 'state', 'locations')
+
+
 def _rippling_multilocation_ok(rows, ids):
     """Rippling lists one row per (job, location) under the same uuid.
     Accept repeated uuids only when every repeat group has an identical
@@ -139,39 +144,82 @@ def _rippling_multilocation_ok(rows, ids):
     return True
 
 
-def full_list_pagination(payload, source):
-    """Returns (state, proof|None) for single-response full-list providers."""
+def _workable_multilocation_ok(rows, ids):
+    """Workable lists one row per (job, country) under the same shortcode.
+
+    The live Crown Global widget on 17 Dec 2026 returned 21 rows for 17
+    shortcodes, and every repeat group was identical apart from `country` and
+    `locations`. Normalization already merges those rows into one record with
+    the locations joined (`_merge_dupes`), so the proof has to accept them or
+    the board can never complete.
+
+    Accepted only when each repeat group matches on everything except the
+    location fields, at least one row in the group names a country, and the
+    repeats are a minority of the board: a provider replaying a page duplicates
+    every row, which is exactly what this proof exists to catch.
+    """
+    groups = {}
+    for row, jid in zip(rows, ids):
+        groups.setdefault(str(jid), []).append(row)
+    repeated = [group for group in groups.values() if len(group) > 1]
+    if not repeated:
+        return False
+    if len(groups) * 2 <= len(rows):
+        return False
+    for group in repeated:
+        stripped = []
+        for row in group:
+            if not isinstance(row, dict):
+                return False
+            stripped.append({k: v for k, v in row.items()
+                             if k not in WORKABLE_LOCATION_FIELDS})
+        if any(s != stripped[0] for s in stripped[1:]):
+            return False
+        if not any(isinstance(row.get('country'), str) and row['country'].strip()
+                   for row in group):
+            return False
+    return True
+
+
+def _full_list_verdict(payload, source):
+    """Returns (state, proof|None, reason) for single-response full-list providers."""
     if not source:
-        return None, None
+        return None, None, None
     contract = FULL_LIST_CONTRACTS.get(source.get('ats'))
     if contract is None:
-        return None, None
+        return None, None, None
     if contract['envelope'].startswith('dict'):
         if not isinstance(payload, dict) or not isinstance(payload.get('jobs'), list):
-            return 'NOT_VERIFIED', None
+            return 'NOT_VERIFIED', None, 'envelope is not the documented %s shape' % contract['envelope']
         rows = payload['jobs']
         if source.get('ats') == 'ashby' and not payload.get('apiVersion'):
-            return 'NOT_VERIFIED', None
+            return 'NOT_VERIFIED', None, 'envelope carries no apiVersion'
         if source.get('ats') == 'workable' and not isinstance(payload.get('name'), str):
-            return 'NOT_VERIFIED', None
+            return 'NOT_VERIFIED', None, 'envelope carries no account name'
         continuation = [k for k in CONTINUATION_KEYS if payload.get(k)]
     else:
         if not isinstance(payload, list):
-            return 'NOT_VERIFIED', None
+            return 'NOT_VERIFIED', None, 'envelope is not a top-level array'
         rows = payload
         continuation = []
     if continuation:
-        return 'INCOMPLETE', None
+        return 'INCOMPLETE', None, 'continuation field present: %s' % ', '.join(continuation)
     ids = [contract['ids'](j) if isinstance(j, dict) else None for j in rows]
     valid = all(type(jid) in (int, str) and str(jid).strip() for jid in ids)
     distinct = len({str(jid) for jid in ids})
     multilocation_merge = False
     if not valid:
-        return 'INCOMPLETE', None
+        missing = sum(1 for jid in ids if not (type(jid) in (int, str) and str(jid).strip()))
+        return 'INCOMPLETE', None, '%d of %d rows carry no stable id' % (missing, len(rows))
     if distinct != len(rows):
-        if not (source.get('ats') == 'rippling' and _rippling_multilocation_ok(rows, ids)):
-            return 'INCOMPLETE', None
-        multilocation_merge = True
+        if source.get('ats') == 'rippling' and _rippling_multilocation_ok(rows, ids):
+            multilocation_merge = True
+        elif source.get('ats') == 'workable' and _workable_multilocation_ok(rows, ids):
+            multilocation_merge = True
+        else:
+            return ('INCOMPLETE', None,
+                    '%d rows carry only %d distinct ids and the repeats are not a location listing'
+                    % (len(rows), distinct))
     proof = {'method': 'PROVIDER_FULL_LIST_CONTRACT',
              'envelope': contract['envelope'],
              'rows': len(rows),
@@ -180,7 +228,27 @@ def full_list_pagination(payload, source):
              'api_reference': contract['docs']}
     if multilocation_merge:
         proof['multilocation_merge'] = True
-    return 'COMPLETE_EXPLICIT', proof
+    return 'COMPLETE_EXPLICIT', proof, None
+
+
+def full_list_pagination(payload, source):
+    """Returns (state, proof|None) for single-response full-list providers."""
+    state, proof, _reason = _full_list_verdict(payload, source)
+    return state, proof
+
+
+def pagination_reason(payload, source):
+    """Why the pagination verdict was not COMPLETE_EXPLICIT, in one line.
+
+    The receipt used to say "further page indicated" for every INCOMPLETE,
+    including a board whose rows repeated their own stable ids and had no
+    continuation metadata at all. A reason that names the real condition is what
+    makes the next failing poll diagnosable.
+    """
+    state, _proof, reason = _full_list_verdict(payload, source)
+    if state in (None, 'COMPLETE_EXPLICIT'):
+        return ''
+    return reason or ''
 
 
 def pagination_proof(payload, source, state):
@@ -311,6 +379,7 @@ def _merge_dupes(res):
 
 I.normalize, I.pagination_evidence = normalize, pagination_evidence
 I.pagination_proof_fn = pagination_proof
+I.pagination_reason_fn = pagination_reason
 
 def run(sources, out):
     """All sources, including Workday, go through ingest's own fetch, receipts and backoff path."""

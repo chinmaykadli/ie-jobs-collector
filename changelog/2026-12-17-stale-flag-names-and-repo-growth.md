@@ -46,8 +46,47 @@ longer committed. Nothing outside the collector reads it. The last committed
 Tracked `__pycache__/*.pyc` files are removed and ignored; they changed on
 every run and added a little to every commit.
 
-Not changed here: `docs-data/raw-irish-queue.json` still publishes in full,
-about 24MB an hour, of which 85% is JD text.
+## 3. Workable boards that list one row per country can complete
+
+workable:crown-global had failed every poll since 26 Nov (213 in a row, last
+success 21 days ago) on "Incomplete pagination", and no amount of retrying
+could clear it: the live widget returns 21 rows for 17 shortcodes, one row per
+(job, country), and the full-list proof rejected any repeated stable id.
+
+Normalization already merged those rows (`_merge_dupes`: locations joined, Irish
+match if any location is Irish), so only the proof was wrong. Repeats are now
+accepted for Workable when every repeat group matches on everything except
+`country`, `city`, `state` and `locations`, at least one row in the group names a
+country, and the repeats are a minority of the board (a replayed page duplicates
+every row and still fails closed). Verified against the live board:
+COMPLETE_EXPLICIT, 17 records, 8 of them Irish.
+
+## 4. A failed poll now says why it failed
+
+Every INCOMPLETE pagination verdict raised "further page indicated", including a
+board with no continuation metadata whose rows repeated their own ids. Receipts
+now carry `pagination_reason`, and the failure text names the real condition
+(continuation field, missing stable id, duplicate ids, unexpected envelope).
+
+rippling:rippling is still failing its poll (98 in a row, last success 21 days
+ago) and returns COMPLETE_EXPLICIT from an ordinary IP, so the runner is
+receiving something different. Its next receipt will say what. Its proof was
+deliberately left as it was rather than loosened to make it pass.
+
+## 5. The published queue carries no advert text
+
+`docs-data/raw-irish-queue.json` is 24MB an hour, and 20.4MB of that is
+`description`. The published copy now drops it and adds `description_chars` and
+`description_included: false`; every other field is kept, and the run's own
+`out/` copy keeps the text for the JD gates.
+
+Checked before doing it: the jobs site at jobs.chinmaykadli.com is a static Apps
+Script export (chinmaykadli/Portfolio `jobs/index.html`) with no fetch call and
+no reference to these files; nothing in this repo reads the published queue's
+text; and the delivery path reads `shortlist.json`, which never carried
+descriptions. Published size: about 3.7MB.
+
+After all of this an hourly commit is about 4MB, down from about 143MB.
 
 Tests: `python -m unittest discover -s tests` and `python -m unittest
 test_descriptions` pass.

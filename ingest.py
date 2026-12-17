@@ -227,9 +227,13 @@ def ingest(sources, destination, fetcher=None):
             if _proof:
                 _p=_proof(payload, source, receipt['pagination_state'])
                 if _p: receipt['pagination_proof']=_p
+            # Name the real condition instead of always blaming a further page.
+            _why=globals().get('pagination_reason_fn')
+            if _why and receipt['pagination_state'] in ('INCOMPLETE','NOT_VERIFIED'):
+                receipt['pagination_reason']=_why(payload, source) or ''
             raw=payload if isinstance(payload,list) else payload.get('jobs') if isinstance(payload,dict) else None
             if isinstance(raw,list): receipt['postings_fetched']=len(raw)
-            if receipt['pagination_state']=='INCOMPLETE': raise ValueError('Incomplete pagination: further page indicated; prior baseline retained')
+            if receipt['pagination_state']=='INCOMPLETE': raise ValueError('Incomplete pagination: %s; prior baseline retained' % (receipt.get('pagination_reason') or 'further page indicated'))
             jobs=normalize(source,payload);seen=set();fresh_sources.add(sid)
             quarantined=getattr(jobs,'quarantined_records',[])
             partial=bool(quarantined)

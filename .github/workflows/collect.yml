@@ -69,9 +69,10 @@ jobs:
             git fetch --depth=1 --no-tags origin ${{ github.ref_name }}
             git reset --hard origin/${{ github.ref_name }}
             mkdir -p docs-data state
-            cp out/raw-irish-queue.json out/last-changes.json docs-data/
-            # health.json is published without the two embedded discovery queues,
-            # which carried about 60MB of duplicate rows into every commit.
+            cp out/last-changes.json docs-data/
+            # The published queue carries no advert text (20.4MB of 24MB), and
+            # health.json carries no copy of the discovery queues (60MB).
+            python3 scripts/publish_queue.py out/raw-irish-queue.json docs-data/raw-irish-queue.json
             python3 scripts/slim_health.py out/health.json docs-data/health.json
             # The shortlist is optional: a prescreen failure must not block the data commit.
             if [ -f out/shortlist.json ]; then cp out/shortlist.json out/shortlist.md docs-data/; fi

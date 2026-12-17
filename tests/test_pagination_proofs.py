@@ -54,5 +54,72 @@ class FullListProofTest(unittest.TestCase):
         self.assertIsNone(pagination_proof([],{'ats':'gem'},'INCOMPLETE'))
         self.assertIsNone(pagination_proof({}, {'ats':'greenhouse'},'COMPLETE_EXPLICIT'))
 
+CROWN={'ats':'workable','token':'crown-global','company':'Crown Global',
+       'url':'https://apply.workable.com/api/v1/widget/accounts/crown-global'}
+
+def crown_payload():
+    # Live shape on 17 Dec 2026: one row per (job, country) under one shortcode.
+    return {'name':'Crown','jobs':[
+        {'shortcode':'SC1','title':'Estimator','url':'https://apply.workable.com/j/SC1',
+         'country':'Ireland','city':'','state':'','locations':[{'country':'Ireland'}]},
+        {'shortcode':'SC1','title':'Estimator','url':'https://apply.workable.com/j/SC1',
+         'country':'United Kingdom','city':'','state':'','locations':[{'country':'United Kingdom'}]},
+        {'shortcode':'SC2','title':'Foreman','url':'https://apply.workable.com/j/SC2',
+         'country':'Ireland','city':'','state':'','locations':[{'country':'Ireland'}]},
+    ]}
+
+class WorkableMultilocationTest(unittest.TestCase):
+    def test_repeats_that_only_differ_by_location_are_complete(self):
+        state,proof=full_list_pagination(crown_payload(),CROWN)
+        self.assertEqual(state,'COMPLETE_EXPLICIT')
+        self.assertTrue(proof['multilocation_merge'])
+        self.assertEqual(proof['rows'],3);self.assertEqual(proof['distinct_stable_ids'],2)
+
+    def test_repeats_that_differ_beyond_location_fail_closed(self):
+        p=crown_payload();p['jobs'][1]['title']='Something else'
+        self.assertEqual(full_list_pagination(p,CROWN)[0],'INCOMPLETE')
+
+    def test_a_replayed_page_fails_closed(self):
+        # Every row duplicated is a pagination loop, not a location listing.
+        p={'name':'Crown','jobs':[]}
+        for i in range(4):
+            row={'shortcode':'SC%d'%i,'title':'Role %d'%i,'url':'https://apply.workable.com/j/SC%d'%i,'country':'Ireland'}
+            p['jobs']+= [row,dict(row)]
+        self.assertEqual(full_list_pagination(p,CROWN)[0],'INCOMPLETE')
+
+    def test_repeat_group_without_a_country_fails_closed(self):
+        p=crown_payload();del p['jobs'][0]['country'];del p['jobs'][1]['country']
+        self.assertEqual(full_list_pagination(p,CROWN)[0],'INCOMPLETE')
+
+    def test_merged_rows_keep_the_irish_location(self):
+        with unittest.mock.patch.object(ingest,'desc_enricher',None):
+            with tempfile.TemporaryDirectory() as d:
+                ingest.ingest([CROWN],d,fetcher=lambda _:crown_payload())
+                state=json.loads((pathlib.Path(d)/'state.json').read_text())
+        rec=[r for r in state['jobs'].values() if r['id']=='SC1'][0]
+        self.assertTrue(rec['irish_location_match'])
+        self.assertIn('Ireland',rec['location'])
+
+class PaginationReasonTest(unittest.TestCase):
+    def test_reason_names_the_duplicate_ids(self):
+        p={'name':'Crown','jobs':[{'shortcode':'A','title':'x','url':'https://x/1'},
+                                 {'shortcode':'A','title':'y','url':'https://x/2'}]}
+        self.assertIn('distinct ids',ats_extra.pagination_reason(p,CROWN))
+
+    def test_reason_is_empty_when_complete(self):
+        self.assertEqual(ats_extra.pagination_reason(workable_payload(3),{'ats':'workable'}),'')
+
+    def test_failed_poll_reports_the_real_reason(self):
+        p={'name':'Crown','jobs':[{'shortcode':'A','title':'Operations Analyst','url':'https://x/1'},
+                                 {'shortcode':'A','title':'Operations Manager','url':'https://x/2'}]}
+        with unittest.mock.patch.object(ingest,'desc_enricher',None):
+            with tempfile.TemporaryDirectory() as d:
+                h=ingest.ingest([CROWN],d,fetcher=lambda _:p)
+        r=h['source_health'][0]
+        self.assertEqual(r['pagination_state'],'INCOMPLETE')
+        self.assertIn('distinct ids',r['pagination_reason'])
+        self.assertIn('distinct ids',r['failure_reason'])
+        self.assertNotIn('further page',r['failure_reason'])
+
 import unittest.mock
 if __name__=='__main__': unittest.main()
