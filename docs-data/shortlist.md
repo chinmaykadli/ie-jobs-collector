@@ -2,11 +2,11 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2629 | passed 385 | remote review 568 | excluded 1676
+Queue 2628 | passed 385 | remote review 568 | excluded 1675
 
 Tier 1 190 | Tier 2 195
 
-Exclusions: ALREADY_APPLIED 2, SALARY_BELOW_FLOOR 1, TITLE_NOT_LANE 1274, TITLE_OUT_OF_LEVEL 245, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
+Exclusions: ALREADY_APPLIED 2, SALARY_BELOW_FLOOR 1, TITLE_NOT_LANE 1273, TITLE_OUT_OF_LEVEL 245, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
@@ -49,6 +49,6 @@ Exclusions: ALREADY_APPLIED 2, SALARY_BELOW_FLOOR 1, TITLE_NOT_LANE 1274, TITLE_
 | 37 | Intercom | Customer Support Process & Continuous Improvement Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 38 | kaseya | Customer Operations and Success Specialist | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 39 | Salesforce | Marketing Specialist, EMEA - Slack | Ireland - Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 40 | Amgen | Manufacturing Manager Secondment | Ireland - Dublin | - | STALE_SOURCE_28h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 40 | Amgen | Manufacturing Manager Secondment | Ireland - Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 
 Plus 345 more in the JSON.
