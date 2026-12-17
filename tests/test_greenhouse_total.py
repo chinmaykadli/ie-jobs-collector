@@ -30,4 +30,4 @@ class GreenhouseTotalTest(unittest.TestCase):
    self.assertEqual(h['source_health'][0]['status'],'ERROR');self.assertEqual(h['source_health'][0]['last_success_at'],success);self.assertEqual(h['irish_active_raw'],2)
    self.assertTrue(state['jobs']['greenhouse:test:2']['active']);self.assertTrue(state['jobs']['greenhouse:test:2']['stale']);self.assertFalse(any(x['kind']=='REMOVED_FROM_FEED' for x in changes))
    h=run(payload([job(1)],1));self.assertEqual(h['irish_active_raw'],1);self.assertEqual(h['source_health'][0]['status'],'OK_NONEMPTY')
-   h=run(payload([],0));self.assertEqual(h['source_health'][0]['status'],'OK_ZERO');self.assertEqual(h['irish_active_raw'],0)
+   h=run(payload([],0));self.assertEqual(h['source_health'][0]['status'],'EMPTY_FROM_PROVIDER');self.assertEqual(h['irish_active_raw'],0)

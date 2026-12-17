@@ -90,3 +90,20 @@ After all of this an hourly commit is about 4MB, down from about 143MB.
 
 Tests: `python -m unittest discover -s tests` and `python -m unittest
 test_descriptions` pass.
+
+## 6. An empty board no longer looks healthy
+
+Five sources were reporting `OK_ZERO` while returning zero rows from the
+provider itself: lever:pipedrive, smartrecruiters:ServiceNow, gem:biorender,
+hirehive:medical-supply-ltd, hirehive:irish-college-of-gps. In the health file
+they looked like every other source.
+
+`ingest.source_status` now separates the cases. `EMPTY_FROM_PROVIDER` means the
+provider returned no rows at all; `OK_ZERO` now means the provider returned rows
+and normalization kept none. Every receipt carries `provider_rows` next to
+`postings_fetched`, and `empty_from_provider_sources` lists the empty boards by
+name. Checked on 17 Dec: Pipedrive's Lever token is valid and the board is
+empty (their own board sits behind a 401 and is JS-rendered, so there is no
+public feed to re-point to); ServiceNow's SmartRecruiters token is valid and the
+whole board holds one posting, in Italy. Neither is a broken token, and no
+source was removed.
