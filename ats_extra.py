@@ -356,6 +356,7 @@ def normalize(source, payload):
                     'description': desc, 'review_state': 'NOT_REVIEWED', 'source_url': source['url']})
     result = NormalizedJobs(_merge_dupes(res))
     result.quarantined_records = quarantine
+    result.provider_rows = len(items)
     return result
 
 def _merge_dupes(res):

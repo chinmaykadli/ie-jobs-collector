@@ -47,4 +47,4 @@ class AshbyQuarantineTests(unittest.TestCase):
    self.assertEqual(h['source_health'][0]['status'],'DEGRADED_PARTIAL');self.assertEqual(h['source_health'][0]['quarantined_count'],1)
  def test_real_empty_response_still_zero(self):
   with tempfile.TemporaryDirectory()as d,patch.object(ingest,'desc_enricher',None):
-   h=ingest.ingest([S],d,fetcher=lambda _: {'jobs':[]});self.assertEqual(h['source_health'][0]['status'],'OK_ZERO')
+   h=ingest.ingest([S],d,fetcher=lambda _: {'jobs':[]});self.assertEqual(h['source_health'][0]['status'],'EMPTY_FROM_PROVIDER')

@@ -131,6 +131,7 @@ def normalize(source, payload):
         if not isinstance(payload,dict) or not isinstance(payload.get('jobs'),list): raise ValueError('Expected jobs array, schema drift not zero')
         jobs=payload['jobs']
     normalized=NormalizedJobs()
+    normalized.provider_rows=len(jobs)
     for j in jobs:
         if not isinstance(j,dict) or j.get('id') is None: raise ValueError('Job missing stable id')
         if ats == 'ashby' and (type(j['id']) not in (int, str) or not str(j['id']).strip()):
@@ -183,6 +184,23 @@ def pagination_evidence(payload, source=None):
         if more is False: return 'COMPLETE_EXPLICIT'
     return 'NOT_VERIFIED'
 
+def source_status(jobs, provider_rows, partial):
+    """Separate an empty board from a filter that kept nothing.
+
+    A source whose provider returned zero rows is a dead token or a board the
+    employer has left, and calling that OK_ZERO let five of them look healthy for
+    weeks while contributing nothing. Only a source that returned rows and kept
+    none of them is OK_ZERO.
+    """
+    if partial:
+        return 'DEGRADED_PARTIAL'
+    if jobs:
+        return 'OK_NONEMPTY'
+    if provider_rows == 0:
+        return 'EMPTY_FROM_PROVIDER'
+    return 'OK_ZERO'
+
+
 def receipt_fields(source, sid, now, previous):
     return {'checked_at':now,'source_url':source['url'],
             'http_status':None,'response_verified':False,'postings_fetched':None,
@@ -233,8 +251,12 @@ def ingest(sources, destination, fetcher=None):
                 receipt['pagination_reason']=_why(payload, source) or ''
             raw=payload if isinstance(payload,list) else payload.get('jobs') if isinstance(payload,dict) else None
             if isinstance(raw,list): receipt['postings_fetched']=len(raw)
+            # How many rows the provider itself returned, before anything is kept
+            # or dropped. None means the envelope does not expose it.
+            provider_rows=len(raw) if isinstance(raw,list) else None
             if receipt['pagination_state']=='INCOMPLETE': raise ValueError('Incomplete pagination: %s; prior baseline retained' % (receipt.get('pagination_reason') or 'further page indicated'))
             jobs=normalize(source,payload);seen=set();fresh_sources.add(sid)
+            if getattr(jobs,'provider_rows',None) is not None: provider_rows=jobs.provider_rows
             quarantined=getattr(jobs,'quarantined_records',[])
             partial=bool(quarantined)
             if partial:
@@ -244,7 +266,7 @@ def ingest(sources, destination, fetcher=None):
             if _enrich:
                 _en,_ef,_es=_enrich(jobs,state)
                 receipt['desc_enriched']=_en;receipt['desc_fetch_failed']=_ef
-            receipt.update(postings_fetched=len(jobs)+len(quarantined),new_raw_count=0,
+            receipt.update(postings_fetched=len(jobs)+len(quarantined),provider_rows=provider_rows,new_raw_count=0,
                            failure_streak=previous_source.get('failure_streak',0)+1 if partial else 0)
             for job in jobs:
                 key=job['key'];seen.add(key);h=fingerprint(job);previous=old['jobs'].get(key)
@@ -271,7 +293,7 @@ def ingest(sources, destination, fetcher=None):
                         state['jobs'][key].update(stale=True,source_status='DEGRADED_PARTIAL',last_check_at=now)
                     else:
                         state['jobs'][key]['active']=False;changes.append({'key':key,'kind':'REMOVED_FROM_FEED','at':now})
-            status='DEGRADED_PARTIAL' if partial else ('OK_NONEMPTY' if jobs else 'OK_ZERO')
+            status=source_status(jobs,provider_rows,partial)
             last_success=previous_source.get('last_success_at') if partial else now
             health.append(receipt|{'source':sid,'status':status,'total':len(jobs),'irish':sum(j['irish_location_match'] for j in jobs),'seconds':round(time.monotonic()-start,3),'last_success_at':last_success})
             state['sources'][sid]={'last_success_at':last_success,'status':status,'failure_streak':receipt['failure_streak']}
@@ -301,6 +323,7 @@ def ingest(sources, destination, fetcher=None):
                    review_backlog={'unreviewed_count':len(unreviewed),'oldest_unreviewed_first_seen_at':oldest,'oldest_unreviewed_age_days':round((datetime.fromisoformat(now)-datetime.fromisoformat(oldest)).total_seconds()/86400,1) if oldest else 0})
     summary.update(source_receipt_schema_version=3,
                    degraded_sources=[h['source'] for h in health if h['status'] in ['ERROR','BACKOFF','DEGRADED_PARTIAL']],
+                   empty_from_provider_sources=[h['source'] for h in health if h['status']=='EMPTY_FROM_PROVIDER'],
                    not_polled_this_run=[h['source'] for h in health if h['status'] in ['ROTATED','RATE_LIMITED_SKIPPED']],
                    pagination_unverified_sources=[h['source'] for h in health if h['pagination_state']=='NOT_VERIFIED'],
                    qualification_state='NOT_ASSESSED',qualified_count=None)
