@@ -1,12 +1,12 @@
-# Job shortlist 2026-12-16
+# Job shortlist 2026-12-17
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2631 | passed 385 | remote review 569 | excluded 1677
+Queue 2629 | passed 385 | remote review 568 | excluded 1676
 
 Tier 1 190 | Tier 2 195
 
-Exclusions: ALREADY_APPLIED 2, SALARY_BELOW_FLOOR 1, TITLE_NOT_LANE 1275, TITLE_OUT_OF_LEVEL 245, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
+Exclusions: ALREADY_APPLIED 2, SALARY_BELOW_FLOOR 1, TITLE_NOT_LANE 1274, TITLE_OUT_OF_LEVEL 245, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ Exclusions: ALREADY_APPLIED 2, SALARY_BELOW_FLOOR 1, TITLE_NOT_LANE 1275, TITLE_
 | 36 | Intercom | Customer Support Process & Continuous Improvement Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 37 | kaseya | Customer Operations and Success Specialist | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 38 | Salesforce | Marketing Specialist, EMEA - Slack | Ireland - Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 39 | Amgen | Manufacturing Manager Secondment | Ireland - Dublin | - | STALE_SOURCE, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 39 | Amgen | Manufacturing Manager Secondment | Ireland - Dublin | - | STALE_SOURCE_27h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 40 | spacexglobal | Manager, Starlink Customer Success (Europe, Middle East & Africa) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 
 Plus 345 more in the JSON.
