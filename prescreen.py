@@ -40,6 +40,10 @@ from datetime import datetime, timezone
 
 MAX_YEARS = 3
 SALARY_FLOOR = 36605
+# A row whose source has not been seen for this long is flagged, because the
+# posting may already be closed: Workday throttles the runner egress, so some
+# boards go days between successful polls.
+STALE_HOURS = 24
 
 # His lanes, widest first. TIER1 leads the shortlist; TIER2 is kept but ranked
 # after it. A title that only matches a hard technical noun is not a lane.
@@ -229,7 +233,8 @@ def _gate(job, applied, max_years, floor):
 def prescreen(queue, applied=None, today=None, max_years=MAX_YEARS,
               floor=SALARY_FLOOR, dedupe_verified=True):
     """Split the queue into a ranked shortlist and excluded rows with reasons."""
-    today = today or datetime.now(timezone.utc).date().isoformat()
+    now = datetime.now(timezone.utc)
+    today = today or now.date().isoformat()
     applied = applied_hashes(applied)
     shortlist, excluded, remote = [], [], []
     counts = {}
@@ -251,8 +256,9 @@ def prescreen(queue, applied=None, today=None, max_years=MAX_YEARS,
                              'evidence': evidence})
             continue
         flags = []
-        if job.get('source_status') == 'ERROR':
-            flags.append('STALE_SOURCE')
+        age_hours = source_age_hours(job, now)
+        if job.get('source_status') == 'ERROR' or (age_hours is not None and age_hours > STALE_HOURS):
+            flags.append(stale_flag(age_hours))
         location = str(job.get('location') or '')
         if re.search(r'\bireland\b', location, re.I) and re.search(
                 r'\b(uk|united kingdom|northern ireland|belfast)\b', location, re.I):
@@ -272,7 +278,9 @@ def prescreen(queue, applied=None, today=None, max_years=MAX_YEARS,
             'last_changed_at': job.get('last_changed_at'),
             'application_deadline': job.get('application_deadline'),
             'application_deadline_snippet': job.get('application_deadline_snippet'),
-            'flags': flags, 'dedupe_state': record.get('dedupe_state', 'VERIFIED'),
+            'flags': flags, 'source_age_hours': age_hours,
+            'last_seen_at': job.get('last_seen_at'),
+            'dedupe_state': record.get('dedupe_state', 'VERIFIED'),
         })
     # Dated roles first by deadline, then newest change, then lane tier.
     shortlist.sort(key=lambda r: (0 if r['application_deadline'] else 1,
@@ -289,6 +297,29 @@ def prescreen(queue, applied=None, today=None, max_years=MAX_YEARS,
             'today': today, 'counts': counts, 'shortlist': shortlist,
             'remote_review': remote, 'excluded': excluded,
             'dedupe_verified': dedupe_verified}
+
+
+def source_age_hours(job, now):
+    """Hours since the collector last actually saw this row on its source."""
+    stamp = job.get('last_seen_at') or job.get('last_check_at')
+    if not stamp:
+        return None
+    try:
+        seen = datetime.fromisoformat(str(stamp).replace('Z', '+00:00'))
+    except (ValueError, TypeError):
+        return None
+    if seen.tzinfo is None:
+        seen = seen.replace(tzinfo=timezone.utc)
+    return round((now - seen).total_seconds() / 3600, 1)
+
+
+def stale_flag(hours):
+    """Flag text that carries the age, so the reader sees how old it is."""
+    if hours is None:
+        return 'STALE_SOURCE'
+    if hours < 48:
+        return 'STALE_SOURCE_%dh' % round(hours)
+    return 'STALE_SOURCE_%dd' % round(hours / 24)
 
 
 def _neg_epoch(iso):

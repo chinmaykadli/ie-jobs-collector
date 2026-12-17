@@ -172,7 +172,34 @@ class GateTest(unittest.TestCase):
     def test_stale_source_is_flagged_not_dropped(self):
         result = self.screen([job(status='ERROR')])
         self.assertEqual(result['counts']['PASSED'], 1)
-        self.assertIn('STALE_SOURCE', result['shortlist'][0]['flags'])
+        self.assertTrue(any(f.startswith('STALE_SOURCE') for f in result['shortlist'][0]['flags']))
+
+    def test_fresh_row_carries_no_stale_flag(self):
+        import datetime
+        fresh = datetime.datetime.now(datetime.timezone.utc).isoformat()
+        result = self.screen([job(last_seen_at=fresh)])
+        self.assertFalse(any(f.startswith('STALE_SOURCE') for f in result['shortlist'][0]['flags']))
+        self.assertLess(result['shortlist'][0]['source_age_hours'], 1)
+
+    def test_stale_flag_carries_the_age(self):
+        import datetime
+        old = (datetime.datetime.now(datetime.timezone.utc)
+               - datetime.timedelta(hours=30)).isoformat()
+        result = self.screen([job(last_seen_at=old)])
+        self.assertIn('STALE_SOURCE_30h', result['shortlist'][0]['flags'])
+
+    def test_stale_flag_switches_to_days(self):
+        import datetime
+        old = (datetime.datetime.now(datetime.timezone.utc)
+               - datetime.timedelta(hours=361)).isoformat()
+        result = self.screen([job(last_seen_at=old)])
+        self.assertIn('STALE_SOURCE_15d', result['shortlist'][0]['flags'])
+        self.assertGreater(result['shortlist'][0]['source_age_hours'], 360)
+
+    def test_stale_flag_helper(self):
+        self.assertEqual(prescreen.stale_flag(None), 'STALE_SOURCE')
+        self.assertEqual(prescreen.stale_flag(30), 'STALE_SOURCE_30h')
+        self.assertEqual(prescreen.stale_flag(361), 'STALE_SOURCE_15d')
 
     def test_dated_before_undated_and_soonest_first(self):
         rows = [job(url='https://x/jobs/1'),

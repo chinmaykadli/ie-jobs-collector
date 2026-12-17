@@ -111,3 +111,17 @@ gate behaves identically: the same run gives the same 385 passing roles and the
 same 2 already-applied exclusions with the hash file as with the raw log.
 `python3 prescreen.py --applied <raw log> --write-hashes applied-hashes.json`
 regenerates it.
+
+## 8. Stale-source flag with the age in it
+
+Workday throttles the runner egress, so some boards go days between successful
+polls while the collector keeps running normally everywhere else. A shortlist
+row from a board last seen two weeks ago may be a closed posting, so any row
+whose `last_seen_at` is more than 24 hours old now carries a flag that names the
+age: `STALE_SOURCE_30h`, `STALE_SOURCE_15d`. The plain `STALE_SOURCE` still
+appears when a source is in ERROR or the age is unknown, and the row also gets
+`source_age_hours` and `last_seen_at` for machine reads. Flagged rows are still
+ranked, not dropped: the reader sees how old the evidence is and decides.
+
+First run on the live queue: 167 of 385 passing roles carry the flag, 156 of
+them Workday, the oldest 21 days.
