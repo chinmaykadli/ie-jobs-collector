@@ -32,7 +32,21 @@ jobs:
       - name: skip already-published UTC hour
         id: hour_guard
         run: python3 scripts/hour_guard.py
-      - name: restore state
+      # Collector state (job baseline, breaker and agency dedupe) is the largest
+      # thing this repo used to commit: about 58MB of state.json.gz every hour,
+      # nothing outside the collector reads it. It lives in the Actions cache
+      # instead, which costs nothing on a public repo and keeps it out of git.
+      # The last committed copy stays in the checkout as a seed if the cache is
+      # ever evicted.
+      - name: restore state from cache
+        if: steps.hour_guard.outputs.skip != 'true'
+        uses: actions/cache/restore@v4
+        with:
+          path: state
+          key: collector-state-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            collector-state-
+      - name: unpack state
         if: steps.hour_guard.outputs.skip != 'true'
         run: |
           mkdir -p out
@@ -55,11 +69,15 @@ jobs:
             git fetch --depth=1 --no-tags origin ${{ github.ref_name }}
             git reset --hard origin/${{ github.ref_name }}
             mkdir -p docs-data state
-            cp out/raw-irish-queue.json out/last-changes.json out/health.json docs-data/
+            cp out/raw-irish-queue.json out/last-changes.json docs-data/
+            # health.json is published without the two embedded discovery queues,
+            # which carried about 60MB of duplicate rows into every commit.
+            python3 scripts/slim_health.py out/health.json docs-data/health.json
             # The shortlist is optional: a prescreen failure must not block the data commit.
             if [ -f out/shortlist.json ]; then cp out/shortlist.json out/shortlist.md docs-data/; fi
+            # State is refreshed for the cache below and deliberately not committed.
             gzip -9 -c out/state.json > state/state.json.gz
-            git add docs-data/ state/
+            git add docs-data/
             if git diff --cached --quiet; then
               exit 0
             fi
@@ -71,3 +89,9 @@ jobs:
           done
           echo "Unable to push collector output after 3 attempts" >&2
           exit 1
+      - name: save state to cache
+        if: always() && steps.hour_guard.outputs.skip != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: state
+          key: collector-state-${{ github.run_id }}-${{ github.run_attempt }}

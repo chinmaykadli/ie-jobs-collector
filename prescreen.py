@@ -23,8 +23,10 @@ Gates, first failure wins:
                    same company on a different role is allowed (repeat
                    companies were re-allowed on 4 Dec 2026).
 
-Flags do not exclude: STALE_SOURCE (the source carrying it is in ERROR or
-BACKOFF), SALARY_NOT_STATED, DEADLINE_NOT_STATED, COMPANY_APPLIED_BEFORE.
+Flags do not exclude: STALE_SOURCE_<age> (the row's source has not been read
+for more than STALE_HOURS), SOURCE_ERROR (the last poll of the row's source
+failed but the row itself is younger than that), SALARY_NOT_STATED,
+DEADLINE_NOT_STATED, COMPANY_APPLIED_BEFORE.
 
 Usage:
   python3 prescreen.py --queue out/raw-irish-queue.json \
@@ -257,8 +259,14 @@ def prescreen(queue, applied=None, today=None, max_years=MAX_YEARS,
             continue
         flags = []
         age_hours = source_age_hours(job, now)
-        if job.get('source_status') == 'ERROR' or (age_hours is not None and age_hours > STALE_HOURS):
+        if age_hours is not None and age_hours > STALE_HOURS:
+            # The age in the flag name is the real gap since this row was last
+            # read, so a row is only called stale when it really is that old.
             flags.append(stale_flag(age_hours))
+        elif job.get('source_status') == 'ERROR':
+            # The poll failed but the data is fresh: say that, without claiming
+            # an age the row does not have.
+            flags.append('SOURCE_ERROR')
         location = str(job.get('location') or '')
         if re.search(r'\bireland\b', location, re.I) and re.search(
                 r'\b(uk|united kingdom|northern ireland|belfast)\b', location, re.I):

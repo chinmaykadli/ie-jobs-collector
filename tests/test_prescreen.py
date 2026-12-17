@@ -169,10 +169,28 @@ class GateTest(unittest.TestCase):
         result = self.screen([job(location='UK & Ireland, United Kingdom, London')])
         self.assertIn('LOCATION_UK_IRELAND_AMBIGUOUS', result['shortlist'][0]['flags'])
 
-    def test_stale_source_is_flagged_not_dropped(self):
+    def test_failing_source_is_flagged_not_dropped(self):
         result = self.screen([job(status='ERROR')])
         self.assertEqual(result['counts']['PASSED'], 1)
-        self.assertTrue(any(f.startswith('STALE_SOURCE') for f in result['shortlist'][0]['flags']))
+        self.assertIn('SOURCE_ERROR', result['shortlist'][0]['flags'])
+
+    def test_failing_source_with_fresh_data_is_not_called_stale(self):
+        import datetime
+        fresh = (datetime.datetime.now(datetime.timezone.utc)
+                 - datetime.timedelta(hours=18)).isoformat()
+        result = self.screen([job(status='ERROR', last_seen_at=fresh)])
+        flags = result['shortlist'][0]['flags']
+        self.assertIn('SOURCE_ERROR', flags)
+        self.assertFalse(any(f.startswith('STALE_SOURCE') for f in flags))
+
+    def test_failing_source_older_than_the_threshold_reads_as_stale(self):
+        import datetime
+        old = (datetime.datetime.now(datetime.timezone.utc)
+               - datetime.timedelta(hours=30)).isoformat()
+        result = self.screen([job(status='ERROR', last_seen_at=old)])
+        flags = result['shortlist'][0]['flags']
+        self.assertIn('STALE_SOURCE_30h', flags)
+        self.assertNotIn('SOURCE_ERROR', flags)
 
     def test_fresh_row_carries_no_stale_flag(self):
         import datetime
