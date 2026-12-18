@@ -1,12 +1,12 @@
-# Job shortlist 2026-12-17
+# Job shortlist 2026-12-18
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2624 | passed 390 | remote review 569 | excluded 1665
+Queue 2622 | passed 389 | remote review 570 | excluded 1663
 
-Tier 1 193 | Tier 2 197
+Tier 1 192 | Tier 2 197
 
-Exclusions: ALREADY_APPLIED 2, SALARY_BELOW_FLOOR 1, TITLE_NOT_LANE 1265, TITLE_OUT_OF_LEVEL 248, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 125
+Exclusions: ALREADY_APPLIED 2, SALARY_BELOW_FLOOR 1, TITLE_NOT_LANE 1263, TITLE_OUT_OF_LEVEL 248, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 125
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
@@ -51,4 +51,4 @@ Exclusions: ALREADY_APPLIED 2, SALARY_BELOW_FLOOR 1, TITLE_NOT_LANE 1265, TITLE_
 | 39 | bjakcareer | Product Manager - AI Investing | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 40 | bjakcareer | Product Manager - AI Neobank App | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 
-Plus 350 more in the JSON.
+Plus 349 more in the JSON.
