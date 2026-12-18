@@ -2,11 +2,11 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2623 | passed 389 | remote review 569 | excluded 1665
+Queue 2624 | passed 389 | remote review 569 | excluded 1666
 
 Tier 1 192 | Tier 2 197
 
-Exclusions: ALREADY_APPLIED 2, SALARY_BELOW_FLOOR 1, TITLE_NOT_LANE 1265, TITLE_OUT_OF_LEVEL 248, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 125
+Exclusions: ALREADY_APPLIED 2, SALARY_BELOW_FLOOR 2, TITLE_NOT_LANE 1265, TITLE_OUT_OF_LEVEL 248, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 125
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
