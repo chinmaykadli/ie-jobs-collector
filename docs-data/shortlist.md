@@ -2,33 +2,33 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2632 | passed 389 | remote review 568 | excluded 1675
+Queue 2632 | passed 388 | remote review 566 | excluded 1678
 
-Tier 1 191 | Tier 2 198
+Tier 1 191 | Tier 2 197
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 2, TITLE_NOT_LANE 1275, TITLE_OUT_OF_LEVEL 246, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 127
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 2, TITLE_NOT_LANE 1278, TITLE_OUT_OF_LEVEL 246, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 127
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
-| 1 | gitlab | Manager, SMB Regional Sales | Remote Ireland; Remote, France; Remote,  | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 2 | gitlab | Renewals Manager - Benelux | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 3 | gitlab | Renewals Manager - DACH | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 4 | Intercom | Customer Support Process & Continuous Improvement Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 5 | Intercom | Manager, Account Executives (SMB) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 6 | Intercom | Regional Manager, Renewals | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 7 | Intercom | Renewals Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 8 | klaviyo | Partner Account Manager (Commercial), Spanish-Speaker | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 9 | mongodb | Sales Program Business Partner | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 10 | pinterest | Client Partner, UK Mid-Market  | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 11 | pinterest | Sr. Client Account Manager, Home Retail - Nordics (English Speaking) | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 12 | sumup | Field Sales Territory Manager - South Leinster | Dublin, Dublin, Ireland | - | DEADLINE_NOT_STATED |
-| 13 | dropbox | Global Collections Analyst Intern | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 14 | mongodb | Manager, Customer Success Operations | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 15 | Wayflyer | Manager, Scaled Account Management | Dublin; Charlotte, North Carolina | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 16 | Workday | Product Manager (Expense Management) | Ireland, Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 17 | Workday | Product Manager, Authentication | Ireland, Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 18 | sgs | Customer Service Advisor | Galway, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 19 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 1 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 2 | gitlab | Manager, SMB Regional Sales | Remote Ireland; Remote, France; Remote,  | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 3 | gitlab | Renewals Manager - Benelux | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 4 | gitlab | Renewals Manager - DACH | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 5 | Intercom | Customer Support Process & Continuous Improvement Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 6 | Intercom | Manager, Account Executives (SMB) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 7 | Intercom | Regional Manager, Renewals | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 8 | Intercom | Renewals Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 9 | klaviyo | Partner Account Manager (Commercial), Spanish-Speaker | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 10 | mongodb | Sales Program Business Partner | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 11 | pinterest | Client Partner, UK Mid-Market  | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 12 | pinterest | Sr. Client Account Manager, Home Retail - Nordics (English Speaking) | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 13 | sumup | Field Sales Territory Manager - South Leinster | Dublin, Dublin, Ireland | - | DEADLINE_NOT_STATED |
+| 14 | dropbox | Global Collections Analyst Intern | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 15 | mongodb | Manager, Customer Success Operations | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 16 | Wayflyer | Manager, Scaled Account Management | Dublin; Charlotte, North Carolina | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 17 | Workday | Product Manager (Expense Management) | Ireland, Dublin | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 18 | Workday | Product Manager, Authentication | Ireland, Dublin | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 19 | sgs | Customer Service Advisor | Galway, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 20 | turnertownsend | Cost Manager - Some Travel Required | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 21 | version1 | ASPIRE GSC – Service Desk Level 1/Level 2 Analyst | Dublin, County Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 22 | mongodb | Account Development Representative - English Speaking (SDR/BDR) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
@@ -51,4 +51,4 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 2, TITLE_NOT_LANE 1275, TITLE_
 | 39 | abbvie | OSD Operations Leader – Drug Product | Sligo, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 40 | rippling | Implementation Manager (French/German/Dutch) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 
-Plus 349 more in the JSON.
+Plus 348 more in the JSON.
