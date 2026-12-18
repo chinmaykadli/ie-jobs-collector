@@ -2,11 +2,11 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2625 | passed 389 | remote review 570 | excluded 1666
+Queue 2622 | passed 388 | remote review 570 | excluded 1664
 
-Tier 1 192 | Tier 2 197
+Tier 1 192 | Tier 2 196
 
-Exclusions: ALREADY_APPLIED 2, SALARY_BELOW_FLOOR 2, TITLE_NOT_LANE 1265, TITLE_OUT_OF_LEVEL 248, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 125
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 2, TITLE_NOT_LANE 1264, TITLE_OUT_OF_LEVEL 248, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 125
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
@@ -40,15 +40,15 @@ Exclusions: ALREADY_APPLIED 2, SALARY_BELOW_FLOOR 2, TITLE_NOT_LANE 1265, TITLE_
 | 28 | rippling | Manager, EOR IM (EMEA) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 29 | rippling | Manager, Solutions Consulting (EMEA) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 30 | crown-global | Technical Coordinator - Sweden | Ireland; Sweden; United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 31 | Salesforce | Business Development Rep | Ireland - Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 32 | EgisGroup | Maintenance Administration  | Meath, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 33 | Wayflyer | Strategic Account Manager | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 34 | openai | Regional Sales Manager, Scaled Ads Solutions | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 35 | abbvie | API Operations Specialist (Part Time)  | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 36 | toast | Customer Care Expert - Enterprise | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 37 | volkswagengroupireland | Junior Sales Executive - George Corbett Motors | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 38 | bjakcareer | Product Manager - AI Finance | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 39 | bjakcareer | Product Manager - AI Investing | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 40 | bjakcareer | Product Manager - AI Neobank App | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 31 | EgisGroup | Maintenance Administration  | Meath, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 32 | Wayflyer | Strategic Account Manager | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 33 | openai | Regional Sales Manager, Scaled Ads Solutions | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 34 | abbvie | API Operations Specialist (Part Time)  | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 35 | toast | Customer Care Expert - Enterprise | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 36 | volkswagengroupireland | Junior Sales Executive - George Corbett Motors | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 37 | bjakcareer | Product Manager - AI Finance | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 38 | bjakcareer | Product Manager - AI Investing | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 39 | bjakcareer | Product Manager - AI Neobank App | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 40 | bjakcareer | Product Manager - AI Stockbroking | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 
-Plus 349 more in the JSON.
+Plus 348 more in the JSON.
