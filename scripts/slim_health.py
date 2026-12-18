@@ -1,13 +1,15 @@
-"""Write the published health.json without the embedded discovery queues.
+"""Write the published health.json without the advert text in its queues.
 
-The collector's internal health summary carries a full copy of both discovery
-queues: agency_discovery.queue (about 20,000 rows) and
-supplemental_discovery.queue (about 3,000 rows). Committed every hour, that
-made docs-data/health.json about 60MB and grew the public repo by well over a
-gigabyte a day. The published copy keeps every receipt, count, flag and
-coverage note, and replaces those two row lists with their row counts, so
-docs-data/health.json stays a status document instead of a second copy of the
-queue. The full summary stays in out/health.json for the run itself.
+The collector's health summary carries a copy of both discovery queues:
+agency_discovery.queue (about 20,000 rows) and supplemental_discovery.queue
+(about 3,000 rows). With the advert text inline, docs-data/health.json was about
+60MB and grew the public repo by well over a gigabyte a day.
+
+The published copy keeps both queues, every row and every field, and replaces
+each row's `description` with `description_chars` and
+`description_included: false`. The queues are what the semantic triage reads, so
+they have to stay; the advert text is one fetch away at `job_url`. The full
+summary with the text stays in out/health.json for the run itself.
 
 Usage:
   python3 scripts/slim_health.py out/health.json docs-data/health.json
@@ -19,18 +21,31 @@ import sys
 QUEUE_BLOCKS = ('agency_discovery', 'supplemental_discovery')
 
 
+def slim_row(row):
+    """One queue row without its advert text, marked so a reader knows."""
+    if not isinstance(row, dict):
+        return row
+    row = dict(row)
+    text = row.pop('description', None)
+    if isinstance(text, str):
+        row['description_chars'] = len(text)
+        row['description_included'] = False
+    return row
+
+
 def slim(summary):
-    """Return the summary with each embedded discovery queue reduced to a count."""
+    """Return the summary with each embedded discovery queue kept, minus advert text."""
     published = dict(summary)
     for name in QUEUE_BLOCKS:
         block = published.get(name)
         if not isinstance(block, dict):
             continue
         block = dict(block)
-        rows = block.pop('queue', None)
+        rows = block.get('queue')
         if isinstance(rows, list):
+            block['queue'] = [slim_row(row) for row in rows]
             block['queue_rows'] = len(rows)
-            block['queue_included'] = False
+            block['queue_included'] = True
         published[name] = block
     return published
 
@@ -44,9 +59,10 @@ def main(argv):
     summary = json.loads(source.read_text())
     destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(json.dumps(slim(summary), ensure_ascii=False, indent=2))
-    reduced = [name for name in QUEUE_BLOCKS if isinstance(summary.get(name), dict)]
-    print('published %s (%d bytes; discovery queues reduced to counts: %s)'
-          % (destination, destination.stat().st_size, ', '.join(reduced) or 'none'))
+    counts = ', '.join('%s=%d' % (name, len((summary.get(name) or {}).get('queue') or []))
+                       for name in QUEUE_BLOCKS)
+    print('published %s (%d bytes; queues kept without advert text: %s)'
+          % (destination, destination.stat().st_size, counts))
     return 0
 
 

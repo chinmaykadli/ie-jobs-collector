@@ -107,3 +107,21 @@ empty (their own board sits behind a 401 and is JS-rendered, so there is no
 public feed to re-point to); ServiceNow's SmartRecruiters token is valid and the
 whole board holds one posting, in Italy. Neither is a broken token, and no
 source was removed.
+
+## 7. Correction, 18 Dec: the discovery queues belong in the published health file
+
+Section 2 replaced `agency_discovery.queue` and `supplemental_discovery.queue`
+with row counts. That broke a real reader: the semantic triage pass reads those
+two arrays out of `docs-data/health.json`, and from the 17 Dec 01:42 publish it
+was reading nothing, which is why the 17:37 payload looked like two empty
+queues.
+
+The published copy keeps both queues now, with every row and every field, and
+drops only each row's `description`, replaced by `description_chars` and
+`description_included: false`. That is 60MB down to about 17MB an hour rather
+than 0.15MB, and it is the price of the triage input. The advert text is still
+one fetch away at `job_url`, and the run's own `out/health.json` keeps it.
+
+If the triage ever moves to reading the queue files directly, or can work from
+lane candidates only, the published health file can shrink again; that is a
+decision about the reader, not about this repo.

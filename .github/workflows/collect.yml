@@ -70,8 +70,9 @@ jobs:
             git reset --hard origin/${{ github.ref_name }}
             mkdir -p docs-data state
             cp out/last-changes.json docs-data/
-            # The published queue carries no advert text (20.4MB of 24MB), and
-            # health.json carries no copy of the discovery queues (60MB).
+            # The published queue and both discovery queues in health.json keep
+            # every row but drop the advert text, which is what made them 24MB
+            # and 60MB an hour.
             python3 scripts/publish_queue.py out/raw-irish-queue.json docs-data/raw-irish-queue.json
             python3 scripts/slim_health.py out/health.json docs-data/health.json
             # The shortlist is optional: a prescreen failure must not block the data commit.

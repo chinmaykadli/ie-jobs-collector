@@ -17,19 +17,33 @@ SUMMARY = {
         'checked_at': '2026-12-17T00:29:03+00:00',
         'raw_discoveries': 20264,
         'source_health': [{'source': 'agency:irishjobs', 'status': 'OK_NONEMPTY'}],
-        'queue': [{'company': 'Acme', 'title': 'Operations Analyst'} for _ in range(5)],
+        'queue': [{'job_url': 'https://x/1', 'title': 'Operations Analyst',
+                   'agency': 'sigmar.ie', 'review_state': 'NOT_REVIEWED',
+                   'description': 'Advert text ' * 50} for _ in range(5)],
     },
-    'supplemental_discovery': {'raw_discoveries': 3055, 'queue': [{'company': 'Beta'}]},
+    'supplemental_discovery': {'raw_discoveries': 3055,
+                               'queue': [{'job_url': 'https://x/2', 'title': 'Analyst',
+                                          'description': 'More text'}]},
 }
 
 
 class SlimHealthTest(unittest.TestCase):
-    def test_queue_rows_become_a_count(self):
+    def test_the_queues_are_kept(self):
         out = slim_health.slim(SUMMARY)
+        self.assertEqual(len(out['agency_discovery']['queue']), 5)
+        self.assertTrue(out['agency_discovery']['queue_included'])
         self.assertEqual(out['agency_discovery']['queue_rows'], 5)
-        self.assertFalse(out['agency_discovery']['queue_included'])
-        self.assertNotIn('queue', out['agency_discovery'])
-        self.assertEqual(out['supplemental_discovery']['queue_rows'], 1)
+        self.assertEqual(len(out['supplemental_discovery']['queue']), 1)
+
+    def test_only_the_advert_text_is_dropped(self):
+        out = slim_health.slim(SUMMARY)
+        row = out['agency_discovery']['queue'][0]
+        self.assertNotIn('description', row)
+        self.assertEqual(row['description_chars'],
+                         len(SUMMARY['agency_discovery']['queue'][0]['description']))
+        self.assertFalse(row['description_included'])
+        for key in ('job_url', 'title', 'agency', 'review_state'):
+            self.assertEqual(row[key], SUMMARY['agency_discovery']['queue'][0][key])
 
     def test_every_other_field_survives(self):
         out = slim_health.slim(SUMMARY)
@@ -42,7 +56,7 @@ class SlimHealthTest(unittest.TestCase):
 
     def test_the_input_summary_is_not_mutated(self):
         slim_health.slim(SUMMARY)
-        self.assertEqual(len(SUMMARY['agency_discovery']['queue']), 5)
+        self.assertIn('description', SUMMARY['agency_discovery']['queue'][0])
 
     def test_summaries_without_discovery_blocks_pass_through(self):
         self.assertEqual(slim_health.slim({'checked_at': 'x'}), {'checked_at': 'x'})
@@ -54,7 +68,8 @@ class SlimHealthTest(unittest.TestCase):
             src.write_text(json.dumps(SUMMARY))
             self.assertEqual(slim_health.main(['slim', str(src), str(dst)]), 0)
             published = json.loads(dst.read_text())
-            self.assertNotIn('queue', published['agency_discovery'])
+            self.assertEqual(len(published['agency_discovery']['queue']), 5)
+            self.assertNotIn('description', published['agency_discovery']['queue'][0])
             self.assertLess(len(json.dumps(published)), len(json.dumps(SUMMARY)))
 
 
