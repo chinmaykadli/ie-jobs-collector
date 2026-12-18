@@ -11,14 +11,14 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 2, TITLE_NOT_LANE 1275, TITLE_
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
 | 1 | gitlab | Manager, SMB Regional Sales | Remote Ireland; Remote, France; Remote,  | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 2 | Intercom | Customer Support Process & Continuous Improvement Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 3 | Intercom | Manager, Account Executives (SMB) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 4 | Intercom | Regional Manager, Renewals | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 5 | Intercom | Renewals Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 6 | klaviyo | Partner Account Manager (Commercial), Spanish-Speaker | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 7 | mongodb | Sales Program Business Partner | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 8 | gitlab | Renewals Manager - Benelux | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 9 | gitlab | Renewals Manager - DACH | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 2 | gitlab | Renewals Manager - Benelux | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 3 | gitlab | Renewals Manager - DACH | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 4 | Intercom | Customer Support Process & Continuous Improvement Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 5 | Intercom | Manager, Account Executives (SMB) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 6 | Intercom | Regional Manager, Renewals | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 7 | Intercom | Renewals Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 8 | klaviyo | Partner Account Manager (Commercial), Spanish-Speaker | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 9 | mongodb | Sales Program Business Partner | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 10 | pinterest | Client Partner, UK Mid-Market  | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 11 | pinterest | Sr. Client Account Manager, Home Retail - Nordics (English Speaking) | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 12 | sumup | Field Sales Territory Manager - South Leinster | Dublin, Dublin, Ireland | - | DEADLINE_NOT_STATED |
