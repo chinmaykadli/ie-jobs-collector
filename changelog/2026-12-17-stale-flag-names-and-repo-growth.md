@@ -111,17 +111,27 @@ source was removed.
 ## 7. Correction, 18 Dec: the discovery queues belong in the published health file
 
 Section 2 replaced `agency_discovery.queue` and `supplemental_discovery.queue`
-with row counts. That broke a real reader: the semantic triage pass reads those
-two arrays out of `docs-data/health.json`, and from the 17 Dec 01:42 publish it
-was reading nothing, which is why the 17:37 payload looked like two empty
-queues.
+with row counts. That broke a real reader: the semantic triage filters those two
+arrays by title, agency or employer, location and `first_seen_at`, then opens
+the employer's own page for the JD. From the 17 Dec 01:42 publish it was reading
+nothing, so it had no leads for a day, and the 17:37 payload on 18 Dec looked
+like two empty queues when the collector was holding 20,585 and 3,394 rows.
 
-The published copy keeps both queues now, with every row and every field, and
-drops only each row's `description`, replaced by `description_chars` and
-`description_included: false`. That is 60MB down to about 17MB an hour rather
-than 0.15MB, and it is the price of the triage input. The advert text is still
-one fetch away at `job_url`, and the run's own `out/health.json` keeps it.
+This is the second time a size fix has cost a reader something, after the
+stale-flag wording cost the shortlist a truthful age. The lesson recorded here:
+before removing a field from a published file, find the reader.
 
-If the triage ever moves to reading the queue files directly, or can work from
-lane candidates only, the published health file can shrink again; that is a
-decision about the reader, not about this repo.
+The published copy now keeps both queues with every row and every field. The
+only thing removed is each row's `description`, replaced by `description_chars`
+and `description_included: false`. The triage never reads the advert text, so
+that costs it nothing; it asked for `description_state` to stay, and it does.
+The supplemental queue never carried `description_state`, so it is derived from
+whether the row had text, which is what lets the triage still tell fetched from
+unfetched rows there.
+
+Cost: `docs-data/health.json` is about 21MB instead of 60MB. Measured against
+GitHub's repo size, the fourteen hourly commits after 04:49 on 18 Dec added
+1,546 KB in total, about 110 KB a commit and 2.7 MB a day, because git stores
+the changed lines of a text file as a delta. The 1.5 GB a day that started all
+this came from `state/state.json.gz`, an already-compressed binary with no
+delta to give, and that one is gone for good.

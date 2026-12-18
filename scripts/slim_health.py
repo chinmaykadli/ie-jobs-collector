@@ -30,6 +30,11 @@ def slim_row(row):
     if isinstance(text, str):
         row['description_chars'] = len(text)
         row['description_included'] = False
+    # The triage filters fetched from unfetched rows on this field, and the
+    # supplemental queue never carried it. Derive it from the text that was
+    # there rather than leaving those rows with no signal at all.
+    if 'description_state' not in row:
+        row['description_state'] = 'PRESENT' if isinstance(text, str) and text.strip() else 'MISSING'
     return row
 
 

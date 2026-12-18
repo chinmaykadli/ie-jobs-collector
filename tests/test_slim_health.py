@@ -45,6 +45,20 @@ class SlimHealthTest(unittest.TestCase):
         for key in ('job_url', 'title', 'agency', 'review_state'):
             self.assertEqual(row[key], SUMMARY['agency_discovery']['queue'][0][key])
 
+    def test_a_row_without_description_state_gets_one(self):
+        # The supplemental queue never carried the field, and the triage needs it.
+        out = slim_health.slim(SUMMARY)
+        self.assertEqual(out['supplemental_discovery']['queue'][0]['description_state'], 'PRESENT')
+        empty = slim_health.slim({'supplemental_discovery': {'queue': [{'job_url': 'https://x/3'}]}})
+        self.assertEqual(empty['supplemental_discovery']['queue'][0]['description_state'], 'MISSING')
+
+    def test_an_existing_description_state_is_left_alone(self):
+        summary = {'agency_discovery': {'queue': [{'job_url': 'https://x/4',
+                                                   'description': 'text',
+                                                   'description_state': 'MISSING'}]}}
+        out = slim_health.slim(summary)
+        self.assertEqual(out['agency_discovery']['queue'][0]['description_state'], 'MISSING')
+
     def test_every_other_field_survives(self):
         out = slim_health.slim(SUMMARY)
         self.assertEqual(out['checked_at'], SUMMARY['checked_at'])
