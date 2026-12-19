@@ -2,18 +2,18 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2628 | passed 387 | remote review 564 | excluded 1677
+Queue 2631 | passed 387 | remote review 564 | excluded 1680
 
 Tier 1 193 | Tier 2 194
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 2, TITLE_NOT_LANE 1277, TITLE_OUT_OF_LEVEL 245, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 128
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 2, TITLE_NOT_LANE 1280, TITLE_OUT_OF_LEVEL 245, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 128
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Abbott | Digital Data Analyst | Ireland - Clonmel | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 2 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 3 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 4 | Abbott | Quality Manager | Ireland - Clonmel | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 1 | Abbott | Digital Data Analyst | Ireland - Clonmel | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 2 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 3 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 4 | Abbott | Quality Manager | Ireland - Clonmel | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 5 | Salesforce | Product Manager | Ireland - Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 6 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 7 | gitlab | Manager, SMB Regional Sales | Remote Ireland; Remote, France; Remote,  | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
