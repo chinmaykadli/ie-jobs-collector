@@ -31,8 +31,8 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 2, TITLE_NOT_LANE 1280, TITLE_
 | 19 | dropbox | Global Collections Analyst Intern | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 20 | mongodb | Manager, Customer Success Operations | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 21 | Wayflyer | Manager, Scaled Account Management | Dublin; Charlotte, North Carolina | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 22 | Workday | Product Manager (Expense Management) | Ireland, Dublin | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 23 | Workday | Product Manager, Authentication | Ireland, Dublin | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 22 | Workday | Product Manager (Expense Management) | Ireland, Dublin | - | STALE_SOURCE_24h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 23 | Workday | Product Manager, Authentication | Ireland, Dublin | - | STALE_SOURCE_24h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 24 | sgs | Customer Service Advisor | Galway, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 25 | turnertownsend | Cost Manager - Some Travel Required | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 26 | version1 | ASPIRE GSC – Service Desk Level 1/Level 2 Analyst | Dublin, County Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
