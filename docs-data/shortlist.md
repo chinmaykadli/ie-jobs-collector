@@ -1,8 +1,8 @@
-# Job shortlist 2026-12-18
+# Job shortlist 2026-12-19
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2636 | passed 389 | remote review 567 | excluded 1680
+Queue 2634 | passed 389 | remote review 565 | excluded 1680
 
 Tier 1 191 | Tier 2 198
 
