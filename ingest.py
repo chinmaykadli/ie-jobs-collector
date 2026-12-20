@@ -238,7 +238,22 @@ def ingest(sources, destination, fetcher=None):
                 if source.get('ats')=='workday': time.sleep(2)  # spread in-slot hits; burst trips shared-egress 429s
                 req=urllib.request.Request(source['url'],headers={'Accept':'application/json','User-Agent':'PersonalJobFeedResearch/0.1'})
                 with urllib.request.urlopen(req,timeout=20) as r:
-                    receipt['http_status']=r.getcode();payload=json.load(r)
+                    receipt['http_status']=r.getcode()
+                    # Not every response object carries headers (test doubles, older
+                    # stubs), so read them defensively instead of assuming they exist.
+                    _headers=getattr(r,'headers',None)
+                    _ctype=((_headers.get('Content-Type') if _headers else '') or '').lower()
+                    _body=r.read()
+                # Provider feeds are not all JSON: Personio serves XML at /xml.
+                # Branch on content type, with a leading '<' as the fallback, so an XML
+                # feed reaches its own parser instead of json.load failing on it. A JSON
+                # body takes the same path it always took.
+                _first=_body.lstrip()[:1]
+                if 'xml' in _ctype or _first in (b'<','<'):
+                    payload=_body.decode('utf-8','replace') if isinstance(_body,(bytes,bytearray)) else _body
+                    receipt['payload_format']='XML'
+                else:
+                    payload=json.loads(_body);receipt['payload_format']='JSON'
                 receipt['response_verified']=True
             receipt['pagination_state']=pagination_evidence(payload, source)
             _proof=globals().get('pagination_proof_fn')
