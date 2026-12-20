@@ -238,7 +238,15 @@ def ingest(sources, destination, fetcher=None):
                 if source.get('ats')=='workday': time.sleep(2)  # spread in-slot hits; burst trips shared-egress 429s
                 req=urllib.request.Request(source['url'],headers={'Accept':'application/json','User-Agent':'PersonalJobFeedResearch/0.1'})
                 with urllib.request.urlopen(req,timeout=20) as r:
-                    receipt['http_status']=r.getcode();payload=json.load(r)
+                    receipt['http_status']=r.getcode()
+                    _body=r.read();_ctype=(r.headers.get('Content-Type') or '').lower()
+                # Provider feeds are not all JSON: Personio serves XML at /xml.
+                # Branch on content type (and a leading '<' as the fallback), so an
+                # XML feed reaches its own parser instead of json.load failing on it.
+                if 'xml' in _ctype or _body.lstrip()[:1]==b'<':
+                    payload=_body.decode('utf-8','replace');receipt['payload_format']='XML'
+                else:
+                    payload=json.loads(_body);receipt['payload_format']='JSON'
                 receipt['response_verified']=True
             receipt['pagination_state']=pagination_evidence(payload, source)
             _proof=globals().get('pagination_proof_fn')
