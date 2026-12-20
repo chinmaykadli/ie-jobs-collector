@@ -2,7 +2,7 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2668 | passed 401 | remote review 561 | excluded 1706
+Queue 2664 | passed 401 | remote review 557 | excluded 1706
 
 Tier 1 201 | Tier 2 200
 
@@ -45,8 +45,8 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1299, TITLE_
 | 33 | dropbox | Global Collections Analyst Intern | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 34 | mongodb | Manager, Customer Success Operations | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 35 | Wayflyer | Manager, Scaled Account Management | Dublin; Charlotte, North Carolina | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 36 | Workday | Product Manager (Expense Management) | Ireland, Dublin | - | STALE_SOURCE_46h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 37 | Workday | Product Manager, Authentication | Ireland, Dublin | - | STALE_SOURCE_46h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 36 | Workday | Product Manager (Expense Management) | Ireland, Dublin | - | STALE_SOURCE_47h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 37 | Workday | Product Manager, Authentication | Ireland, Dublin | - | STALE_SOURCE_47h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 38 | sgs | Customer Service Advisor | Galway, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 39 | turnertownsend | Cost Manager - Some Travel Required | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 40 | version1 | ASPIRE GSC – Service Desk Level 1/Level 2 Analyst | Dublin, County Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
