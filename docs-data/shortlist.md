@@ -2,11 +2,11 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2668 | passed 402 | remote review 561 | excluded 1705
+Queue 2668 | passed 401 | remote review 561 | excluded 1706
 
-Tier 1 202 | Tier 2 200
+Tier 1 201 | Tier 2 200
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1299, TITLE_OUT_OF_LEVEL 247, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1299, TITLE_OUT_OF_LEVEL 247, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 131
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
@@ -26,29 +26,29 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1299, TITLE_
 | 14 | Murphy GS | Business Development Consultant - Geospatial | Cork, Munster | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 15 | Murphy GS | Business Development Consultant - Geospatial | Dublin, Leinster | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 16 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 17 | Abbott | Digital Data Analyst | Ireland - Clonmel | - | STALE_SOURCE_31h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 18 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | STALE_SOURCE_31h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 19 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_31h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 20 | Abbott | Quality Manager | Ireland - Clonmel | - | STALE_SOURCE_31h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 21 | Salesforce | Product Manager | Ireland - Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 22 | gitlab | Manager, SMB Regional Sales | Remote Ireland; Remote, France; Remote,  | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 23 | gitlab | Renewals Manager - Benelux | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 24 | gitlab | Renewals Manager - DACH | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 25 | Intercom | Customer Support Process & Continuous Improvement Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 26 | Intercom | Manager, Account Executives (SMB) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 27 | Intercom | Regional Manager, Renewals | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 28 | Intercom | Renewals Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 29 | klaviyo | Partner Account Manager (Commercial), Spanish-Speaker | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 30 | mongodb | Sales Program Business Partner | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 31 | pinterest | Client Partner, UK Mid-Market  | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 32 | pinterest | Sr. Client Account Manager, Home Retail - Nordics (English Speaking) | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 33 | sumup | Field Sales Territory Manager - South Leinster | Dublin, Dublin, Ireland | - | DEADLINE_NOT_STATED |
-| 34 | dropbox | Global Collections Analyst Intern | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 35 | mongodb | Manager, Customer Success Operations | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 36 | Wayflyer | Manager, Scaled Account Management | Dublin; Charlotte, North Carolina | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 37 | Workday | Product Manager (Expense Management) | Ireland, Dublin | - | STALE_SOURCE_44h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 38 | Workday | Product Manager, Authentication | Ireland, Dublin | - | STALE_SOURCE_44h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 39 | sgs | Customer Service Advisor | Galway, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 40 | turnertownsend | Cost Manager - Some Travel Required | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 17 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 18 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 19 | Abbott | Quality Manager | Ireland - Clonmel | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 20 | Salesforce | Product Manager | Ireland - Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 21 | gitlab | Manager, SMB Regional Sales | Remote Ireland; Remote, France; Remote,  | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 22 | gitlab | Renewals Manager - Benelux | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 23 | gitlab | Renewals Manager - DACH | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 24 | Intercom | Customer Support Process & Continuous Improvement Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 25 | Intercom | Manager, Account Executives (SMB) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 26 | Intercom | Regional Manager, Renewals | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 27 | Intercom | Renewals Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 28 | klaviyo | Partner Account Manager (Commercial), Spanish-Speaker | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 29 | mongodb | Sales Program Business Partner | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 30 | pinterest | Client Partner, UK Mid-Market  | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 31 | pinterest | Sr. Client Account Manager, Home Retail - Nordics (English Speaking) | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 32 | sumup | Field Sales Territory Manager - South Leinster | Dublin, Dublin, Ireland | - | DEADLINE_NOT_STATED |
+| 33 | dropbox | Global Collections Analyst Intern | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 34 | mongodb | Manager, Customer Success Operations | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 35 | Wayflyer | Manager, Scaled Account Management | Dublin; Charlotte, North Carolina | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 36 | Workday | Product Manager (Expense Management) | Ireland, Dublin | - | STALE_SOURCE_45h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 37 | Workday | Product Manager, Authentication | Ireland, Dublin | - | STALE_SOURCE_45h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 38 | sgs | Customer Service Advisor | Galway, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 39 | turnertownsend | Cost Manager - Some Travel Required | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 40 | version1 | ASPIRE GSC – Service Desk Level 1/Level 2 Analyst | Dublin, County Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 
-Plus 362 more in the JSON.
+Plus 361 more in the JSON.
