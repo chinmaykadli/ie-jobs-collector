@@ -5,7 +5,7 @@ import json, urllib.request, urllib.error, re, time
 import ingest as I
 import hirehive
 _orig_norm, _orig_page = I.normalize, I.pagination_evidence
-EXTRA = {'smartrecruiters', 'workable', 'recruitee', 'workday', 'gem', 'rippling', 'hirehive', 'bamboohr'}
+EXTRA = {'smartrecruiters', 'workable', 'recruitee', 'workday', 'gem', 'rippling', 'hirehive', 'bamboohr', 'personio'}
 TAG = re.compile(r'<[^>]+>')
 
 import io, types
@@ -283,6 +283,10 @@ class NormalizedJobs(list):
 def normalize(source, payload):
     ats = source['ats']
     if ats not in EXTRA: return _orig_norm(source, payload)
+    if ats == 'personio':
+        # Personio public XML feed; ingest hands XML through as text.
+        import feed_adapters as FA
+        return NormalizedJobs(FA.normalize_personio(source, payload))
     if ats == 'bamboohr':
         # BambooHR careers JSON: {"meta":{...},"result":[...]}. Country is null on
         # every record, so Ireland matching runs on city text (see feed_adapters).
