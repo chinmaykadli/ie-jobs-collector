@@ -22,10 +22,10 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 2, TITLE_NOT_LANE 1293, TITLE_
 | 10 | Murphy GS | Business Development Consultant - Geospatial | Cork, Munster | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 11 | Murphy GS | Business Development Consultant - Geospatial | Dublin, Leinster | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 12 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 13 | Abbott | Digital Data Analyst | Ireland - Clonmel | - | STALE_SOURCE_25h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 14 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | STALE_SOURCE_25h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 15 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_25h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 16 | Abbott | Quality Manager | Ireland - Clonmel | - | STALE_SOURCE_25h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 13 | Abbott | Digital Data Analyst | Ireland - Clonmel | - | STALE_SOURCE_26h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 14 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | STALE_SOURCE_26h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 15 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_26h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 16 | Abbott | Quality Manager | Ireland - Clonmel | - | STALE_SOURCE_26h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 17 | Salesforce | Product Manager | Ireland - Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 18 | gitlab | Manager, SMB Regional Sales | Remote Ireland; Remote, France; Remote,  | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 19 | gitlab | Renewals Manager - Benelux | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
