@@ -11,10 +11,10 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 2, TITLE_NOT_LANE 1279, TITLE_
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
 | 1 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 2 | Abbott | Digital Data Analyst | Ireland - Clonmel | - | STALE_SOURCE_24h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 3 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | STALE_SOURCE_24h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 4 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_24h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 5 | Abbott | Quality Manager | Ireland - Clonmel | - | STALE_SOURCE_24h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 2 | Abbott | Digital Data Analyst | Ireland - Clonmel | - | STALE_SOURCE_25h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 3 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | STALE_SOURCE_25h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 4 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_25h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 5 | Abbott | Quality Manager | Ireland - Clonmel | - | STALE_SOURCE_25h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 6 | Salesforce | Product Manager | Ireland - Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 7 | gitlab | Manager, SMB Regional Sales | Remote Ireland; Remote, France; Remote,  | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 8 | gitlab | Renewals Manager - Benelux | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
@@ -31,8 +31,8 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 2, TITLE_NOT_LANE 1279, TITLE_
 | 19 | dropbox | Global Collections Analyst Intern | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 20 | mongodb | Manager, Customer Success Operations | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 21 | Wayflyer | Manager, Scaled Account Management | Dublin; Charlotte, North Carolina | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 22 | Workday | Product Manager (Expense Management) | Ireland, Dublin | - | STALE_SOURCE_37h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 23 | Workday | Product Manager, Authentication | Ireland, Dublin | - | STALE_SOURCE_37h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 22 | Workday | Product Manager (Expense Management) | Ireland, Dublin | - | STALE_SOURCE_38h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 23 | Workday | Product Manager, Authentication | Ireland, Dublin | - | STALE_SOURCE_38h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 24 | sgs | Customer Service Advisor | Galway, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 25 | turnertownsend | Cost Manager - Some Travel Required | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 26 | version1 | ASPIRE GSC – Service Desk Level 1/Level 2 Analyst | Dublin, County Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
