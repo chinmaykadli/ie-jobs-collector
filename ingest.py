@@ -239,12 +239,19 @@ def ingest(sources, destination, fetcher=None):
                 req=urllib.request.Request(source['url'],headers={'Accept':'application/json','User-Agent':'PersonalJobFeedResearch/0.1'})
                 with urllib.request.urlopen(req,timeout=20) as r:
                     receipt['http_status']=r.getcode()
-                    _body=r.read();_ctype=(r.headers.get('Content-Type') or '').lower()
+                    # Not every response object carries headers (test doubles, older
+                    # stubs), so read them defensively instead of assuming they exist.
+                    _headers=getattr(r,'headers',None)
+                    _ctype=((_headers.get('Content-Type') if _headers else '') or '').lower()
+                    _body=r.read()
                 # Provider feeds are not all JSON: Personio serves XML at /xml.
-                # Branch on content type (and a leading '<' as the fallback), so an
-                # XML feed reaches its own parser instead of json.load failing on it.
-                if 'xml' in _ctype or _body.lstrip()[:1]==b'<':
-                    payload=_body.decode('utf-8','replace');receipt['payload_format']='XML'
+                # Branch on content type, with a leading '<' as the fallback, so an XML
+                # feed reaches its own parser instead of json.load failing on it. A JSON
+                # body takes the same path it always took.
+                _first=_body.lstrip()[:1]
+                if 'xml' in _ctype or _first in (b'<','<'):
+                    payload=_body.decode('utf-8','replace') if isinstance(_body,(bytes,bytearray)) else _body
+                    receipt['payload_format']='XML'
                 else:
                     payload=json.loads(_body);receipt['payload_format']='JSON'
                 receipt['response_verified']=True
