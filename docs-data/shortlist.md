@@ -26,9 +26,9 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1299, TITLE_
 | 14 | Murphy GS | Business Development Consultant - Geospatial | Cork, Munster | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 15 | Murphy GS | Business Development Consultant - Geospatial | Dublin, Leinster | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 16 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 17 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 18 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 19 | Abbott | Quality Manager | Ireland - Clonmel | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 17 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 18 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 19 | Abbott | Quality Manager | Ireland - Clonmel | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 20 | Salesforce | Product Manager | Ireland - Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 21 | gitlab | Manager, SMB Regional Sales | Remote Ireland; Remote, France; Remote,  | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 22 | gitlab | Renewals Manager - Benelux | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
