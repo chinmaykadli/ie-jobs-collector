@@ -2,7 +2,7 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2654 | passed 398 | remote review 554 | excluded 1702
+Queue 2653 | passed 398 | remote review 553 | excluded 1702
 
 Tier 1 198 | Tier 2 200
 
@@ -36,9 +36,9 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1292, TITLE_
 | 24 | Murphy GS | BIM & Digital Construction Specialist | Leixlip, Kildare | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 25 | Murphy GS | Business Development Consultant - Geospatial | Cork, Munster | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 26 | Murphy GS | Business Development Consultant - Geospatial | Dublin, Leinster | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 27 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | STALE_SOURCE_32h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 28 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_32h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 29 | Abbott | Quality Manager | Ireland - Clonmel | - | STALE_SOURCE_32h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 27 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | STALE_SOURCE_33h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 28 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_33h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 29 | Abbott | Quality Manager | Ireland - Clonmel | - | STALE_SOURCE_33h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 30 | Intercom | Customer Support Process & Continuous Improvement Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 31 | Intercom | Manager, Account Executives (SMB) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 32 | Intercom | Regional Manager, Renewals | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
