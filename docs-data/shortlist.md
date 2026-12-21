@@ -2,11 +2,11 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2662 | passed 401 | remote review 557 | excluded 1704
+Queue 2662 | passed 401 | remote review 555 | excluded 1706
 
 Tier 1 200 | Tier 2 201
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1296, TITLE_OUT_OF_LEVEL 250, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 129
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1295, TITLE_OUT_OF_LEVEL 253, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 129
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
@@ -32,9 +32,9 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1296, TITLE_
 | 20 | Murphy GS | BIM & Digital Construction Specialist | Leixlip, Kildare | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 21 | Murphy GS | Business Development Consultant - Geospatial | Cork, Munster | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 22 | Murphy GS | Business Development Consultant - Geospatial | Dublin, Leinster | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 23 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | STALE_SOURCE_28h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 24 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_28h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 25 | Abbott | Quality Manager | Ireland - Clonmel | - | STALE_SOURCE_28h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 23 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | STALE_SOURCE_29h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 24 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_29h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 25 | Abbott | Quality Manager | Ireland - Clonmel | - | STALE_SOURCE_29h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 26 | gitlab | Manager, SMB Regional Sales | Remote Ireland; Remote, France; Remote,  | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 27 | gitlab | Renewals Manager - Benelux | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 28 | gitlab | Renewals Manager - DACH | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
