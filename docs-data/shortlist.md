@@ -2,7 +2,7 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2667 | passed 403 | remote review 557 | excluded 1707
+Queue 2666 | passed 403 | remote review 556 | excluded 1707
 
 Tier 1 201 | Tier 2 202
 
@@ -47,8 +47,8 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1299, TITLE_
 | 35 | dropbox | Global Collections Analyst Intern | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 36 | mongodb | Manager, Customer Success Operations | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 37 | Wayflyer | Manager, Scaled Account Management | Dublin; Charlotte, North Carolina | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 38 | Workday | Product Manager (Expense Management) | Ireland, Dublin | - | STALE_SOURCE_2d, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 39 | Workday | Product Manager, Authentication | Ireland, Dublin | - | STALE_SOURCE_2d, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 38 | Workday | Product Manager (Expense Management) | Ireland, Dublin | - | STALE_SOURCE_3d, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 39 | Workday | Product Manager, Authentication | Ireland, Dublin | - | STALE_SOURCE_3d, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 40 | sgs | Customer Service Advisor | Galway, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 
 Plus 363 more in the JSON.
