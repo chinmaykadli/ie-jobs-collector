@@ -1,118 +1,2487 @@
 [
   {
-    "key": "greenhouse:datadog:8440177",
+    "key": "greenhouse:mongodb:8464487",
     "kind": "NEW",
-    "at": "2026-12-21T06:37:39.981089+00:00"
+    "at": "2026-12-21T07:37:50.708293+00:00"
   },
   {
-    "key": "greenhouse:datadog:8505699",
-    "kind": "NEW",
-    "at": "2026-12-21T06:37:39.981089+00:00"
-  },
-  {
-    "key": "greenhouse:datadog:8442251",
-    "kind": "NEW",
-    "at": "2026-12-21T06:37:39.981089+00:00"
-  },
-  {
-    "key": "greenhouse:datadog:8505709",
-    "kind": "NEW",
-    "at": "2026-12-21T06:37:39.981089+00:00"
-  },
-  {
-    "key": "greenhouse:datadog:8415483",
-    "kind": "CHANGED",
-    "at": "2026-12-21T06:37:39.981089+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:mongodb:8200434",
+    "key": "greenhouse:mongodb:8243220",
     "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-21T06:37:39.981089+00:00"
+    "at": "2026-12-21T07:37:50.708293+00:00"
   },
   {
-    "key": "greenhouse:okta:8022979",
-    "kind": "CHANGED",
-    "at": "2026-12-21T06:37:39.981089+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:gitlab:8918853002",
-    "kind": "CHANGED",
-    "at": "2026-12-21T06:37:39.981089+00:00",
-    "fields": [
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:gitlab:8890389002",
+    "key": "greenhouse:airbnb:8312713",
     "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-21T06:37:39.981089+00:00"
+    "at": "2026-12-21T07:37:50.708293+00:00"
   },
   {
-    "key": "greenhouse:anthropic:5456491008",
+    "key": "ashby:openai:50f842ee-dcd1-4570-a9b6-bf52a9a1ad31",
     "kind": "CHANGED",
-    "at": "2026-12-21T06:37:39.981089+00:00",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "description"
+    ]
+  },
+  {
+    "key": "ashby:openai:efd1ae4b-baf8-4956-8e1b-3d4157371b98",
+    "kind": "NEW",
+    "at": "2026-12-21T07:37:50.708293+00:00"
+  },
+  {
+    "key": "ashby:openai:0caa7bd9-94f8-4d42-bc63-16b3059ad306",
+    "kind": "NEW",
+    "at": "2026-12-21T07:37:50.708293+00:00"
+  },
+  {
+    "key": "greenhouse:anthropic:5471539008",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-21T07:37:50.708293+00:00"
+  },
+  {
+    "key": "greenhouse:toast:8302709",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_updated_at"
+    ]
+  },
+  {
+    "key": "greenhouse:toast:8311872",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_updated_at"
+    ]
+  },
+  {
+    "key": "greenhouse:zoominfo:8972222002",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_updated_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:4e670b89-36b3-4b2c-b608-879d7beb726d",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:581f8b0c-1634-41c7-9a1d-d23dbac6d352",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:81881011-59c1-425b-a0ad-afda57a4ba02",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:47136683-58ed-4002-b876-8fe5e7bc97a2",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:7c1aa4af-0723-4c10-b643-bb7841a2e989",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:0e0acbb9-a44f-442c-8476-dbe508d73a24",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:cd6d3d65-5a2d-4d65-8657-8ff3e0e162ed",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:6ad59f5c-0a0d-44eb-9cc0-b2a63baa4ce7",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:b18343f3-9a21-4842-bfc0-3f6a15814093",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:9de2b2d9-7602-4ab3-9bb8-70d403dca35e",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:41929b71-cc55-4a58-b1a1-6128def6cd06",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:7c448274-8574-4a15-9cb3-7d12ce513d44",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:eb19d207-016b-48a8-86de-98d0f77d9de0",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:62b4f2e1-0abd-4325-affe-d7d651d54f8f",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:9f475f14-0956-4d1b-956f-c3aaec9c9423",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:5f6f3193-8a43-4d37-8d34-72fc69dc1793",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:196d52ca-5e7f-4d0e-8da0-65f506bed0d9",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:4b86af39-1538-4e81-bfb3-bc821b0d6bbd",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:0efef396-d89d-4311-80e0-e1d0f982a840",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:7a5f3019-fbd2-48d3-8e97-da9df313773c",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:e81b098f-4310-475b-b4cb-431eefa9d16b",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:7bf1d131-0679-4271-8b24-3b78d4dbe68b",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:bf6d598e-4dd7-49fc-9785-e8d8a65db651",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:f3b602bd-deb2-47cd-8eed-20d1adbd47ec",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:c8dd7d50-7c87-4f9d-8189-d88568758906",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:acb4ab1e-08af-411e-93e6-3b99e4eae653",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:96ee9405-a730-44ac-9679-be3e24aa55c0",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:e53fd19a-befa-48b2-99f1-537216851709",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:b611e705-79ca-4d35-897e-7c6ca8746a65",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:2f1fc27f-6717-42b0-9372-c1e4220da7b2",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:6f2ff65e-a41a-40c2-80db-07a5d36fe6f0",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:757f5bbc-b5c8-4a4e-8cf9-758356571db5",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:2347b9d2-e919-4218-9474-056d1282da49",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:25133042-1969-4561-b8df-714f2a96a44c",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:2a7e2317-5bb0-4cef-a221-9b3b0d35ea38",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:638dc08c-b6f2-4a3c-9896-b86199fc9418",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:2e281daa-23a4-4869-803a-9b88a35812cc",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:3ead2626-c0ad-4fd4-96c1-1e4221c7ee81",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:4f5b8677-1240-4a09-97f2-2681370e96be",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:0af227b9-6ddf-49bf-90fb-8790c0eeeb75",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:dcfe5152-c86c-4194-ad9a-e67610f6d02a",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:50358d99-a4b6-4030-b349-f1e59fd71a5f",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:90995c18-75d8-4506-8f04-400a1a5cff21",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:d678e290-9be7-4bff-be7f-d169a5072873",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:da1e9f49-c0c3-408e-a685-89113dfabf21",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:a8eb487a-e68b-4a17-b126-05952be4590d",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:c933a5ac-0728-46f5-bc96-161403bd6b32",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:3fbf573c-752b-4443-a5cc-78ea40c35920",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:fb839c64-edf1-4b1d-88ac-ce5353bc71fd",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:0eddf61c-98b7-4adf-9b92-de8cfb0db0bd",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:9ddd3081-440f-4ba6-9251-8c707b0f4c36",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:9d4e4fcc-c349-426e-891b-0cb9d535cde3",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:9cf418e6-53cb-4b26-b368-c5c135eff856",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:b4a131da-0b33-4340-91ba-39bea1d848f5",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:906416c8-84a1-44db-b317-28d032028dae",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:ae5cd1ef-437d-498f-81dc-17c264b3b83f",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:75f8a4d1-465b-4f90-bd5c-7d2e92e1ee83",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:a3f80d8f-a535-465e-b8df-744ad0908e41",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:b453a714-87ee-4a62-9465-19701a3d60d5",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:3ff0ce31-28cd-44f2-9e12-01a6fc125f38",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:1ec584d3-4d3e-468f-b39a-fc8eaf8f4bd8",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:5ecdb058-77d8-4d9a-a261-a5dedb14e8af",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:fb44912c-0217-4560-a7f0-32aef02fa217",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:9494dcbe-37bb-411b-b7fd-ce359e6113e5",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:fccec354-f543-480e-91ad-93b18d640b2c",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:2a0b7d5a-b91d-4c66-b36c-03f901a33880",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:4d4268a0-b79b-4d1f-bafa-9b523c4c7279",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:4e84c3a7-0f4e-4a77-8254-5e749d993f40",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:fce53e8d-70d1-4a18-9a76-e5b4ab17b103",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:e0719170-70f6-4a8e-b412-0ae8b2d46797",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:76737f6f-7876-4354-8fcf-52a74b34765a",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:2fb74392-61d8-4bea-9936-e86c208fca7f",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:f15a0e6a-87b4-4db8-929c-f4b3791039fe",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:7f5affe3-bcbd-440e-a9d8-cd3651710693",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:ab010a47-4f38-4bbe-8fab-d9689818e466",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:8f1eb791-a847-4ac6-8fa1-cc53cae3fcd3",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:d83e14d4-a8c4-4dc7-a7b1-32389dc0466f",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:99fd563c-d181-4ca5-bc74-973698da66b9",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:c7828453-ecf8-4184-b345-f341197e54ee",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:f886242b-eba1-4738-a8a9-31b13a5299fe",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:4c7a0d13-c9e4-4b3c-9244-7013ee895ccf",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:636d03ab-ddb6-4cd8-bba5-f9ccee1441bc",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:a1f8fd5e-e469-4cb1-9951-f1fd9210f15e",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:b59e5e2c-331b-4373-b8e0-965408ec417c",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:f49760a5-23d3-4824-ba8d-24470c91adc5",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:16cf8de6-d946-4787-873d-ff6fdaf5fc43",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:74231d7c-9708-4783-a469-ba603756e904",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:84b5b2d1-6c96-48a7-865b-040ff81396a4",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:f9b101d7-5fff-4a72-96f5-62ee73831595",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:d908423b-f037-4931-96bf-6c6d78693d0c",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:7568fd5b-3e0d-4328-9362-e49af25797ff",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:191d22df-5edf-48d6-9c35-1720195e4b15",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:9cfdb0c5-9147-4f76-9dc3-e2d0a101564c",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:8c09efa1-48b8-4a34-95b8-155283525b32",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:9795acbd-9daa-4651-90f3-272ca6732dd5",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:fe02da84-6fe9-4df6-89b1-1eb4d02b4569",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:df89fe2f-1782-490e-a981-fdeb0b93b70d",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:b333f738-25cb-4b20-aa6c-0731c0f2b57f",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:a7bbdaa5-093b-44bd-bcf2-be30f400a028",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:006ce9aa-016a-41ec-8a92-be1c9ada0b8d",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:1836df0c-8264-47a3-becd-4bd62ad627c7",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:4dfd6e76-9598-4e2f-b000-2c44c80266c9",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:c43ff51f-7f58-467a-b2b1-f2405b4a06ba",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:25f973f1-91e5-4458-9d2a-e71a1743d276",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:cf32f66f-6c08-4266-9fa4-658818c3df8f",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:006ca626-cb2f-4dbd-b233-038fe792dad7",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:7b2a9c95-5942-4efe-b28b-460a2f490d54",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:0d315fde-ec16-4042-9686-911a3c727f10",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:8e35edc4-ab32-4789-b171-580b334a5090",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:3a57b4b4-a6da-46bf-a72d-d90fb1571de5",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:9eecfa27-675d-4d88-9fec-7fef352a60e5",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:a6d23d23-546f-4697-bbc6-89dd961b09fc",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:42c1b0b1-029f-4065-b2be-0b5944c0b84e",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:f0c12c01-fb68-49e5-9678-65986e786e4b",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:ad42287a-6b5f-4483-a768-488ba3669ebf",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:6999467d-b626-4101-b9e1-bdd94e15c4e7",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:f97a2142-8f1b-4c82-be0d-058049297605",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:59529328-1764-47c8-9ec6-13a0d8940c7e",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:25e8ec67-bac6-4427-a157-1068dc56287d",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:a41869dc-18a0-43da-9341-bf23c10f0308",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:be731744-7e43-4fbe-8e64-1093eeee91cd",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:8fcfda83-de6f-475f-89b2-662ef91c2c85",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:9c6c0aa6-7e54-46a3-be09-d06f5857f65d",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:2863876c-d109-4b60-9f02-d74661385142",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:7d1a43b0-26c6-4ef2-ae32-de1029039406",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:086cd55a-700a-4792-ac44-b608757c3f74",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:8a35acf5-bab4-484e-90cd-c0ec5ab38699",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:9540d9d6-14e4-4270-9fc6-3bc6230f2c24",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:32d7e3a8-1b56-4cad-992c-1bac0b81ab5a",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:8671b8b7-8d95-4a6b-a39d-7d92f88841e8",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:1508fa9f-581c-4c21-b52c-062c9163e387",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:3ec52183-aea1-41d6-8d55-7f88b38cf9a5",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:fefca87b-7efd-44bc-8a88-5ab9c0f48829",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:aab807f2-bc8a-45bf-8343-123b6d697464",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:a43a982d-d3b0-4e21-8b19-fc3be6efd9a5",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:9a7e3b1a-89d6-483a-a664-a776e42f677d",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:357e1ac7-1b37-4b47-8ba3-f79e694488c4",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:de3d2d67-e1e5-4d69-98de-ab4b4070e8a8",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:7ebdf616-abf0-4e31-9e38-b4a1c2237ad5",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:e5d3a611-03cb-45be-8d67-94fb9332549f",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:785072e4-eb7b-45b9-9adb-cf7212b86572",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:643f0817-dc6e-4576-bc16-4f12a896068c",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:3eaae470-25d3-4451-9455-f75c235193ac",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:64ce2057-27e0-4df7-8810-679df22cea3c",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:ec2c9e26-9660-41c3-9410-9daae134de8b",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:8ac147e4-e2fb-4f9f-9257-94da92da071d",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:36e928b0-e203-46d7-bac7-8a33e42e42a0",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:3b87837f-b4ec-427f-8b44-26db8d6cdc4b",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:cf541aa4-d4bf-40e3-b3cf-7abd9df3cc36",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:d9fa1a8e-a3d3-4cb9-9bc6-ed1690a2b423",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:26dc3b95-e592-43fa-917e-59fa9f5f7df8",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:35645d9a-d568-4f29-ba9f-6676b004393a",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:1189fc79-a7f1-4e8a-95ec-631d1f547e50",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:01d68450-7445-4743-b2dc-bae57b2d72ef",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:3b42b882-492a-4be1-a088-8f683b925482",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:1c0ec4d4-083a-4f1a-a83f-6048696522a8",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:87869c5a-426f-4327-a7a8-99ce93c57157",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:c570e7bc-0a44-470d-9720-1fa79f38f798",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:284db39d-074b-471b-a726-915915176d89",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:abf77cf3-b2e8-4107-aca3-e4e7fda670ea",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:7a8d2c13-4bca-45a9-ae80-6193f3759b4a",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:9013c177-b52d-4f61-8cdc-a27d8b3c7310",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:b7bd90d1-9dc0-4b2a-8bea-b91cc110ede9",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:d5a87f9c-6130-4ef6-bdab-bc368f7fcd1f",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:5b5e53aa-38fb-45fc-a97c-25d43520811b",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:bfcb7311-f1ec-4885-9e11-cffab09d9fb1",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:947351c0-12ee-4ba3-b635-8a536e21405d",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:a9cc5a23-b5ef-4ba4-9236-2dbefcef2492",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:af899bdc-8be7-4dee-ab95-44e800fd28b1",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:7119792f-1b67-4aa3-b4f6-ecfc85a20104",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:ee918f60-bd57-46fb-a864-70fbb7015dc4",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:6f6fcee9-dd5f-4fe7-b3e4-5d9d1b9e99b9",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:34c2d520-e5aa-4de8-9f97-29ff977514a0",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:bb9e5eca-7e90-48e5-bd4d-c011304f1207",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:66475d64-040b-4b79-98b2-719287dfde9e",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:74bc56ac-e245-4458-a593-d019e98675e0",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:8d1fb3a9-17f9-47fa-9b18-0ef43f131480",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:2a92b6d7-6902-4efe-bf9a-09803681419a",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:7167a911-cb3d-4bb2-8208-110a61299429",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:dcc10177-7dd2-40ad-bc55-24a9189a4489",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:dcae1dd7-1e19-4d67-916e-47440df57ff0",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:6678fe92-5127-42b9-9551-46f0da6af318",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:25b41b77-4067-4232-8075-e8d23bd02cde",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:f9f2cc44-a546-4a99-b527-0b6605a3d734",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:0a23f303-58a9-4e28-a104-2b53bfe56e37",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:de1a34e9-9f12-4eaa-b9ee-92417b010ca5",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:0c0a3900-2247-432e-a087-a774220a9a8c",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:50115b4f-0c9a-49a5-8207-a1adf984fccd",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:42d87b0a-2262-4b30-bb45-687837055375",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:1576c1d0-1896-461c-973b-640719f6f70c",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:011a73f5-c7b9-4ffd-b2c1-c6583834b682",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:67c83b73-32ff-4b1f-b13c-dfeb0add627e",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:7df18c9e-61f9-4e58-9968-2078baf4d6ad",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:910eed0b-c9ae-4213-9748-9667a39942e8",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:81b42c55-e1bf-4959-84ab-561921c7694a",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:84e1e68d-4b54-4c80-9fe7-0a1db184ab2b",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:28aba370-f76b-4c82-91ce-e906b273495b",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:05854158-5562-4e32-99cc-a5d44c4933e5",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:1ae4afdc-eb58-4fed-ad7c-d364b1191b75",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:ca0d5544-de38-4d51-95c4-fbb8eb6f4687",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:61e5a74f-1d61-4419-ae39-dc2c16ce46f5",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:816d75e6-d004-4e01-916d-ff4e8e4020a3",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:ba94441f-7230-4572-a8fe-45524b85e3ec",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:b778af39-e767-4efe-bc68-89cc6408b134",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:6f172857-bdc3-4e5c-bd95-bd97bcf6db19",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:6095d4d5-f427-47df-bac7-c7ba7171eb83",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:4b525cf1-7e83-4f87-a23a-01ca5fe919e4",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:7629ca49-05c4-46ab-8b10-95a78eaa320f",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:6e917fc8-fa87-4d3b-90cf-0ef0db146865",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:f9c5f2c5-9547-4f45-a0fc-c6a255c31153",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:5fbb40d1-cfb8-4d2e-8d5c-d4b24e850ff4",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:95aa1971-5457-4f1f-9946-7058bdddb6b1",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:201460ee-79bd-4ed6-9401-1fbd7c2eccf2",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:ded0f84d-67df-4418-a201-168ad5c573b0",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:08a1e9f3-9063-4b9a-bcb2-acfeb73e2c8d",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:92dbf8a4-6801-4220-bd24-227137d56dd0",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:6c9623cf-2cfb-4bcb-935d-ef72df4dc863",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:df17eee3-e545-437b-a2d4-46f06a4b4dfe",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:3ca1d8d2-92b4-4f2d-8405-fb0f52415b4e",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:3d55cf3a-000c-4e8d-aae6-3c4163b80650",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:8b79fd46-0f7c-4e20-acb9-9e894de41d06",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:abc61a90-3cf9-44bb-9b25-0b49cd15655b",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:11d6dfd4-8646-4c90-b89b-ff5f698b5211",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:eb79e506-41a5-4890-a36d-0429cc7b4ea4",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:12cad9f7-8e8b-4707-8726-bbc679b30aad",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:0102477c-36b1-4416-89c5-e60900ddcaec",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:0f628678-ffb6-461b-8205-0b34ce9807ae",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:c18b8229-087a-4ef0-b078-c6103dfa68c1",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:a7867cef-bf38-451e-9044-43d78cf70d4b",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:aeaa5739-b993-4e40-a658-bbb8b1c5a6db",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:98f15519-b1ed-4c7d-80f8-cece3f86ca16",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:fa9197c9-a38e-462c-a1dc-98a705cbddf9",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:5b0031f8-f223-450a-8fef-5f2cbd6aa17b",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:137e6d7c-1236-47f8-a90d-700933fdbbdf",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:50925bf4-e5e8-4e92-ad25-b12dc681d90d",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:27eb1e90-a3ba-4ac2-ac4c-e8a5d8e6fc8d",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:51102724-ccf9-477b-9d42-9965cf0b8c8a",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:2ab98432-05f2-418a-aa35-2b48687830d1",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:07ca3c7c-fcfc-4186-ae13-593b2772f8ce",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:a7a8aee7-ee98-4ddd-9d2c-4fdefaadb294",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:70dafa97-5d1a-49db-9631-f8f8e1f361db",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:360345a3-b739-47aa-80ba-39bc955eb982",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:d5d1616e-5109-4ec0-a480-69b46702ee99",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:fd67bdce-7e47-4d47-bbdc-7f2fc5ed4bed",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:8546a451-3eae-475b-90ee-717884d7f851",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:b753913a-3445-4bf6-b251-c38e5e516797",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:8626dd6f-6805-4bb6-a2e7-00a0f43c3613",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:600b3fac-4c86-491e-8410-6870e9056445",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:6e5d03fc-f3fb-4d91-bb18-671ea1d2343d",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:957dfc5e-42bc-4e16-94d1-35f702cbeca7",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:850d8da1-a96c-42cc-b26e-aeeb9ed9650e",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:131f8b3d-c34a-48e1-aa40-8a2625ee13e0",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:896412c3-c9f7-4eaa-a701-9ce9ddcca7cf",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:aa216524-a074-44c9-93dc-787249d011b9",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:5b6ce8ca-e2e2-499f-84a6-250ebfb445b6",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:8ef9141c-9758-4e86-a63a-1ac85a01e301",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:b029e3ef-fe81-4460-90d5-fa7424af22fe",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:15f12d25-7a7b-44fd-880d-8fbbe38a7aea",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:828aca30-1374-4949-a032-f47b0c76c5d7",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:a6939d23-bf4d-4127-9954-6b96379626e7",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:edc64b35-9f8d-454f-80a9-0659c36c9da6",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:ea684397-22e4-4ddb-a30f-8c86c20dc7c5",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:0a5fe4fc-68c4-4769-a453-672f2671da56",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:1468c350-4927-4b04-be2b-b5c3ad73baa2",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:b517a94e-f1a6-49cc-bf0e-c63481c1857c",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:1aa2b030-5fb5-41cc-a127-aada1d88aa16",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:e9ffa8d2-770b-49cf-87e1-434c304f96fe",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:fdca25d4-4d9a-4e05-ae5f-09cea0594814",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:97941765-1687-4a83-b962-199a01a7810c",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:f280b8b3-4f59-4c70-a701-99a3d9199e2c",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:60def69d-14bc-44e9-af57-2f87fb3a827e",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:1b83ec79-e65d-4cee-84fe-b5092007ad33",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:6aefcae8-b4ec-40a2-a32b-eba2828632d0",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:b51045e5-f601-459f-8f84-61a7884556c4",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:5204e7a4-dcf3-4545-9282-e22bda96765c",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:005df17b-ba2d-48f1-9728-c9a5cce7986c",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:fdbcfd10-847e-418a-bdb1-e1e7adb58460",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:b170cdec-6040-4371-9e8b-99502d81e08f",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:740b4cf7-b418-47fe-9656-a02da9db14e4",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:84c93b0a-0fe1-4627-a690-f3409e0b32fc",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:1ed18f92-a65b-4587-9156-48ecd97e84e6",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:bbb6bb17-8967-4b2c-916b-c74b16e8cf9c",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:ea1a7f9c-e9a3-43d3-91d7-3004c1b257fe",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:adac7d77-2c46-4281-8e90-71dc8be5758e",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:ba84d890-d6a7-48bb-8efe-c39a8b335acd",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:303368b9-69a4-4d73-9022-6cb0b27f054c",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:cfb4d7d0-400c-4517-a373-3d3a57db027a",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:8864347d-c08d-4f1f-87a8-ffae3fe6925e",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:4093ce69-c65c-4b8e-820d-582aa4d8f2f4",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:a3c57a8e-669f-43c4-a169-173cb01f2758",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:d310161c-5e25-4f5e-aae8-0c644e8cafbe",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:5bb783ed-5dac-4077-bc63-b1311bfa1125",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:06b741a5-c0fc-4bc2-b1a2-0be45891aa6b",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:2b9d1b49-edda-41f8-845c-19c8afbaecc6",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "ashby:bjakcareer:5a9977ae-bce5-41ae-b772-0231e574f294",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
+    "fields": [
+      "source_posted_at"
+    ]
+  },
+  {
+    "key": "lever:weloglobal:b459c51b-d3bb-450b-9155-3f91a2afbb86",
+    "kind": "NEW",
+    "at": "2026-12-21T07:37:50.708293+00:00"
+  },
+  {
+    "key": "lever:weloglobal:aac37c7b-107d-453f-8d1a-e94c2035771b",
+    "kind": "NEW",
+    "at": "2026-12-21T07:37:50.708293+00:00"
+  },
+  {
+    "key": "lever:weloglobal:199ec606-8c26-471c-9f3e-8957e0511829",
+    "kind": "NEW",
+    "at": "2026-12-21T07:37:50.708293+00:00"
+  },
+  {
+    "key": "lever:weloglobal:82c0eee5-2073-4529-b0d7-4bf6860db9b1",
+    "kind": "NEW",
+    "at": "2026-12-21T07:37:50.708293+00:00"
+  },
+  {
+    "key": "lever:weloglobal:943d30b1-40a2-4bb5-8738-10e5ecb98d0e",
+    "kind": "NEW",
+    "at": "2026-12-21T07:37:50.708293+00:00"
+  },
+  {
+    "key": "lever:weloglobal:ab8f72f3-b359-4149-a928-77ae8fa0975e",
+    "kind": "NEW",
+    "at": "2026-12-21T07:37:50.708293+00:00"
+  },
+  {
+    "key": "lever:weloglobal:29eb882e-9a19-43b7-a935-a5b017ae2518",
+    "kind": "REMOVED_FROM_FEED",
+    "at": "2026-12-21T07:37:50.708293+00:00"
+  },
+  {
+    "key": "greenhouse:solarwinds:4728589005",
+    "kind": "CHANGED",
+    "at": "2026-12-21T07:37:50.708293+00:00",
     "fields": [
       "description",
-      "source_updated_at"
-    ]
-  },
-  {
-    "key": "greenhouse:toast:8219877",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-21T06:37:39.981089+00:00"
-  },
-  {
-    "key": "ashby:lightspeedhq:00a3e189-cbe1-411a-8d0f-4717abd7c4b1",
-    "kind": "NEW",
-    "at": "2026-12-21T06:37:39.981089+00:00"
-  },
-  {
-    "key": "lever:weloglobal:f78a0839-3f9e-4371-a722-e8cf19209a20",
-    "kind": "NEW",
-    "at": "2026-12-21T06:37:39.981089+00:00"
-  },
-  {
-    "key": "rippling:rippling:f3918cca-6c00-4156-9b4c-83556900b501",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-21T06:37:39.981089+00:00"
-  },
-  {
-    "key": "rippling:rippling:aee116ba-14c4-4a8e-837b-588260461559",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-21T06:37:39.981089+00:00"
-  },
-  {
-    "key": "greenhouse:fivetran:8201478003",
-    "kind": "CHANGED",
-    "at": "2026-12-21T06:37:39.981089+00:00",
-    "fields": [
       "source_updated_at",
       "title"
     ]
   },
   {
-    "key": "greenhouse:fivetran:8215115003",
-    "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-21T06:37:39.981089+00:00"
-  },
-  {
-    "key": "greenhouse:solarwinds:4728583005",
+    "key": "greenhouse:solarwinds:4737063005",
     "kind": "CHANGED",
-    "at": "2026-12-21T06:37:39.981089+00:00",
+    "at": "2026-12-21T07:37:50.708293+00:00",
     "fields": [
-      "description",
       "source_updated_at"
     ]
   },
   {
-    "key": "greenhouse:rubrik:8405566",
+    "key": "greenhouse:zscaler:5295952007",
+    "kind": "NEW",
+    "at": "2026-12-21T07:37:50.708293+00:00"
+  },
+  {
+    "key": "greenhouse:zscaler:5267167007",
     "kind": "REMOVED_FROM_FEED",
-    "at": "2026-12-21T06:37:39.981089+00:00"
+    "at": "2026-12-21T07:37:50.708293+00:00"
   }
 ]
