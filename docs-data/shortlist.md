@@ -2,11 +2,11 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2661 | passed 405 | remote review 554 | excluded 1702
+Queue 2665 | passed 405 | remote review 556 | excluded 1704
 
 Tier 1 202 | Tier 2 203
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1294, TITLE_OUT_OF_LEVEL 250, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 129
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1296, TITLE_OUT_OF_LEVEL 250, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 129
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
@@ -31,9 +31,9 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1294, TITLE_
 | 19 | Murphy GS | BIM & Digital Construction Specialist | Leixlip, Kildare | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 20 | Murphy GS | Business Development Consultant - Geospatial | Cork, Munster | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 21 | Murphy GS | Business Development Consultant - Geospatial | Dublin, Leinster | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 22 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | STALE_SOURCE_26h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 23 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_26h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 24 | Abbott | Quality Manager | Ireland - Clonmel | - | STALE_SOURCE_26h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 22 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | STALE_SOURCE_27h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 23 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_27h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 24 | Abbott | Quality Manager | Ireland - Clonmel | - | STALE_SOURCE_27h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 25 | Salesforce | Product Manager | Ireland - Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 26 | gitlab | Manager, SMB Regional Sales | Remote Ireland; Remote, France; Remote,  | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 27 | gitlab | Renewals Manager - Benelux | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
