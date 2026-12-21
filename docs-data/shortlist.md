@@ -1,4 +1,4 @@
-# Job shortlist 2026-12-20
+# Job shortlist 2026-12-21
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
