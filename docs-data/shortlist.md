@@ -11,8 +11,8 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1299, TITLE_
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
 | 1 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 2 | Thermo Fisher | Account Manager - Chromatography and Mass Spectrometry | Remote, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 3 | Thermo Fisher | Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland | Athlone, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 2 | Thermo Fisher | Account Manager - Chromatography and Mass Spectrometry | Remote, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 3 | Thermo Fisher | Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland | Athlone, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 4 | FMI (Fresh Marketing International) | Executive Assistant & Business Projects Coordinator | County Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 5 | FMI (Fresh Marketing International) | Field Sales Representative - €2K Sign on bonus | County Meath | - | DEADLINE_NOT_STATED |
 | 6 | FMI (Fresh Marketing International) | Field Sales Representative – Meath, Westmeath & Laois | Ireland | - | DEADLINE_NOT_STATED |
