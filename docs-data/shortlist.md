@@ -2,11 +2,11 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2653 | passed 398 | remote review 553 | excluded 1702
+Queue 2652 | passed 398 | remote review 553 | excluded 1701
 
 Tier 1 198 | Tier 2 200
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1292, TITLE_OUT_OF_LEVEL 252, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 129
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1291, TITLE_OUT_OF_LEVEL 252, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 129
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
@@ -19,8 +19,8 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1292, TITLE_
 | 7 | laminarprojects | Innovative Project Planner (Data Centres/Buildings/High-tech/Infrastru | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 8 | bjakcareer | Technical Product Manager | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 9 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 10 | Thermo Fisher | Account Manager - Chromatography and Mass Spectrometry | Remote, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 11 | Thermo Fisher | Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland | Athlone, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 10 | Thermo Fisher | Account Manager - Chromatography and Mass Spectrometry | Remote, Ireland | - | STALE_SOURCE_25h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 11 | Thermo Fisher | Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland | Athlone, Ireland | - | STALE_SOURCE_25h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 12 | FMI (Fresh Marketing International) | Executive Assistant & Business Projects Coordinator | County Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 13 | FMI (Fresh Marketing International) | Field Sales Representative - €2K Sign on bonus | County Meath | - | DEADLINE_NOT_STATED |
 | 14 | FMI (Fresh Marketing International) | Field Sales Representative – Meath, Westmeath & Laois | Ireland | - | DEADLINE_NOT_STATED |
@@ -36,9 +36,9 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1292, TITLE_
 | 24 | Murphy GS | BIM & Digital Construction Specialist | Leixlip, Kildare | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 25 | Murphy GS | Business Development Consultant - Geospatial | Cork, Munster | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 26 | Murphy GS | Business Development Consultant - Geospatial | Dublin, Leinster | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 27 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | STALE_SOURCE_33h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 28 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_33h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 29 | Abbott | Quality Manager | Ireland - Clonmel | - | STALE_SOURCE_33h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 27 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | STALE_SOURCE_34h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 28 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_34h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 29 | Abbott | Quality Manager | Ireland - Clonmel | - | STALE_SOURCE_34h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 30 | Intercom | Customer Support Process & Continuous Improvement Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 31 | Intercom | Manager, Account Executives (SMB) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 32 | Intercom | Regional Manager, Renewals | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
