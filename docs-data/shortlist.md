@@ -24,8 +24,8 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1296, TITLE_
 | 12 | anthropic | International Revenue Accounting | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 13 | laminarprojects | Innovative Project Planner (Data Centres/Buildings/High-tech/Infrastru | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 14 | bjakcareer | Technical Product Manager | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 15 | Thermo Fisher | Account Manager - Chromatography and Mass Spectrometry | Remote, Ireland | - | STALE_SOURCE_31h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 16 | Thermo Fisher | Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland | Athlone, Ireland | - | STALE_SOURCE_31h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 15 | Thermo Fisher | Account Manager - Chromatography and Mass Spectrometry | Remote, Ireland | - | STALE_SOURCE_32h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 16 | Thermo Fisher | Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland | Athlone, Ireland | - | STALE_SOURCE_32h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 17 | FMI (Fresh Marketing International) | Executive Assistant & Business Projects Coordinator | County Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 18 | FMI (Fresh Marketing International) | Field Sales Representative - €2K Sign on bonus | County Meath | - | DEADLINE_NOT_STATED |
 | 19 | FMI (Fresh Marketing International) | Field Sales Representative – Meath, Westmeath & Laois | Ireland | - | DEADLINE_NOT_STATED |
@@ -41,9 +41,9 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1296, TITLE_
 | 29 | Murphy GS | BIM & Digital Construction Specialist | Leixlip, Kildare | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 30 | Murphy GS | Business Development Consultant - Geospatial | Cork, Munster | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 31 | Murphy GS | Business Development Consultant - Geospatial | Dublin, Leinster | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 32 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | STALE_SOURCE_40h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 33 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_40h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 34 | Abbott | Quality Manager | Ireland - Clonmel | - | STALE_SOURCE_40h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 32 | Abbott | Internship Supply Chain | Ireland - Finisklin | - | STALE_SOURCE_41h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 33 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_41h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 34 | Abbott | Quality Manager | Ireland - Clonmel | - | STALE_SOURCE_41h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 35 | Intercom | Customer Support Process & Continuous Improvement Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 36 | Intercom | Manager, Account Executives (SMB) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 37 | Intercom | Regional Manager, Renewals | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
