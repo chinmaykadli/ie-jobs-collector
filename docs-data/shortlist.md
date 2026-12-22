@@ -2,17 +2,17 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2640 | passed 396 | remote review 547 | excluded 1697
+Queue 2642 | passed 395 | remote review 547 | excluded 1700
 
-Tier 1 195 | Tier 2 201
+Tier 1 194 | Tier 2 201
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1287, TITLE_OUT_OF_LEVEL 251, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1289, TITLE_OUT_OF_LEVEL 252, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Wayflyer | Credit Analyst - German Speaking | London ; Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 2 | Davy | Business Risk Associate - 12m FTC | Dublin, County Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 3 | FMI (Fresh Marketing International) | Sales Representative – Retail Sales & Brand Influence- North Dublin | County Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 1 | FMI (Fresh Marketing International) | Sales Representative – Retail Sales & Brand Influence- North Dublin | County Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 2 | Wayflyer | Credit Analyst - German Speaking | London ; Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 3 | Davy | Business Risk Associate - 12m FTC | Dublin, County Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 4 | bjakcareer | Product Manager - AI Finance | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 5 | bjakcareer | Product Manager - AI Investing | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 6 | bjakcareer | Product Manager - AI Neobank App | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
@@ -26,8 +26,8 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1287, TITLE_
 | 14 | anthropic | International Revenue Accounting | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 15 | laminarprojects | Innovative Project Planner (Data Centres/Buildings/High-tech/Infrastru | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 16 | bjakcareer | Technical Product Manager | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 17 | Thermo Fisher | Account Manager - Chromatography and Mass Spectrometry | Remote, Ireland | - | STALE_SOURCE_39h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 18 | Thermo Fisher | Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland | Athlone, Ireland | - | STALE_SOURCE_39h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 17 | Thermo Fisher | Account Manager - Chromatography and Mass Spectrometry | Remote, Ireland | - | STALE_SOURCE_40h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 18 | Thermo Fisher | Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland | Athlone, Ireland | - | STALE_SOURCE_40h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 19 | FMI (Fresh Marketing International) | Field Sales Representative - €2K Sign on bonus | County Meath | - | DEADLINE_NOT_STATED |
 | 20 | FMI (Fresh Marketing International) | Field Sales Representative – Meath, Westmeath & Laois | Ireland | - | DEADLINE_NOT_STATED |
 | 21 | FMI (Fresh Marketing International) | Field Sales Representatives - Electric Ireland - Limerick | County Limerick | - | DEADLINE_NOT_STATED |
@@ -51,4 +51,4 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1287, TITLE_
 | 39 | Intercom | Renewals Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 40 | mongodb | Sales Program Business Partner | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 
-Plus 356 more in the JSON.
+Plus 355 more in the JSON.
