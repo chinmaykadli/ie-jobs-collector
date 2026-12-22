@@ -2,11 +2,11 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2629 | passed 394 | remote review 545 | excluded 1690
+Queue 2628 | passed 394 | remote review 546 | excluded 1688
 
 Tier 1 195 | Tier 2 199
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1280, TITLE_OUT_OF_LEVEL 253, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 128
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1278, TITLE_OUT_OF_LEVEL 253, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 128
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
@@ -39,8 +39,8 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1280, TITLE_
 | 27 | anthropic | International Revenue Accounting | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 28 | laminarprojects | Innovative Project Planner (Data Centres/Buildings/High-tech/Infrastru | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 29 | bjakcareer | Technical Product Manager | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 30 | Thermo Fisher | Account Manager - Chromatography and Mass Spectrometry | Remote, Ireland | - | STALE_SOURCE_47h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 31 | Thermo Fisher | Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland | Athlone, Ireland | - | STALE_SOURCE_47h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 30 | Thermo Fisher | Account Manager - Chromatography and Mass Spectrometry | Remote, Ireland | - | STALE_SOURCE_2d, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 31 | Thermo Fisher | Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland | Athlone, Ireland | - | STALE_SOURCE_2d, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 32 | FMI (Fresh Marketing International) | Field Sales Representative - €2K Sign on bonus | County Meath | - | DEADLINE_NOT_STATED |
 | 33 | FMI (Fresh Marketing International) | Field Sales Representative – Meath, Westmeath & Laois | Ireland | - | DEADLINE_NOT_STATED |
 | 34 | FMI (Fresh Marketing International) | Field Sales Representatives - Electric Ireland - Limerick | County Limerick | - | DEADLINE_NOT_STATED |
