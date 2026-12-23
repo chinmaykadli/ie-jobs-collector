@@ -2,11 +2,11 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2620 | passed 394 | remote review 545 | excluded 1681
+Queue 2622 | passed 393 | remote review 545 | excluded 1684
 
-Tier 1 197 | Tier 2 197
+Tier 1 196 | Tier 2 197
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1276, TITLE_OUT_OF_LEVEL 250, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 126
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1277, TITLE_OUT_OF_LEVEL 251, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 127
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
@@ -47,8 +47,8 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1276, TITLE_
 | 35 | Thermo Fisher | Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland | Athlone, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 36 | FMI (Fresh Marketing International) | Field Sales Representative - €2K Sign on bonus | County Meath | - | DEADLINE_NOT_STATED |
 | 37 | FMI (Fresh Marketing International) | Field Sales Representative – Meath, Westmeath & Laois | Ireland | - | DEADLINE_NOT_STATED |
-| 38 | Davy | Business Analyst | Dublin, County Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 38 | Davy | Investment Associate | Dublin, Leinster, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 39 | Davy | Investment Associate | Dublin, Leinster, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 40 | Davy | Investment Associate | Dublin, Leinster, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 40 | Davy | Investment Associate - 14 month FTC | Cork, County Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 
-Plus 354 more in the JSON.
+Plus 353 more in the JSON.
