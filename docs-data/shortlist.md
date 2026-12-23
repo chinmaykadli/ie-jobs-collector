@@ -6,21 +6,21 @@ Queue 2624 | passed 393 | remote review 549 | excluded 1682
 
 Tier 1 194 | Tier 2 199
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1277, TITLE_OUT_OF_LEVEL 249, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 127
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1277, TITLE_OUT_OF_LEVEL 248, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 128
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
 | 1 | abbvie | Technical Development Programme 2027 | Sligo, SO, IE | 2027-01-11 | SALARY_NOT_STATED |
-| 2 | toast | Customer Care Expert - Enterprise | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 3 | turnertownsend | Cost Manager - Some Travel Required | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 4 | FMI (Fresh Marketing International) | Sales Representative – Retail Sales & Brand Influence- Waterford/Wexfo | County Waterford | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 5 | openai | Sales Enablement, EMEA | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 6 | abbvie | Operations Shift Supervisor- Medical Device | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 7 | abbvie | Warehouse Inventory Controller | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 8 | abbvie | Supply Chain Planner | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 9 | volkswagengroupireland | Digital Implementation Specialist | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 10 | Thermo Fisher | Facilities Coordinator I | Athlone, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 11 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 2 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 3 | toast | Customer Care Expert - Enterprise | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 4 | turnertownsend | Cost Manager - Some Travel Required | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 5 | FMI (Fresh Marketing International) | Sales Representative – Retail Sales & Brand Influence- Waterford/Wexfo | County Waterford | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 6 | openai | Sales Enablement, EMEA | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 7 | abbvie | Operations Shift Supervisor- Medical Device | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 8 | abbvie | Warehouse Inventory Controller | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 9 | abbvie | Supply Chain Planner | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 10 | volkswagengroupireland | Digital Implementation Specialist | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 11 | Thermo Fisher | Facilities Coordinator I | Athlone, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 12 | dropbox | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 13 | turnertownsend | Graduate Development Programme 2027 - Project Controls | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 14 | gitlab | Manager, SMB Regional Sales | Remote Ireland; Remote, France; Remote,  | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
