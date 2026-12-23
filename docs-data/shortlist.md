@@ -2,11 +2,11 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2622 | passed 393 | remote review 545 | excluded 1684
+Queue 2620 | passed 392 | remote review 546 | excluded 1682
 
-Tier 1 196 | Tier 2 197
+Tier 1 195 | Tier 2 197
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1277, TITLE_OUT_OF_LEVEL 251, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 127
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1276, TITLE_OUT_OF_LEVEL 250, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 127
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
@@ -51,4 +51,4 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1277, TITLE_
 | 39 | Davy | Investment Associate | Dublin, Leinster, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 40 | Davy | Investment Associate - 14 month FTC | Cork, County Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 
-Plus 353 more in the JSON.
+Plus 352 more in the JSON.
