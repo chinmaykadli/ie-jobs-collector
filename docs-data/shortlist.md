@@ -2,11 +2,11 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2623 | passed 394 | remote review 547 | excluded 1682
+Queue 2618 | passed 392 | remote review 546 | excluded 1680
 
-Tier 1 196 | Tier 2 198
+Tier 1 195 | Tier 2 197
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1278, TITLE_OUT_OF_LEVEL 249, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 126
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1276, TITLE_OUT_OF_LEVEL 249, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 126
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
@@ -44,11 +44,11 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1278, TITLE_
 | 32 | Thermo Fisher | Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland | Athlone, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 33 | FMI (Fresh Marketing International) | Field Sales Representative - €2K Sign on bonus | County Meath | - | DEADLINE_NOT_STATED |
 | 34 | FMI (Fresh Marketing International) | Field Sales Representative – Meath, Westmeath & Laois | Ireland | - | DEADLINE_NOT_STATED |
-| 35 | FMI (Fresh Marketing International) | Field Sales Representatives - Electric Ireland - Limerick | County Limerick | - | DEADLINE_NOT_STATED |
-| 36 | Davy | Business Analyst | Dublin, County Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 35 | Davy | Business Analyst | Dublin, County Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 36 | Davy | Investment Associate | Dublin, Leinster, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 37 | Davy | Investment Associate | Dublin, Leinster, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 38 | Davy | Investment Associate | Dublin, Leinster, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 39 | Davy | Investment Associate - 14 month FTC | Cork, County Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 40 | Davy | Investment Associate - 14 month FTC | Dublin, Leinster, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 38 | Davy | Investment Associate - 14 month FTC | Cork, County Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 39 | Davy | Investment Associate - 14 month FTC | Dublin, Leinster, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 40 | Murphy GS | Project Assistant | Kildare, Leinster | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 
-Plus 354 more in the JSON.
+Plus 352 more in the JSON.
