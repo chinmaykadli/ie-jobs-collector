@@ -2,7 +2,7 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2639 | passed 401 | remote review 549 | excluded 1689
+Queue 2638 | passed 401 | remote review 548 | excluded 1689
 
 Tier 1 194 | Tier 2 207
 
@@ -11,15 +11,15 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1280, TITLE_
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
 | 1 | abbvie | Technical Development Programme 2027 | Sligo, SO, IE | 2027-01-11 | SALARY_NOT_STATED |
-| 2 | pinterest | Client Account Manager, Mid-Market, Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 3 | pinterest | Client Partner, Mid-Marker, Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 4 | pinterest | Client Partner, Mid-Market Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 5 | kaseya | Renewal Specialist | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 6 | pinterest | Industry Manager, Mid-Market, Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 7 | pinterest | Client Account Manager, Mid-Market France | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 8 | pinterest | Client Partner, Mid-Market France | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 9 | Thermo Fisher | Account Manager - Chromatography and Mass Spectrometry | Remote, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 10 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 2 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 3 | pinterest | Client Account Manager, Mid-Market, Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 4 | pinterest | Client Partner, Mid-Marker, Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 5 | pinterest | Client Partner, Mid-Market Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 6 | kaseya | Renewal Specialist | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 7 | pinterest | Industry Manager, Mid-Market, Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 8 | pinterest | Client Account Manager, Mid-Market France | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 9 | pinterest | Client Partner, Mid-Market France | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 10 | Thermo Fisher | Account Manager - Chromatography and Mass Spectrometry | Remote, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 11 | toast | Customer Care Expert - Enterprise | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 12 | turnertownsend | Cost Manager - Some Travel Required | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 13 | FMI (Fresh Marketing International) | Sales Representative – Retail Sales & Brand Influence- Waterford/Wexfo | County Waterford | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
