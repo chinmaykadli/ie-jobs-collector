@@ -20,7 +20,7 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1278, TITLE_
 | 8 | abbvie | Warehouse Inventory Controller | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 9 | abbvie | Supply Chain Planner | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 10 | volkswagengroupireland | Digital Implementation Specialist | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 11 | Thermo Fisher | Facilities Coordinator I | Athlone, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 11 | Thermo Fisher | Facilities Coordinator I | Athlone, Ireland | - | STALE_SOURCE_24h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 12 | dropbox | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 13 | turnertownsend | Graduate Development Programme 2027 - Project Controls | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 14 | gitlab | Manager, SMB Regional Sales | Remote Ireland; Remote, France; Remote,  | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
@@ -49,6 +49,6 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1278, TITLE_
 | 37 | anthropic | International Revenue Accounting | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 38 | laminarprojects | Innovative Project Planner (Data Centres/Buildings/High-tech/Infrastru | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 39 | bjakcareer | Technical Product Manager | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 40 | Thermo Fisher | Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland | Athlone, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 40 | Thermo Fisher | Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland | Athlone, Ireland | - | STALE_SOURCE_24h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 
 Plus 353 more in the JSON.
