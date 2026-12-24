@@ -2,11 +2,11 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2627 | passed 393 | remote review 550 | excluded 1684
+Queue 2630 | passed 393 | remote review 550 | excluded 1687
 
 Tier 1 194 | Tier 2 199
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1279, TITLE_OUT_OF_LEVEL 248, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 128
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1280, TITLE_OUT_OF_LEVEL 250, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 128
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1279, TITLE_
 | 8 | abbvie | Warehouse Inventory Controller | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 9 | abbvie | Supply Chain Planner | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 10 | volkswagengroupireland | Digital Implementation Specialist | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 11 | Thermo Fisher | Facilities Coordinator I | Athlone, Ireland | - | STALE_SOURCE_28h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 11 | Thermo Fisher | Facilities Coordinator I | Athlone, Ireland | - | STALE_SOURCE_29h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 12 | dropbox | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 13 | turnertownsend | Graduate Development Programme 2027 - Project Controls | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 14 | gitlab | Manager, SMB Regional Sales | Remote Ireland; Remote, France; Remote,  | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
@@ -49,6 +49,6 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1279, TITLE_
 | 37 | anthropic | International Revenue Accounting | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 38 | laminarprojects | Innovative Project Planner (Data Centres/Buildings/High-tech/Infrastru | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 39 | bjakcareer | Technical Product Manager | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 40 | Thermo Fisher | Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland | Athlone, Ireland | - | STALE_SOURCE_28h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 40 | Thermo Fisher | Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland | Athlone, Ireland | - | STALE_SOURCE_29h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 
 Plus 353 more in the JSON.
