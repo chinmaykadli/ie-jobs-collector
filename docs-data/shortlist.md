@@ -2,9 +2,9 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2635 | passed 400 | remote review 548 | excluded 1687
+Queue 2634 | passed 399 | remote review 548 | excluded 1687
 
-Tier 1 193 | Tier 2 207
+Tier 1 193 | Tier 2 206
 
 Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1279, TITLE_OUT_OF_LEVEL 249, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
 
@@ -51,4 +51,4 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1279, TITLE_
 | 39 | bjakcareer | Product Manager - AI Finance | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 40 | bjakcareer | Product Manager - AI Investing | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 
-Plus 360 more in the JSON.
+Plus 359 more in the JSON.
