@@ -18,7 +18,7 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1279, TITLE_
 | 6 | kaseya | Renewal Specialist | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 7 | pinterest | Client Account Manager, Mid-Market France | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 8 | pinterest | Client Partner, Mid-Market France | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 9 | Thermo Fisher | Account Manager - Chromatography and Mass Spectrometry | Remote, Ireland | - | STALE_SOURCE_38h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 9 | Thermo Fisher | Account Manager - Chromatography and Mass Spectrometry | Remote, Ireland | - | STALE_SOURCE_39h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 10 | toast | Customer Care Expert - Enterprise | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 11 | turnertownsend | Cost Manager - Some Travel Required | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 12 | FMI (Fresh Marketing International) | Sales Representative – Retail Sales & Brand Influence- Waterford/Wexfo | County Waterford | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
@@ -27,7 +27,7 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1279, TITLE_
 | 15 | abbvie | Warehouse Inventory Controller | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 16 | abbvie | Supply Chain Planner | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 17 | volkswagengroupireland | Digital Implementation Specialist | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 18 | Thermo Fisher | Facilities Coordinator I | Athlone, Ireland | - | STALE_SOURCE_38h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 18 | Thermo Fisher | Facilities Coordinator I | Athlone, Ireland | - | STALE_SOURCE_39h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 19 | dropbox | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 20 | turnertownsend | Graduate Development Programme 2027 - Project Controls | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 21 | gitlab | Manager, SMB Regional Sales | Remote Ireland; Remote, France; Remote,  | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
