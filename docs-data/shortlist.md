@@ -11,8 +11,8 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1274, TITLE_
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
 | 1 | abbvie | Technical Development Programme 2027 | Sligo, SO, IE | 2027-01-11 | SALARY_NOT_STATED |
-| 2 | dropbox | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 3 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 2 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 3 | dropbox | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 4 | pinterest | Client Partner, Mid-Market Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 5 | pinterest | Industry Manager, Mid-Market, Germany (Leadership) | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 6 | pinterest | Client Account Manager, Mid-Market, Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
