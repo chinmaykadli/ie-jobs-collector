@@ -2,11 +2,11 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2630 | passed 398 | remote review 547 | excluded 1685
+Queue 2628 | passed 398 | remote review 546 | excluded 1684
 
 Tier 1 193 | Tier 2 205
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1277, TITLE_OUT_OF_LEVEL 249, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1277, TITLE_OUT_OF_LEVEL 248, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1277, TITLE_
 | 24 | turnertownsend | Administrative Assistant | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 25 | turnertownsend | Aviation Noise & Flight Tracking Coordinator  | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 26 | turnertownsend | Programme Advisory Consultant | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 27 | Davy | Intermediary Sales Support Associate | Dublin, County Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 27 | Davy | Intermediary Sales Support Associate | Dublin, County Dublin, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 28 | mongodb | Manager, Customer Success Operations | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 29 | mongodb | Sales Program Business Partner | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 30 | mongodb | Account Development Representative - English Speaking (SDR/BDR) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
@@ -46,7 +46,7 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1277, TITLE_
 | 34 | eurofins | Client Services Representative | Dublin 18, Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 35 | FMI (Fresh Marketing International) | Sales Representative – Retail Sales & Brand Influence- North Dublin | County Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 36 | Wayflyer | Credit Analyst - German Speaking | London ; Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 37 | Davy | Business Risk Associate - 12m FTC | Dublin, County Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 37 | Davy | Business Risk Associate - 12m FTC | Dublin, County Dublin, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 38 | bjakcareer | Product Manager - AI Finance | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 39 | bjakcareer | Product Manager - AI Investing | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 40 | bjakcareer | Product Manager - AI Neobank App | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
