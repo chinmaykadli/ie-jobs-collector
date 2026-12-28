@@ -2,7 +2,7 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2624 | passed 397 | remote review 545 | excluded 1682
+Queue 2625 | passed 397 | remote review 546 | excluded 1682
 
 Tier 1 192 | Tier 2 205
 
@@ -36,7 +36,7 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1276, TITLE_
 | 24 | turnertownsend | Administrative Assistant | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 25 | turnertownsend | Aviation Noise & Flight Tracking Coordinator  | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 26 | turnertownsend | Programme Advisory Consultant | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 27 | Davy | Intermediary Sales Support Associate | Dublin, County Dublin, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 27 | Davy | Intermediary Sales Support Associate | Dublin, County Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 28 | mongodb | Manager, Customer Success Operations | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 29 | mongodb | Sales Program Business Partner | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 30 | mongodb | Account Development Representative - English Speaking (SDR/BDR) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
@@ -46,7 +46,7 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1276, TITLE_
 | 34 | eurofins | Client Services Representative | Dublin 18, Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 35 | FMI (Fresh Marketing International) | Sales Representative – Retail Sales & Brand Influence- North Dublin | County Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 36 | Wayflyer | Credit Analyst - German Speaking | London ; Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 37 | Davy | Business Risk Associate - 12m FTC | Dublin, County Dublin, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 37 | Davy | Business Risk Associate - 12m FTC | Dublin, County Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 38 | bjakcareer | Product Manager - AI Finance | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 39 | bjakcareer | Product Manager - AI Investing | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 40 | bjakcareer | Product Manager - AI Neobank App | Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
