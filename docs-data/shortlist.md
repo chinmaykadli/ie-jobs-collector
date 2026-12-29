@@ -2,7 +2,7 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2601 | passed 394 | remote review 543 | excluded 1664
+Queue 2600 | passed 394 | remote review 542 | excluded 1664
 
 Tier 1 189 | Tier 2 205
 
@@ -11,17 +11,17 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1261, TITLE_
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
 | 1 | abbvie | Technical Development Programme 2027 | Sligo, SO, IE | 2027-01-11 | SALARY_NOT_STATED |
-| 2 | version1 | ASPIRE Global Service Centre – Onsite Support Analyst (Dublin) | Dublin, County Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 3 | jjirl | Country Manager - Ireland | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 4 | Stryker | Project Manager | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 5 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 6 | dropbox | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 7 | pinterest | Client Partner, Mid-Market Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 8 | pinterest | Industry Manager, Mid-Market, Germany (Leadership) | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 9 | pinterest | Client Account Manager, Mid-Market, Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 10 | kaseya | Renewal Specialist | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 11 | pinterest | Client Account Manager, Mid-Market France | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 12 | pinterest | Client Partner, Mid-Market France | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 2 | pinterest | Client Partner, Mid-Market France | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 3 | version1 | ASPIRE Global Service Centre – Onsite Support Analyst (Dublin) | Dublin, County Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 4 | jjirl | Country Manager - Ireland | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 5 | Stryker | Project Manager | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 6 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 7 | dropbox | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 8 | pinterest | Client Partner, Mid-Market Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 9 | pinterest | Industry Manager, Mid-Market, Germany (Leadership) | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 10 | pinterest | Client Account Manager, Mid-Market, Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 11 | kaseya | Renewal Specialist | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 12 | pinterest | Client Account Manager, Mid-Market France | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 13 | Thermo Fisher | Account Manager - Chromatography and Mass Spectrometry | Remote, Ireland | - | STALE_SOURCE_5d, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 14 | toast | Customer Care Expert - Enterprise | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 15 | turnertownsend | Cost Manager - Some Travel Required | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
