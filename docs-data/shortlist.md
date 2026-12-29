@@ -6,7 +6,7 @@ Queue 2605 | passed 393 | remote review 543 | excluded 1669
 
 Tier 1 188 | Tier 2 205
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1267, TITLE_OUT_OF_LEVEL 244, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 129
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1266, TITLE_OUT_OF_LEVEL 244, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
