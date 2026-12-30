@@ -15,7 +15,7 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1261, TITLE_
 | 3 | pinterest | Client Partner, Mid-Market France | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 4 | version1 | ASPIRE Global Service Centre – Onsite Support Analyst (Dublin) | Dublin, County Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 5 | jjirl | Country Manager - Ireland | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 6 | Stryker | Project Manager | Cork, Ireland | - | STALE_SOURCE_27h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 6 | Stryker | Project Manager | Cork, Ireland | - | STALE_SOURCE_28h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 7 | dropbox | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 8 | pinterest | Client Partner, Mid-Market Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 9 | pinterest | Industry Manager, Mid-Market, Germany (Leadership) | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
