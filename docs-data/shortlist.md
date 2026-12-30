@@ -2,22 +2,22 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2600 | passed 394 | remote review 537 | excluded 1669
+Queue 2598 | passed 394 | remote review 536 | excluded 1668
 
 Tier 1 189 | Tier 2 205
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1266, TITLE_OUT_OF_LEVEL 244, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1265, TITLE_OUT_OF_LEVEL 244, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
 | 1 | abbvie | Technical Development Programme 2027 | Sligo, SO, IE | 2027-01-11 | SALARY_NOT_STATED |
-| 2 | HPE | Recent Graduate (OCOO) PREP – Service Excellence | Leixlip, Kildare, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 3 | pinterest | Client Account Manager, Mid-Market France | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 4 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 2 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 3 | HPE | Recent Graduate (OCOO) PREP – Service Excellence | Leixlip, Kildare, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 4 | pinterest | Client Account Manager, Mid-Market France | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 5 | pinterest | Client Partner, Mid-Market France | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 6 | version1 | ASPIRE Global Service Centre – Onsite Support Analyst (Dublin) | Dublin, County Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 7 | jjirl | Country Manager - Ireland | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 8 | Stryker | Project Manager | Cork, Ireland | - | STALE_SOURCE_39h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 8 | Stryker | Project Manager | Cork, Ireland | - | STALE_SOURCE_40h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 9 | dropbox | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 10 | pinterest | Client Partner, Mid-Market Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 11 | pinterest | Industry Manager, Mid-Market, Germany (Leadership) | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
