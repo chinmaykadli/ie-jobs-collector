@@ -2,7 +2,7 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2597 | passed 394 | remote review 535 | excluded 1668
+Queue 2596 | passed 394 | remote review 534 | excluded 1668
 
 Tier 1 189 | Tier 2 205
 
