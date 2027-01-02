@@ -13,10 +13,10 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1249, TITLE_
 | 1 | abbvie | Technical Development Programme 2027 | Sligo, SO, IE | 2027-01-11 | SALARY_NOT_STATED |
 | 2 | GE HealthCare | Financial Analyst | Cork | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 3 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 4 | Fidelity Investments | Corporate Actions Analyst | Dublin, Ireland | - | STALE_SOURCE_27h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 5 | Fidelity Investments | Manager, Facilities & Operations | Dublin, Ireland | - | STALE_SOURCE_27h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 6 | Fidelity Investments | Security Operations Manager | Dublin, Ireland | - | STALE_SOURCE_27h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 7 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_32h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 4 | Fidelity Investments | Corporate Actions Analyst | Dublin, Ireland | - | STALE_SOURCE_28h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 5 | Fidelity Investments | Manager, Facilities & Operations | Dublin, Ireland | - | STALE_SOURCE_28h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 6 | Fidelity Investments | Security Operations Manager | Dublin, Ireland | - | STALE_SOURCE_28h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 7 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_33h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 8 | Salesforce | Associate Manager Sponsorship Marketing | Ireland - Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 9 | rippling | Manager, Employer of Record Implementation (EMEA) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 10 | HPE | Recent Graduate (OCOO) PREP – Service Excellence | Leixlip, Kildare, Ireland | - | STALE_SOURCE_3d, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
@@ -30,7 +30,7 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1249, TITLE_
 | 18 | pinterest | Industry Manager, Mid-Market, Germany (Leadership) | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 19 | pinterest | Client Account Manager, Mid-Market, Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 20 | kaseya | Renewal Specialist | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 21 | Thermo Fisher | Account Manager - Chromatography and Mass Spectrometry | Remote, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 21 | Thermo Fisher | Account Manager - Chromatography and Mass Spectrometry | Remote, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 22 | toast | Customer Care Expert - Enterprise | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 23 | turnertownsend | Cost Manager - Some Travel Required | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 24 | FMI (Fresh Marketing International) | Sales Representative – Retail Sales & Brand Influence- Waterford/Wexfo | County Waterford | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
@@ -39,7 +39,7 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1249, TITLE_
 | 27 | abbvie | Warehouse Inventory Controller | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 28 | abbvie | Supply Chain Planner | Sligo, SO, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 29 | volkswagengroupireland | Digital Implementation Specialist | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 30 | Thermo Fisher | Facilities Coordinator I | Athlone, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 30 | Thermo Fisher | Facilities Coordinator I | Athlone, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 31 | turnertownsend | Graduate Development Programme 2027 - Project Controls | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 32 | gitlab | Manager, SMB Regional Sales | Remote Ireland; Remote, France; Remote,  | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 33 | gitlab | Renewals Manager - Benelux | Remote Ireland; Remote, United Kingdom | - | LOCATION_UK_IRELAND_AMBIGUOUS, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
@@ -47,7 +47,7 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1249, TITLE_
 | 35 | turnertownsend | Administrative Assistant | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 36 | turnertownsend | Aviation Noise & Flight Tracking Coordinator  | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 37 | turnertownsend | Programme Advisory Consultant | Dublin, Europe, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 38 | Davy | Intermediary Sales Support Associate | Dublin, County Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 38 | Davy | Intermediary Sales Support Associate | Dublin, County Dublin, Ireland | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 39 | mongodb | Manager, Customer Success Operations | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 40 | mongodb | Sales Program Business Partner | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 
