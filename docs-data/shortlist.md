@@ -16,7 +16,7 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1251, TITLE_
 | 4 | Fidelity Investments | Corporate Actions Analyst | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 5 | Fidelity Investments | Manager, Facilities & Operations | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 6 | Fidelity Investments | Security Operations Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 7 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_26h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 7 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_27h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 8 | Salesforce | Associate Manager Sponsorship Marketing | Ireland - Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 9 | rippling | Manager, Employer of Record Implementation (EMEA) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 10 | HPE | Recent Graduate (OCOO) PREP – Service Excellence | Leixlip, Kildare, Ireland | - | STALE_SOURCE_3d, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
