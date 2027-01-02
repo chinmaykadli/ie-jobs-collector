@@ -2,11 +2,11 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2574 | passed 396 | remote review 534 | excluded 1644
+Queue 2578 | passed 396 | remote review 534 | excluded 1648
 
 Tier 1 193 | Tier 2 203
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1247, TITLE_OUT_OF_LEVEL 238, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1251, TITLE_OUT_OF_LEVEL 238, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1247, TITLE_
 | 4 | Fidelity Investments | Corporate Actions Analyst | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 5 | Fidelity Investments | Manager, Facilities & Operations | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 6 | Fidelity Investments | Security Operations Manager | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 7 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_25h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 7 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_26h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 8 | Salesforce | Associate Manager Sponsorship Marketing | Ireland - Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 9 | rippling | Manager, Employer of Record Implementation (EMEA) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 10 | HPE | Recent Graduate (OCOO) PREP – Service Excellence | Leixlip, Kildare, Ireland | - | STALE_SOURCE_3d, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
