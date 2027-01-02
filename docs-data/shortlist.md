@@ -13,10 +13,10 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1249, TITLE_
 | 1 | abbvie | Technical Development Programme 2027 | Sligo, SO, IE | 2027-01-11 | SALARY_NOT_STATED |
 | 2 | GE HealthCare | Financial Analyst | Cork | - | SOURCE_ERROR, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 3 | solarwinds | Manager, Customer Success  | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 4 | Fidelity Investments | Corporate Actions Analyst | Dublin, Ireland | - | STALE_SOURCE_28h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 5 | Fidelity Investments | Manager, Facilities & Operations | Dublin, Ireland | - | STALE_SOURCE_28h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 6 | Fidelity Investments | Security Operations Manager | Dublin, Ireland | - | STALE_SOURCE_28h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 7 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_33h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 4 | Fidelity Investments | Corporate Actions Analyst | Dublin, Ireland | - | STALE_SOURCE_29h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 5 | Fidelity Investments | Manager, Facilities & Operations | Dublin, Ireland | - | STALE_SOURCE_29h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 6 | Fidelity Investments | Security Operations Manager | Dublin, Ireland | - | STALE_SOURCE_29h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 7 | Abbott | Supply Chain Project Manager | Ireland - Clonmel | - | STALE_SOURCE_34h, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 8 | Salesforce | Associate Manager Sponsorship Marketing | Ireland - Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 9 | rippling | Manager, Employer of Record Implementation (EMEA) | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 10 | HPE | Recent Graduate (OCOO) PREP – Service Excellence | Leixlip, Kildare, Ireland | - | STALE_SOURCE_3d, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
