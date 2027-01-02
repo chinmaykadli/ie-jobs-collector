@@ -2,11 +2,11 @@
 
 Pre-screen over the raw Irish queue. Not a fit verdict: read the full JD and check the live apply route before building anything.
 
-Queue 2584 | passed 397 | remote review 534 | excluded 1653
+Queue 2574 | passed 396 | remote review 534 | excluded 1644
 
-Tier 1 194 | Tier 2 203
+Tier 1 193 | Tier 2 203
 
-Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1256, TITLE_OUT_OF_LEVEL 238, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
+Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1247, TITLE_OUT_OF_LEVEL 238, WORK_RIGHTS_RESTRICTED 24, YEARS_ABOVE_MAX 130
 
 | # | Company | Role | Location | Deadline | Flags |
 | --- | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1256, TITLE_
 | 12 | pinterest | Client Partner, Mid-Market France | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 13 | version1 | ASPIRE Global Service Centre – Onsite Support Analyst (Dublin) | Dublin, County Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 14 | jjirl | Country Manager - Ireland | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
-| 15 | Stryker | Project Manager | Cork, Ireland | - | STALE_SOURCE_4d, SALARY_NOT_STATED, DEADLINE_NOT_STATED |
+| 15 | Stryker | Project Manager | Cork, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 16 | dropbox | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 17 | pinterest | Client Partner, Mid-Market Germany | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 18 | pinterest | Industry Manager, Mid-Market, Germany (Leadership) | Dublin, IE | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
@@ -51,4 +51,4 @@ Exclusions: ALREADY_APPLIED 1, SALARY_BELOW_FLOOR 4, TITLE_NOT_LANE 1256, TITLE_
 | 39 | mongodb | Manager, Customer Success Operations | Dublin | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 | 40 | mongodb | Sales Program Business Partner | Dublin, Ireland | - | SALARY_NOT_STATED, DEADLINE_NOT_STATED |
 
-Plus 357 more in the JSON.
+Plus 356 more in the JSON.
